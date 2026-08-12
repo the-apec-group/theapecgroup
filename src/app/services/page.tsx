@@ -6,20 +6,22 @@ import IntroServices from "./sections/intro";
 import ServicesSchema from "@/components/schema/ServicesSchema";
 
 export const metadata: Metadata = {
-  title: "Petroleum Equipment Services & Repairs | The APEC Group",
+  title: "Petroleum Equipment Services | Atlanta, GA",
   description:
-    "APEC provides petroleum equipment services, construction, tank repair, and environmental compliance for fuel stations. Reliable energy partner.",
-  robots: "index,follow",
+    "From tanks to compliance, APEC is Atlanta's one stop shop for petroleum equipment — with additional service coverage out of our Houston, TX office.",
+  robots: "index, follow",
   alternates: {
     canonical: "https://www.theapecgroup.com/services",
   },
   openGraph: {
-    title: "Petroleum Equipment Services & Repairs | The APEC Group",
-    description: "APEC provides petroleum equipment services, construction, tank repair, and environmental compliance for fuel stations. Reliable energy partner.",
+    title: "Petroleum Equipment Services | One Stop Shop | Atlanta, GA",
+    description: "Gas station construction, financing, electrical, and environmental compliance — all under one roof. Serving Atlanta, GA and Houston, TX.",
+    type: "website",
   },
   twitter: {
-    title: "Petroleum Equipment Services & Repairs | The APEC Group",
-    description: "APEC provides petroleum equipment services, construction, tank repair, and environmental compliance for fuel stations. Reliable energy partner.",
+    card: "summary",
+    title: "Petroleum Equipment Services | Atlanta, GA",
+    description: "From tanks to compliance, APEC is Atlanta's one stop shop for petroleum equipment — with additional coverage out of Houston, TX.",
   },
 };
 
