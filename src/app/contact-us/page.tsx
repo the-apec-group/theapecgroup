@@ -9,20 +9,22 @@ import ContactCTA from "./sections/contactcta";
 import ContactPageSchema from "@/components/schema/ContactSchema";
 
 export const metadata: Metadata = {
-  title: "Contact The APEC Group | Petroleum Services",
+  title: "Contact APEC | Petroleum Equipment Experts in Atlanta, GA",
   description:
-    "Reach out to The APEC Group for expert petroleum services and solutions. Connect with our team for inquiries and support.",
-  robots: "index,follow",
+    "Reach APEC's Atlanta, GA headquarters or our Houston, TX office for a free petroleum equipment consultation. Call 855-444-2732.",
+  robots: "index, follow",
   alternates: {
     canonical: "https://www.theapecgroup.com/contact-us",
   },
   openGraph: {
-    title: "Contact The APEC Group | Petroleum Services",
-    description: "Reach out to The APEC Group for expert petroleum services and solutions. Connect with our team for inquiries and support.",
+    title: "Contact The APEC Group | Atlanta, GA & Houston, TX",
+    description: "Get a free consultation with Atlanta's one stop shop for petroleum equipment. Call 855-444-2732 or request a quote online.",
+    type: "website",
   },
   twitter: {
-    title: "Contact The APEC Group | Petroleum Services",
-    description: "Reach out to The APEC Group for expert petroleum services and solutions. Connect with our team for inquiries and support.",
+    card: "summary",
+    title: "Contact APEC | Atlanta, GA",
+    description: "Reach APEC's Atlanta, GA headquarters or our Houston, TX office for a free petroleum equipment consultation.",
   },
 };
 
