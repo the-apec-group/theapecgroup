@@ -7,20 +7,27 @@ import BlogSchema from "@/components/schema/BlogsSchema";
 import IntroBlog from "./sections/intro";
 
 export const metadata: Metadata = {
-  title: "Oil and Gas Industry Blogs | The APEC Group",
+  title: "Oil & Gas Industry Blog | The APEC Group | Atlanta, GA",
   description:
-    "Stay informed with The APEC Group's oil and gas industry blogs. Explore expert insights and trends at theapecgroup.com/blog for energy sector updates.",
-  robots: "index,follow",
+    "Expert insights on compliance, construction, and fuel industry trends from Atlanta's one stop shop for petroleum equipment. New posts weekly.",
+  robots: "index, follow",
   alternates: {
     canonical: "https://www.theapecgroup.com/blogs",
   },
   openGraph: {
-    title: "Oil and Gas Industry Blogs | The APEC Group",
-    description: "Stay informed with The APEC Group's oil and gas industry blogs. Explore expert insights and trends at theapecgroup.com/blog for energy sector updates.",
+    title: "The APEC Group Blog | Atlanta, GA",
+    description: "Timely, practical insights for fuel retailers and energy professionals — from Atlanta's trusted petroleum equipment partner.",
+    type: "website",
+    images: [
+      {
+        url: "https://www.theapecgroup.com/images/apec-og-image.png",
+      },
+    ],
   },
   twitter: {
-    title: "Oil and Gas Industry Blogs | The APEC Group",
-    description: "Stay informed with The APEC Group's oil and gas industry blogs. Explore expert insights and trends at theapecgroup.com/blog for energy sector updates.",
+    card: "summary",
+    title: "APEC Group Blog | Atlanta, GA",
+    description: "Expert insights on compliance, construction, and fuel industry trends. New posts weekly.",
   },
 };
 
