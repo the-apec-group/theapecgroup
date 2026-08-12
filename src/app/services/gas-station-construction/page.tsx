@@ -7,20 +7,22 @@ import CTA from "@/components/cta";
 import ConstructionSchema from "@/components/schema/ConstructionSchema";
 
 export const metadata: Metadata = {
-  title: "Gas Station Construction Services | APEC",
+  title: "Gas Station Construction | One Stop Shop Petroleum Equipment | Atlanta, GA",
   description:
-    "Gas station construction services by APEC. We build durable, compliant fuel stations with full design, installation, and project management support.",
-  robots: "index,follow",
+    "Full-service gas station construction from Atlanta's one stop shop for petroleum equipment. Design, build, and compliance — all under one roof.",
+  robots: "index, follow",
   alternates: {
     canonical: "https://www.theapecgroup.com/services/gas-station-construction",
   },
   openGraph: {
-    title: "Gas Station Construction Services | APEC",
-    description: "Gas station construction services by APEC. We build durable, compliant fuel stations with full design, installation, and project management support.",
+    title: "Gas Station Construction Services | Atlanta, GA",
+    description: "Full-service gas station construction — design, build, and compliance — from Atlanta's trusted petroleum equipment partner since 1989.",
+    type: "website",
   },
   twitter: {
-    title: "Gas Station Construction Services | APEC",
-    description: "Gas station construction services by APEC. We build durable, compliant fuel stations with full design, installation, and project management support.",
+    card: "summary",
+    title: "Gas Station Construction | Atlanta, GA",
+    description: "Full-service gas station construction from Atlanta's one stop shop for petroleum equipment — design, build, and compliance in one place.",
   },
 };
 
