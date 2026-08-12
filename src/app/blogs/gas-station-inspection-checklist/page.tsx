@@ -2,19 +2,27 @@ import Main from "./sections/main";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Gas Station Inspection Checklist: Full Safety Guide",
-  description: "Stay compliant and safe with this gas station inspection checklist. Covers fuel systems, fire safety, signage, spills, and more.",
-  robots: 'index,follow',
+  title: "Gas Station Inspection Checklist | Safety Guide | APEC",
+  description:
+    "A practical gas station inspection checklist covering fire safety, spill prevention, and compliance essentials. Guide from The APEC Group.",
+  robots: "index, follow",
   alternates: {
-    canonical: 'https://www.theapecgroup.com/blogs',
+    canonical: "https://www.theapecgroup.com/blogs/gas-station-inspection-checklist",
   },
   openGraph: {
     title: "Gas Station Inspection Checklist: Full Safety Guide",
-    description: "Stay compliant and safe with this gas station inspection checklist. Covers fuel systems, fire safety, signage, spills, and more.",
+    description: "Fire safety, spill prevention, and warning signage — what every gas station inspection checklist should cover.",
+    type: "article",
+    images: [
+      {
+        url: "https://www.theapecgroup.com/images/apec-og-image.png",
+      },
+    ],
   },
   twitter: {
-    title: "Gas Station Inspection Checklist: Full Safety Guide",
-    description: "Stay compliant and safe with this gas station inspection checklist. Covers fuel systems, fire safety, signage, spills, and more.",
+    card: "summary",
+    title: "Gas Station Inspection Checklist",
+    description: "A practical safety and compliance checklist for gas station inspections.",
   },
 };
 

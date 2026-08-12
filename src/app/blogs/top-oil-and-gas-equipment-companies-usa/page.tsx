@@ -2,19 +2,27 @@ import Main from "./sections/main";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Top Oil & Gas Equipment Companies in the USA",
-  description: "Meet the biggest oil and gas equipment companies in the USA. Learn who’s leading in drilling, services, and innovation.",
-  robots: 'index,follow',
+  title: "Top 10 Oil & Gas Equipment Companies in the USA | APEC",
+  description:
+    "See the biggest oil and gas equipment and services companies in the USA — and where Atlanta's APEC Group ranks among them.",
+  robots: "index, follow",
   alternates: {
-    canonical: 'https://www.theapecgroup.com/blogs/top-oil-and-gas-equipment-companies-usa',
+    canonical: "https://www.theapecgroup.com/blogs/top-oil-and-gas-equipment-companies-usa",
   },
   openGraph: {
     title: "Top Oil & Gas Equipment Companies in the USA",
-    description: "Meet the biggest oil and gas equipment companies in the USA. Learn who’s leading in drilling, services, and innovation.",
+    description: "A look at the top 10 biggest oil and gas equipment and services companies in the USA.",
+    type: "article",
+    images: [
+      {
+        url: "https://www.theapecgroup.com/images/apec-og-image.png",
+      },
+    ],
   },
   twitter: {
-    title: "Top Oil & Gas Equipment Companies in the USA",
-    description: "Meet the biggest oil and gas equipment companies in the USA. Learn who’s leading in drilling, services, and innovation.",
+    card: "summary",
+    title: "Top 10 Oil & Gas Equipment Companies in the USA",
+    description: "Ranking the biggest oil and gas equipment and services companies in the USA.",
   },
 };
 
