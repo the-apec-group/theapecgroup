@@ -11,20 +11,22 @@ import Hero3 from "./home/sections/hero3";
 import AccordionHome from "./home/sections/accordion";
 
 export const metadata: Metadata = {
-  title: "Petroleum Products Company | The APEC Group",
+  title: "One Stop Shop Petroleum Equipment | Atlanta, GA",
   description:
-    "The APEC Group is a petroleum products company offering fuels, lubricants, gas station construction, financing, compliance, and equipment services.",
+    "The APEC Group is Atlanta's one stop shop for petroleum equipment — fuel tanks, pumps, compliance, and gas station construction. Also serving Houston, TX.",
   robots: "index, follow",
   alternates: {
     canonical: "https://www.theapecgroup.com/",
   },
   openGraph: {
-    title: "Petroleum Products Company | The APEC Group",
-    description: "The APEC Group is a petroleum products company offering fuels, lubricants, gas station construction, financing, compliance, and equipment services.",
+    title: "One Stop Shop Petroleum Equipment | The APEC Group",
+    description: "Atlanta's trusted one stop shop for petroleum equipment since 1989 — fuel tanks, pumps, compliance, and gas station construction. Also serving Houston, TX.",
+    type: "website",
   },
   twitter: {
-    title: "Petroleum Products Company | The APEC Group",
-    description: "The APEC Group is a petroleum products company offering fuels, lubricants, gas station construction, financing, compliance, and equipment services.",
+    card: "summary",
+    title: "One Stop Shop Petroleum Equipment | Atlanta, GA",
+    description: "The APEC Group is Atlanta's one stop shop for petroleum equipment — fuel tanks, pumps, compliance, and gas station construction. Also serving Houston, TX.",
   },
 };
 
