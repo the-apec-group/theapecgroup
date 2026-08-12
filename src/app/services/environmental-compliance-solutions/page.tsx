@@ -7,21 +7,28 @@ import CTA from "@/components/cta";
 import EnvironmentalComplianceSchema from "@/components/schema/EnvironmentalComplianceSchema";
 
 export const metadata: Metadata = {
-  title: "Environmental Compliance Solutions | APEC",
+  title: "Environmental Compliance Solutions | Atlanta, GA",
   description:
-    "APEC provides environmental compliance solutions for fuel stations, offering testing, training, and eco-friendly petroleum site services.",
-  robots: "index,follow",
+    "Testing, training, and compliance solutions that protect fuel retailers from fines and shutdowns. Atlanta's one stop shop for petroleum equipment.",
+  robots: "index, follow",
   alternates: {
     canonical:
       "https://www.theapecgroup.com/services/environmental-compliance-solutions",
   },
   openGraph: {
-    title: "Environmental Compliance Solutions | APEC",
-    description: "APEC provides environmental compliance solutions for fuel stations, offering testing, training, and eco-friendly petroleum site services.",
+    title: "Environmental Compliance Solutions | Atlanta, GA",
+    description: "30+ years keeping petroleum businesses compliant with local, state, and federal requirements — from Atlanta's trusted partner.",
+    type: "website",
+    images: [
+      {
+        url: "https://www.theapecgroup.com/images/apec-og-image.png",
+      },
+    ],
   },
   twitter: {
-    title: "Environmental Compliance Solutions | APEC",
-    description: "APEC provides environmental compliance solutions for fuel stations, offering testing, training, and eco-friendly petroleum site services.",
+    card: "summary",
+    title: "Environmental Compliance Solutions | Atlanta, GA",
+    description: "Testing, training, and compliance solutions that protect fuel retailers from fines and shutdowns.",
   },
 };
 
