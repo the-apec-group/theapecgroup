@@ -2,19 +2,27 @@ import Main from "./sections/main";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Future of Gas Stations: Tech & Trends to Watch",
-  description: "Discover how the future of gas stations is evolving with smart tech, eco-fuels, and better convenience. See what's next in fuel station innovation.",
-  robots: 'index,follow',
+  title: "The Future of Gas Stations: Trends Shaping the Industry | APEC",
+  description:
+    "Smart pumps, EV charging, AI leak detection, and eco-fueling — see how gas stations are evolving. Insights from Atlanta's petroleum equipment experts.",
+  robots: "index, follow",
   alternates: {
-    canonical: 'https://www.theapecgroup.com/blogs',
+    canonical: "https://www.theapecgroup.com/blogs/future-of-gas-stations",
   },
   openGraph: {
-    title: "Future of Gas Stations: Tech & Trends to Watch",
-    description: "Discover how the future of gas stations is evolving with smart tech, eco-fuels, and better convenience. See what's next in fuel station innovation.",
+    title: "The Future of Gas Stations: Tech & Trends to Watch",
+    description: "Smart fueling tech, EV charging, and AI-driven compliance — how gas stations are transforming, from The APEC Group.",
+    type: "article",
+    images: [
+      {
+        url: "https://www.theapecgroup.com/images/apec-og-image.png",
+      },
+    ],
   },
   twitter: {
-    title: "Future of Gas Stations: Tech & Trends to Watch",
-    description: "Discover how the future of gas stations is evolving with smart tech, eco-fuels, and better convenience. See what's next in fuel station innovation.",
+    card: "summary",
+    title: "The Future of Gas Stations: Trends to Watch",
+    description: "Smart pumps, EV charging, and AI leak detection — see what's next for fuel stations.",
   },
 };
 
