@@ -2,19 +2,27 @@ import Main from "./sections/main";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "How Gasoline Pumps Work: Full Guide Explained",
-  description: "Learn how gasoline pumps work, from tank to nozzle. Understand their parts, types, and how they power everyday fuel stations.",
-  robots: 'index,follow',
+  title: "How Gasoline Pumps Work: Parts & Types Explained | APEC",
+  description:
+    "From submersible pumps to electronic heads — learn how gas station fuel pumps work and how to keep them running. Guide from The APEC Group.",
+  robots: "index, follow",
   alternates: {
-    canonical: 'https://www.theapecgroup.com/blogs',
+    canonical: "https://www.theapecgroup.com/blogs/how-gasoline-pumps-work",
   },
   openGraph: {
     title: "How Gasoline Pumps Work: Full Guide Explained",
-    description: "Learn how gasoline pumps work, from tank to nozzle. Understand their parts, types, and how they power everyday fuel stations.",
+    description: "Submersible pumps, suction pumps, and electronic monitors — how fuel gets from underground tanks to the nozzle.",
+    type: "article",
+    images: [
+      {
+        url: "https://www.theapecgroup.com/images/apec-og-image.png",
+      },
+    ],
   },
   twitter: {
-    title: "How Gasoline Pumps Work: Full Guide Explained",
-    description: "Learn how gasoline pumps work, from tank to nozzle. Understand their parts, types, and how they power everyday fuel stations.",
+    card: "summary",
+    title: "How Gasoline Pumps Work",
+    description: "From tank to nozzle — the parts and types behind every gas station pump.",
   },
 };
 
