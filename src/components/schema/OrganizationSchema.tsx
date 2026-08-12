@@ -31,7 +31,12 @@ export default function OrganizationSchema() {
         "addressCountry": "US"
       }
     ],
-    "sameAs": [],
+    "sameAs": [
+      "https://twitter.com/theapecgroup",
+      "https://www.instagram.com/the_apec_group/",
+      "https://www.facebook.com/people/APEC-Group/100078538340182/",
+      "https://www.linkedin.com/company/apec-group-petroleum-equipment-and-services"
+    ],
   };
 
   return <SchemaMarkup id="organization-schema" data={schema} />;

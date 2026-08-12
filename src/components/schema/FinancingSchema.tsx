@@ -15,7 +15,10 @@ export default function FinancingSchema() {
           "Gas station financing solutions for construction, equipment, and upgrades across Georgia, Texas, and Atlanta.",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Main Office - Tucker, GA; Branch Office - Houston, TX",
+          "streetAddress": "4732-E North Royal Atlanta Drive",
+          "addressLocality": "Tucker",
+          "addressRegion": "GA",
+          "postalCode": "30084",
           "addressCountry": "US"
         },
         "areaServed": [

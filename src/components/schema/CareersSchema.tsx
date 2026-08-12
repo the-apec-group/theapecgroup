@@ -19,7 +19,10 @@ export default function CareersSchema() {
           "Join APEC Group for petroleum careers in gas station construction, fuel delivery, and compliance across Georgia, Texas, and the Southeast.",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Main Office - Tucker, GA; Branch Office - Houston, TX",
+          "streetAddress": "4732-E North Royal Atlanta Drive",
+          "addressLocality": "Tucker",
+          "addressRegion": "GA",
+          "postalCode": "30084",
           "addressCountry": "US"
         }
       },

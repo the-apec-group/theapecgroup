@@ -5,6 +5,7 @@ import CTA from "@/components/cta";
 import Introductory from "./home/sections/introductory";
 import MembershipGrid from "./home/sections/membership";
 import HomeSchema from "@/components/schema/HomeSchema";
+import HomeFAQSchema from "@/components/schema/HomeFAQSchema";
 import Hero1 from "./home/sections/hero1";
 import Hero2 from "./home/sections/hero2";
 import Hero3 from "./home/sections/hero3";
@@ -34,6 +35,7 @@ export default function Page() {
   return (
     <>
       <HomeSchema />
+      <HomeFAQSchema />
       <main className="flex flex-col overflow-x-hidden">
         <Hero1 />
         <Hero2 />

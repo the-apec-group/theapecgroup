@@ -15,8 +15,11 @@ export default function EnvironmentalComplianceSchema() {
           "Environmental compliance services for petroleum systems, ensuring regulatory safety and reliability across Georgia, Texas, and Atlanta.",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "Main Office - Tucker, GA; Branch Office - Houston, TX",
-          "addressCountry": "US",
+          "streetAddress": "4732-E North Royal Atlanta Drive",
+          "addressLocality": "Tucker",
+          "addressRegion": "GA",
+          "postalCode": "30084",
+          "addressCountry": "US"
         },
         "areaServed": [
           { "@type": "Place", "name": "Georgia" },

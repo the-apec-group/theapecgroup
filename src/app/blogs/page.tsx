@@ -4,6 +4,7 @@ import { Metadata } from "next";
 import AccordionBlogs from "./sections/accordion";
 import CTA from "@/components/cta";
 import BlogSchema from "@/components/schema/BlogsSchema";
+import BlogsFAQSchema from "@/components/schema/BlogsFAQSchema";
 import IntroBlog from "./sections/intro";
 
 export const metadata: Metadata = {
@@ -35,6 +36,7 @@ const BlogsPage: React.FC = () => {
   return (
     <div className="flex flex-col">
       <BlogSchema />
+      <BlogsFAQSchema />
       <Hero />
       <IntroBlog />
       <BlogMain />
