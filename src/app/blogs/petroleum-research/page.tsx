@@ -2,19 +2,27 @@ import Main from "./sections/main";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Petroleum Research: Key Focus Areas & Innovation",
-  description: "See how petroleum research is shaping safer, cleaner energy. From extraction to renewables, discover what top institutes are studying.",
-  robots: 'index,follow',
+  title: "Petroleum Research: What's Being Studied Now | APEC Group",
+  description:
+    "From drilling efficiency to environmental impact — see the research shaping the future of the petroleum industry. Insights from The APEC Group.",
+  robots: "index, follow",
   alternates: {
-    canonical: 'https://www.theapecgroup.com/blogs/petroleum-research',
+    canonical: "https://www.theapecgroup.com/blogs/petroleum-research",
   },
   openGraph: {
-    title: "Petroleum Research: Key Focus Areas & Innovation",
-    description: "See how petroleum research is shaping safer, cleaner energy. From extraction to renewables, discover what top institutes are studying.",
+    title: "Petroleum Research Industry: What Are They Studying?",
+    description: "Exploration, extraction, and refining research aimed at safer, more sustainable petroleum production.",
+    type: "article",
+    images: [
+      {
+        url: "https://www.theapecgroup.com/images/apec-og-image.png",
+      },
+    ],
   },
   twitter: {
-    title: "Petroleum Research: Key Focus Areas & Innovation",
-    description: "See how petroleum research is shaping safer, cleaner energy. From extraction to renewables, discover what top institutes are studying.",
+    card: "summary",
+    title: "What's Being Studied in Petroleum Research",
+    description: "A look at the research driving safer, more sustainable oil and gas production.",
   },
 };
 
