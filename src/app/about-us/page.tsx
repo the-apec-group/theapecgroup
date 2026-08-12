@@ -7,20 +7,22 @@ import OrganizationSchema from "@/components/schema/OrganizationSchema";
 import MissionVisionValues from "./sections/main";
 
 export const metadata: Metadata = {
-  title: "About The APEC Group | Petroleum Services",
+  title: "About APEC | Atlanta's One Stop Shop for Petroleum Equipment",
   description:
-    "Discover The APEC Group’s legacy in petroleum services since 1989. Explore our innovative energy solutions and commitment to excellence.",
-  robots: "index,follow",
+    "Meet The APEC Group — Atlanta's trusted one stop shop for petroleum equipment since 1989, with a second office serving the Houston, TX market.",
+  robots: "index, follow",
   alternates: {
     canonical: "https://www.theapecgroup.com/about-us",
   },
   openGraph: {
-    title: "About The APEC Group | Petroleum Services",
-    description: "Discover The APEC Group’s legacy in petroleum services since 1989. Explore our innovative energy solutions and commitment to excellence.",
+    title: "About The APEC Group | Petroleum Equipment Since 1989",
+    description: "Atlanta's trusted one stop shop for petroleum equipment since 1989, with a second office serving the Houston, TX market.",
+    type: "website",
   },
   twitter: {
-    title: "About The APEC Group | Petroleum Services",
-    description: "Discover The APEC Group’s legacy in petroleum services since 1989. Explore our innovative energy solutions and commitment to excellence.",
+    card: "summary",
+    title: "About APEC | Atlanta's One Stop Shop for Petroleum Equipment",
+    description: "Meet The APEC Group — Atlanta's trusted one stop shop for petroleum equipment since 1989, with a second office serving Houston, TX.",
   },
 };
 
