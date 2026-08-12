@@ -2,19 +2,27 @@ import Main from "./sections/main";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Petroleum Industry Segments Explained Clearly",
-  description: "Explore the main petroleum industry segments—upstream, midstream, and downstream—and how they work together to fuel the economy.",
-  robots: 'index,follow',
+  title: "Upstream, Midstream & Downstream Explained | APEC Group",
+  description:
+    "A breakdown of the petroleum industry's three core segments — exploration, transport, and refining — from Atlanta's petroleum equipment experts.",
+  robots: "index, follow",
   alternates: {
-    canonical: 'https://www.theapecgroup.com/blogs',
+    canonical: "https://www.theapecgroup.com/blogs/petroleum-industry-segments",
   },
   openGraph: {
-    title: "Petroleum Industry Segments Explained Clearly",
-    description: "Explore the main petroleum industry segments—upstream, midstream, and downstream—and how they work together to fuel the economy.",
+    title: "Main Parts of the Petroleum Industry",
+    description: "Upstream exploration, midstream transport, downstream refining — how the petroleum industry's three segments work together.",
+    type: "article",
+    images: [
+      {
+        url: "https://www.theapecgroup.com/images/apec-og-image.png",
+      },
+    ],
   },
   twitter: {
-    title: "Petroleum Industry Segments Explained Clearly",
-    description: "Explore the main petroleum industry segments—upstream, midstream, and downstream—and how they work together to fuel the economy.",
+    card: "summary",
+    title: "The 3 Segments of the Petroleum Industry",
+    description: "Upstream, midstream, downstream — a plain-language breakdown of how the industry works.",
   },
 };
 
