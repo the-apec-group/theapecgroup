@@ -322,7 +322,7 @@ const Hero1: React.FC = () => {
               max-w-xs md:max-w-md lg:max-w-xl xl:max-w-3xl 2xl:max-w-4xl mb-7"
             style={{ fontFamily: "'Georgia', serif" }}
           >
-            Your{" "}
+            Atlanta&apos;s{" "}
             <motion.span
               className="relative inline-block"
               initial={{ opacity: 0 }}
@@ -336,7 +336,7 @@ const Hero1: React.FC = () => {
                     "0 0 60px rgba(198,41,49,0.7), 0 0 120px rgba(198,41,49,0.3), 0 2px 8px rgba(0,0,0,0.8)",
                 }}
               >
-                One-Stop Shop
+                One Stop Shop
               </span>
               {/* Animated underline accent */}
               <motion.span
@@ -350,7 +350,7 @@ const Hero1: React.FC = () => {
               />
             </motion.span>
             <br />
-            for Petroleum Excellence.
+            for Petroleum Equipment.
           </motion.h1>
 
           {/* Body copy */}
@@ -360,9 +360,9 @@ const Hero1: React.FC = () => {
             transition={{ duration: 0.8, delay: 0.35, ease: [0.22, 1, 0.36, 1] }}
             className="text-white/75 text-sm lg:text-base leading-relaxed max-w-xs md:max-w-sm lg:max-w-md mb-10 drop-shadow-lg font-medium"
           >
-            Protecting your business, customers, and future — from construction
-            and compliance to financing and electrical, all under one trusted
-            roof.
+            Protecting your business, customers, and future since 1989 — construction,
+            compliance, financing, and electrical, all under one trusted
+            roof. Also serving Houston, TX.
           </motion.p>
 
           {/* CTAs */}
@@ -503,17 +503,17 @@ const Hero1: React.FC = () => {
             className="text-white font-black leading-[1.05] tracking-tight text-4xl mb-5"
             style={{ fontFamily: "'Georgia', serif" }}
           >
-            Your{" "}
+            Atlanta&apos;s{" "}
             <span
               className="text-[#c62931]"
               style={{
                 textShadow: "0 0 40px rgba(198,41,49,0.5)",
               }}
             >
-              One-Stop Shop
+              One Stop Shop
             </span>
             <br />
-            for Petroleum Excellence.
+            for Petroleum Equipment.
           </motion.h1>
 
           {/* Body */}
@@ -524,9 +524,9 @@ const Hero1: React.FC = () => {
             transition={{ duration: 0.7, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
             className="text-white/50 text-sm leading-relaxed mb-8"
           >
-            Protecting your business, customers, and future — from construction
-            and compliance to financing and electrical, all under one trusted
-            roof.
+            Protecting your business, customers, and future since 1989 — construction,
+            compliance, financing, and electrical, all under one trusted
+            roof. Also serving Houston, TX.
           </motion.p>
 
           {/* CTAs */}

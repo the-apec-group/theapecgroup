@@ -64,9 +64,10 @@ const About: React.FC = () => {
             <div className="space-y-4 mb-10">
               <p className="text-[#111]/60 text-base leading-relaxed">
                 Founded as Atlanta Petroleum Equipment Company in 1989, APEC has
-                evolved from a small service provider into an industry leader —
-                offering full-spectrum petroleum equipment, installation, and
-                support services.
+                grown from a small Georgia service provider into a full-spectrum
+                petroleum equipment company with a second office in Houston, TX —
+                offering installation, construction, compliance, and support
+                services across both regions.
               </p>
               <p className="text-[#111]/60 text-base leading-relaxed">
                 Our commitment to quality and progress drives us forward. As the
