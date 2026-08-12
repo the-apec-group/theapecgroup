@@ -7,20 +7,27 @@ import IntroCareers from "./sections/intro";
 import AccordionCareers from "./sections/accordion";
 
 export const metadata: Metadata = {
-  title: "Petroleum Companies Jobs | APEC Careers",
+  title: "Careers at APEC | Petroleum Jobs in Atlanta, GA",
   description:
-    "Petroleum companies jobs at APEC offer careers in fuel systems, construction, compliance, and energy services. Join a trusted industry leader.",
-  robots: "index,follow",
+    "Join The APEC Group — careers in fuel systems, construction, and compliance at Atlanta's one stop shop for petroleum equipment since 1989.",
+  robots: "index, follow",
   alternates: {
     canonical: "https://www.theapecgroup.com/petroleum-companies-jobs",
   },
   openGraph: {
-    title: "Petroleum Companies Jobs | APEC Careers",
-    description: "Petroleum companies jobs at APEC offer careers in fuel systems, construction, compliance, and energy services. Join a trusted industry leader.",
+    title: "Careers at The APEC Group | Atlanta, GA",
+    description: "Openings in operations, compliance, and delivery at Atlanta's trusted petroleum equipment company since 1989.",
+    type: "website",
+    images: [
+      {
+        url: "https://www.theapecgroup.com/images/apec-og-image.png",
+      },
+    ],
   },
   twitter: {
-    title: "Petroleum Companies Jobs | APEC Careers",
-    description: "Petroleum companies jobs at APEC offer careers in fuel systems, construction, compliance, and energy services. Join a trusted industry leader.",
+    card: "summary",
+    title: "Careers at APEC | Atlanta, GA",
+    description: "Join Atlanta's one stop shop for petroleum equipment — openings in operations, compliance, and delivery.",
   },
 };
 
