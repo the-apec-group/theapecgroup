@@ -33,6 +33,32 @@ const nextConfig: NextConfig = {
       },
     ]
   },
+  async redirects() {
+    return [
+      {
+        source: '/petroleum-research-industry',
+        destination: '/blogs/petroleum-research',
+        permanent: true, // 301 redirect
+      },
+      {
+        source: '/portfolio-item/construction',
+        destination: '/services/gas-station-construction',
+        permanent: true,
+      },
+      // Optional: Catch requests specifically from the GoDaddy domain if it points to this app
+      {
+        source: '/:path*',
+        has: [
+          {
+            type: 'host',
+            value: 'theapecgroup.godaddysites.com',
+          },
+        ],
+        destination: 'https://www.theapecgroup.com/:path*',
+        permanent: true,
+      }
+    ];
+  },
 };
 
 export default withSentryConfig(nextConfig, {
