@@ -2,19 +2,27 @@ import Main from "./sections/main";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Top Gas Station Financing Options in Atlanta",
-  description: "Looking to build a gas station? Find the best gas station financing companies in Atlanta offering expert advice, equipment, and support.",
-  robots: 'index,follow',
+  title: "Best Gas Station Financing Companies in Atlanta | APEC",
+  description:
+    "Compare top gas station financing options in Atlanta, GA — and see how APEC helps fuel retailers fund construction and equipment upgrades.",
+  robots: "index, follow",
   alternates: {
-    canonical: 'https://www.theapecgroup.com/blogs',
+    canonical: "https://www.theapecgroup.com/blogs/gas-station-financing-atlanta",
   },
   openGraph: {
     title: "Top Gas Station Financing Options in Atlanta",
-    description: "Looking to build a gas station? Find the best gas station financing companies in Atlanta offering expert advice, equipment, and support.",
+    description: "A look at the best gas station financing companies in Atlanta, GA — and how to fund your fueling site project.",
+    type: "article",
+    images: [
+      {
+        url: "https://www.theapecgroup.com/images/apec-og-image.png",
+      },
+    ],
   },
   twitter: {
-    title: "Top Gas Station Financing Options in Atlanta",
-    description: "Looking to build a gas station? Find the best gas station financing companies in Atlanta offering expert advice, equipment, and support.",
+    card: "summary",
+    title: "Best Gas Station Financing in Atlanta, GA",
+    description: "Comparing top financing options for gas station construction and upgrades in Atlanta.",
   },
 };
 
