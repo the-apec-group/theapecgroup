@@ -6,20 +6,27 @@ import AccordionElectrical from "./sections/accordion";
 import CTA from "@/components/cta";
 
 export const metadata: Metadata = {
-  title: "Gas Station Electrical Contractors | APEC Electrical Services",
+  title: "Gas Station Electrical Services | Atlanta, GA",
   description:
-    "Trusted gas station electrical contractors. APEC delivers safe, code-compliant installations, canopy lighting, wiring & 24/7 support for fuel stations.",
-  robots: "index,follow",
+    "Licensed electrical installation and repair for fueling sites from Atlanta's one stop shop for petroleum equipment. Also serving Houston, TX.",
+  robots: "index, follow",
   alternates: {
     canonical: "https://www.theapecgroup.com/services/gas-station-electrical",
   },
   openGraph: {
-    title: "Gas Station Electrical Contractors | APEC Electrical Services",
-    description: "Trusted gas station electrical contractors. APEC delivers safe, code-compliant installations, canopy lighting, wiring & 24/7 support for fuel stations.",
+    title: "Gas Station Electrical Services | Atlanta, GA",
+    description: "Safe, code-compliant electrical work for fuel retailers — from Atlanta's trusted petroleum equipment partner since 1989.",
+    type: "website",
+    images: [
+      {
+        url: "https://www.theapecgroup.com/images/apec-og-image.png",
+      },
+    ],
   },
   twitter: {
-    title: "Gas Station Electrical Contractors | APEC Electrical Services",
-    description: "Trusted gas station electrical contractors. APEC delivers safe, code-compliant installations, canopy lighting, wiring & 24/7 support for fuel stations.",
+    card: "summary",
+    title: "Gas Station Electrical | Atlanta, GA",
+    description: "Licensed electrical installation and repair for fueling sites from Atlanta's one stop shop for petroleum equipment.",
   },
 };
 
