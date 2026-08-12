@@ -7,26 +7,22 @@ import { Users, CheckSquare, Medal, Handshake } from "lucide-react";
 const features = [
   {
     title: "Team",
-    quote: "Teamwork is at the heart of great achievement.",
-    author: "John C. Maxwell",
+    description: "Our certified professionals bring decades of combined expertise to every project.",
     icon: Users,
   },
   {
     title: "Execution",
-    quote: "You can't build a reputation on what you are going to do.",
-    author: "Henry Ford",
+    description: "We deliver turnkey solutions on time, maintaining an unblemished safety record.",
     icon: CheckSquare,
   },
   {
     title: "Experience",
-    quote: "Experience is the teacher of all things.",
-    author: "Julius Caesar",
+    description: "Since 1989, we have partnered with top fuel retailers across the Southeast.",
     icon: Medal,
   },
   {
     title: "Service",
-    quote: "Great customer service means honoring the customer.",
-    author: "Chris LoCurto",
+    description: "We provide dedicated, long-term support to ensure your operations run flawlessly.",
     icon: Handshake,
   },
 ];
@@ -89,7 +85,7 @@ const FeatureBoxes: React.FC = () => {
           ref={ref}
           className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"
         >
-          {features.map(({ title, quote, author, icon: Icon }, index) => (
+          {features.map(({ title, description, icon: Icon }, index) => (
             <motion.div
               key={title}
               initial={{ opacity: 0, y: 32 }}
@@ -116,17 +112,9 @@ const FeatureBoxes: React.FC = () => {
                 {title}
               </h3>
 
-              {/* Quote */}
-              <p className="text-sm text-[#111]/50 leading-relaxed italic flex-1">
-                &ldquo;{quote}&rdquo;
-              </p>
-
-              {/* Divider */}
-              <div className="mt-5 mb-4 h-px bg-[#111]/[0.07]" />
-
-              {/* Author */}
-              <p className="text-xs font-bold tracking-widest uppercase text-[#c62931]/60">
-                — {author}
+              {/* Description */}
+              <p className="text-sm text-[#111]/60 leading-relaxed flex-1">
+                {description}
               </p>
             </motion.div>
           ))}
