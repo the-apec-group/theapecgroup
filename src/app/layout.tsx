@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     siteName: 'The APEC Group',
     images: [
       {
-        url: '/logos/APEC.webp',
+        url: '/images/apec-og-image.png',
         width: 1200,
         height: 630,
         alt: 'The APEC Group Preview',
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'The APEC Group | Petroleum Solutions',
     description: 'One-stop-shop for all petroleum needs — fuels, tanks, pumps, compliance, and emergency services.',
-    images: ['/logos/APEC.webp'],
+    images: ['/images/apec-og-image.png'],
   },
   icons: {
     icon: [
