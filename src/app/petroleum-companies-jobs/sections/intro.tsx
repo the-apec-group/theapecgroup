@@ -7,11 +7,11 @@ import CheckmarkBadge from "@/components/checkmarkBadge";
 import { fadeUp } from "@/lib/animations";
 
 const checklistItems = [
-  "Long-term careers in fuel infrastructure and petroleum construction",
-  "Hands-on work: gas station builds, tank installations, system upgrades",
-  "Team-first culture with a serious focus on safety",
-  "Projects throughout Georgia",
-  "35+ years of proven leadership and client trust",
+  "Real career paths — foreman, technician, project management, not just entry-level roles",
+  "Hands-on training in a skilled trade that's always in demand",
+  "Team-first culture with a serious focus on safety and looking out for each other",
+  "Steady work across Georgia, with growth potential into the Houston office",
+  "35+ years of stability and proven leadership in the petroleum equipment industry",
 ];
 
 const badges = [

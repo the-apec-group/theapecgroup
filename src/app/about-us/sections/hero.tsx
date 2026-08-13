@@ -32,7 +32,7 @@ const Hero: React.FC = () => {
           </span>
         </>
       }
-      subtext="One-Stop-Shop for all your Petroleum needs — 35+ years of trusted service across Georgia."
+      subtext="One Stop Shop for all your petroleum needs — 35+ years of trusted service across Georgia and Texas."
       buttonLabel="Explore More"
       onButtonClick={scrollToContent}
     />

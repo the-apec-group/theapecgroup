@@ -20,6 +20,11 @@ export const metadata: Metadata = {
     title: "Contact The APEC Group | Atlanta, GA & Houston, TX",
     description: "Get a free consultation with Atlanta's one stop shop for petroleum equipment. Call 855-444-2732 or request a quote online.",
     type: "website",
+    images: [
+      {
+        url: "https://www.theapecgroup.com/images/apec-og-image.png",
+      },
+    ],
   },
   twitter: {
     card: "summary",

@@ -49,7 +49,7 @@ const ChooseUs: React.FC = () => (
             offers a diverse range of services — from canopy imaging and
             installation to environmental compliance inspections, C-store
             renovations, EV charging solutions, remote site monitoring, and
-            digital marketing for dispensaries.
+            digital marketing for fuel dispensers.
           </motion.p>
 
           <motion.p
@@ -62,7 +62,7 @@ const ChooseUs: React.FC = () => (
             </span>{" "}
             and{" "}
             <span className="font-semibold text-[#111]/80">Houston, Texas</span>
-            , we proudly serve clients nationwide — delivering results backed by
+            , we serve fuel retailers and operators across both regions — delivering results backed by
             decades of expertise and a commitment to excellence.
           </motion.p>
         </div>
