@@ -1,40 +1,40 @@
 "use client";
 
 import React from "react";
-import Image from "next/image";
 import { motion } from "framer-motion";
-import { HardHat } from "lucide-react";
 import { fadeUp } from "@/lib/animations";
 
 type TeamMember = {
   name: string;
   title: string;
-  image?: string;
+  initials: string;
+  description?: string;
 };
 
 const teamMembers: TeamMember[] = [
-  {
-    name: 'Mehboob "Ali" Husain',
-    title: "President",
-    image: "/placeholders/profile.png",
+  { 
+    name: 'Mehboob "Ali" Husain', 
+    title: "President", 
+    initials: "MH",
+    description: "Guiding APEC with decades of industry expertise and a steadfast commitment to delivering premium petroleum solutions."
   },
-  {
-    name: "Mavis Brown",
-    title: "Controller",
-    image: "/placeholders/profile.png",
+  { 
+    name: "Mavis Brown", 
+    title: "Controller", 
+    initials: "MB",
+    description: "Overseeing all financial operations and ensuring sustainable growth across our Georgia and Texas divisions."
   },
-  { name: "Earl Sego", title: "VP of Construction" },
-  { name: "Ron Brown", title: "Service Manager" },
-  { name: "Dami Ajasa", title: "Operations Manager" },
-  { name: "Jorge Salazar", title: "COO Imaging & Canopies" },
-  { name: "Walid Bayoumi", title: "Sales Executive" },
-  { name: "Rani Sonpari", title: "Customer Care" },
-  { name: "Billy Boulware", title: "Asst. Service Manager" },
-  { name: "Peggy Hulka", title: "POS Manager" },
-  { name: "Michael Henning", title: "Parts Specialist" },
-  { name: "Wade LeComte", title: "Commercial Sales Executive" },
+  { name: "Earl Sego", title: "VP of Construction", initials: "ES" },
+  { name: "Ron Brown", title: "Service Manager", initials: "RB" },
+  { name: "Dami Ajasa", title: "Operations Manager", initials: "DA" },
+  { name: "Jorge Salazar", title: "COO Imaging & Canopies", initials: "JS" },
+  { name: "Walid Bayoumi", title: "Sales Executive", initials: "WB" },
+  { name: "Rani Sonpari", title: "Customer Care", initials: "RS" },
+  { name: "Billy Boulware", title: "Asst. Service Manager", initials: "BB" },
+  { name: "Peggy Hulka", title: "POS Manager", initials: "PH" },
+  { name: "Michael Henning", title: "Parts Specialist", initials: "MH" },
+  { name: "Wade LeComte", title: "Commercial Sales Executive", initials: "WL" },
 ];
-
 
 const TeamPage: React.FC = () => {
   const execs = teamMembers.slice(0, 2);
@@ -77,80 +77,83 @@ const TeamPage: React.FC = () => {
           <div className="mt-10 h-px bg-[#111]/[0.08]" />
         </motion.div>
 
-        {/* Top Executives */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-5 max-w-2xl">
+        {/* Top Executives (Typography Focus) */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
           {execs.map((member, i) => (
             <motion.div
               key={member.name}
               {...fadeUp(0.08 + i * 0.08)}
-              className="group relative flex flex-col border border-[#111]/[0.08] hover:border-[#c62931]/60 bg-white rounded-2xl overflow-hidden transition-all duration-500 hover:shadow-2xl"
+              className="group relative flex flex-col p-10 lg:p-12 border border-[#111]/[0.08] hover:border-[#c62931]/40 bg-white rounded-3xl overflow-hidden transition-all duration-500 hover:shadow-2xl"
             >
+              {/* Decorative Background */}
+              <div className="absolute -top-24 -right-24 w-64 h-64 bg-gradient-to-br from-[#c62931]/5 to-[#c62931]/0 rounded-full blur-3xl group-hover:bg-[#c62931]/10 transition-colors duration-700 pointer-events-none" />
+              
               {/* Red left-edge reveal */}
-              <div className="absolute left-0 top-0 bottom-0 w-[3px] bg-[#c62931] scale-y-0 group-hover:scale-y-100 origin-bottom transition-transform duration-300 ease-out z-10" />
+              <div className="absolute left-0 top-0 bottom-0 w-[4px] bg-[#c62931] scale-y-0 group-hover:scale-y-100 origin-bottom transition-transform duration-500 ease-out z-10" />
 
-              {/* Image */}
-              <div className="relative w-full h-64 bg-[#f7f5f2] overflow-hidden">
-                <Image
-                  src={member.image || "/placeholders/profile.png"}
-                  alt={member.name}
-                  fill
-                  className="object-cover object-top group-hover:scale-[1.03] transition-transform duration-700"
-                  sizes="(max-width: 640px) 100vw, 50vw"
-                  priority={i === 0}
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-white via-transparent to-transparent" />
+              <div className="flex items-center gap-6 mb-8">
+                {/* Monogram Avatar */}
+                <div className="flex-shrink-0 flex items-center justify-center w-20 h-20 rounded-full bg-gradient-to-br from-[#c62931] to-[#8b1c22] text-white shadow-xl shadow-[#c62931]/20 group-hover:shadow-[#c62931]/40 transition-shadow duration-500">
+                  <span className="text-2xl font-black tracking-wider" style={{ fontFamily: "'Georgia', serif" }}>
+                    {member.initials}
+                  </span>
+                </div>
+                
+                <div className="flex flex-col">
+                  <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931] mb-2">
+                    {member.title}
+                  </span>
+                  <h3
+                    className="text-3xl font-black text-[#111] tracking-tight"
+                    style={{ fontFamily: "'Georgia', serif" }}
+                  >
+                    {member.name}
+                  </h3>
+                </div>
               </div>
-
-              {/* Info */}
-              <div className="p-6">
-                <span className="text-[10px] font-bold tracking-[0.2em] uppercase text-[#c62931]/60 mb-1 block">
-                  {member.title}
-                </span>
-                <h3
-                  className="text-xl font-black text-[#111] group-hover:text-[#c62931] tracking-tight transition-colors duration-300"
-                  style={{ fontFamily: "'Georgia', serif" }}
-                >
-                  {member.name}
-                </h3>
-              </div>
+              
+              <p className="text-[#111]/50 leading-relaxed text-sm max-w-sm mt-auto">
+                {member.description}
+              </p>
             </motion.div>
           ))}
         </div>
 
         {/* Team divider */}
-        <motion.div {...fadeUp(0.1)} className="flex items-center gap-4 mb-5">
+        <motion.div {...fadeUp(0.1)} className="flex items-center gap-4 mb-10">
           <div className="flex-1 h-px bg-[#111]/[0.08]" />
-          <span className="text-[10px] font-bold tracking-[0.2em] uppercase text-[#111]/30">
-            Team
+          <span className="text-[10px] font-bold tracking-[0.25em] uppercase text-[#111]/40">
+            Operations & Sales Team
           </span>
           <div className="flex-1 h-px bg-[#111]/[0.08]" />
         </motion.div>
 
         {/* Other Team Members */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
           {others.map((member, i) => (
             <motion.div
               key={member.name}
-              {...fadeUp(0.05 + (i % 3) * 0.07)}
-              className="group relative flex items-center gap-4 border border-[#111]/[0.08] hover:border-[#c62931]/50 bg-white rounded-2xl px-5 py-4 transition-all duration-300 hover:shadow-lg overflow-hidden"
+              {...fadeUp(0.1 + (i % 4) * 0.05)}
+              className="group relative flex items-center gap-5 border border-[#111]/[0.05] hover:border-[#c62931]/30 bg-white/70 hover:bg-white rounded-2xl p-5 transition-all duration-300 hover:shadow-[0_8px_30px_rgba(198,41,49,0.06)] overflow-hidden"
             >
-              {/* Red left-edge reveal */}
-              <div className="absolute left-0 top-0 bottom-0 w-[3px] bg-[#c62931] scale-y-0 group-hover:scale-y-100 origin-bottom transition-transform duration-300 ease-out" />
+              <div className="absolute inset-0 bg-gradient-to-r from-[#c62931]/0 via-[#c62931]/[0.02] to-[#c62931]/0 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-1000 ease-in-out pointer-events-none" />
 
-              {/* Avatar */}
-              <span className="flex-shrink-0 flex items-center justify-center w-10 h-10 rounded-xl border border-[#111]/[0.08] group-hover:border-[#c62931]/30 bg-[#f7f5f2] group-hover:bg-[#c62931]/5 transition-all duration-300">
-                <HardHat className="w-4 h-4 text-[#111]/30 group-hover:text-[#c62931] transition-colors duration-300" />
+              {/* Avatar Monogram */}
+              <span className="flex-shrink-0 flex items-center justify-center w-12 h-12 rounded-xl bg-[#f7f5f2] group-hover:bg-[#c62931]/10 text-[#111]/40 group-hover:text-[#c62931] transition-colors duration-300">
+                <span className="text-sm font-bold tracking-wider" style={{ fontFamily: "'Georgia', serif" }}>
+                  {member.initials}
+                </span>
               </span>
 
               {/* Text */}
-              <div className="min-w-0 flex flex-col">
+              <div className="min-w-0 flex flex-col justify-center">
                 <h3
-                  className="text-sm font-black text-[#111] group-hover:text-[#c62931] truncate tracking-tight transition-colors duration-300"
+                  className="text-base font-bold text-[#111] group-hover:text-[#c62931] truncate tracking-tight transition-colors duration-300"
                   style={{ fontFamily: "'Georgia', serif" }}
                 >
                   {member.name}
                 </h3>
-                <p className="text-xs text-[#111]/40 mt-0.5 tracking-wide uppercase truncate">
+                <p className="text-[10px] font-bold text-[#111]/40 mt-1 tracking-widest uppercase truncate">
                   {member.title}
                 </p>
               </div>
