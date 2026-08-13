@@ -8,13 +8,13 @@ const items: AccordionItem[] = [
     id: "one",
     title: "Who do you serve with your electrical services?",
     content:
-      "We support gas stations, petroleum facilities, fleet yards, and convenience store operators.",
+      "We support gas stations, petroleum facilities, fleet yards, and convenience store operators across Georgia — from single-site independent operators to multi-location chains needing standardized electrical systems across every location.",
   },
   {
     id: "two",
     title: "Do you handle both new builds and existing stations?",
     content:
-      "Yes — we provide turnkey installations for new fuel stations and upgrades for existing sites.",
+      "Yes — we provide turnkey electrical installations for new fuel stations and retrofit or upgrade work for existing sites, including bringing older stations up to current code without a full rebuild.",
   },
   {
     id: "three",

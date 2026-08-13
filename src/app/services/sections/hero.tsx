@@ -32,7 +32,7 @@ const Hero: React.FC = () => {
           </span>
         </>
       }
-      subtext="Decades of expertise delivering petroleum equipment solutions across Georgia — trusted by fuel retailers, distributors, and fleet operators to keep their businesses running strong."
+      subtext="Decades of expertise delivering petroleum equipment solutions across Georgia and Texas — trusted by fuel retailers, distributors, and fleet operators to keep their businesses running strong."
       buttonLabel="Explore Services"
       onButtonClick={scrollToContent}
     />

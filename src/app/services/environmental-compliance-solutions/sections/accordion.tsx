@@ -8,13 +8,13 @@ const items: AccordionItem[] = [
     id: "one",
     title: "Who do you serve with your environmental compliance services?",
     content:
-      "We support gas stations, fleet yards, fuel distributors, C-stores, and other commercial fueling sites.",
+      "We support gas stations, fleet yards, fuel distributors, C-stores, and other commercial fueling sites across Georgia and Texas — handling everything from routine inspections to full remediation if a compliance issue is found.",
   },
   {
     id: "two",
     title: "Can you handle all compliance paperwork and permitting?",
     content:
-      "Yes — we take care of permits, reports, documentation, and liaising with regulators so you stay ahead.",
+      "Yes — we manage permits, reports, and documentation, and we liaise directly with regulators on your behalf, so a compliance deadline never catches you off guard.",
   },
   {
     id: "three",

@@ -29,13 +29,13 @@ const MainImaging: React.FC = () => (
         <span className="text-[#c62931]">Canopy Imaging?</span>
       </>
     }
-    whySubtext="35+ years of experience, licensed and insured."
+    whySubtext="35+ years turning canopies into brand landmarks across Georgia."
     checklistItems={[
-      "35+ years’ experience managing petroleum system compliance",
-      "Licensed, insured, and known for a spotless safety record",
-      "Complete solutions — inspections, permitting, testing, remediation",
-      "Trusted local experts on Georgia’s regulatory requirements",
-      "Compliance guarantee — we stand behind our work",
+      "35+ years designing and installing canopy branding across Georgia",
+      "In-house design, production, and installation — one team, start to finish",
+      "Weather-resistant materials built for Georgia's heat, storms, and UV exposure",
+      "LED lighting integration that cuts energy costs and boosts visibility at night",
+      "Refurbishment expertise — we can refresh an aging canopy without a full rebuild",
     ]}
     servicesHeading={
       <>
