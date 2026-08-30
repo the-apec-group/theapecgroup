@@ -102,3 +102,5 @@ The site is deployed automatically to **Vercel** on every push to the `main` bra
 ## License
 
 This is a private, proprietary project. All rights reserved &copy; The APEC Group.
+
+<!-- Vercel Trigger 20260831063339 -->
