@@ -10,6 +10,7 @@ const navLinks = [
   { label: "Financing", href: "/services/gas-station-financing" },
   { label: "Electrical", href: "/services/gas-station-electrical" },
   { label: "Compliance", href: "/services/environmental-compliance-solutions" },
+  { label: "Technical Glossary", href: "/glossary" },
   { label: "Careers", href: "/petroleum-companies-jobs" },
   { label: "Contact", href: "/contact-us" },
 ];

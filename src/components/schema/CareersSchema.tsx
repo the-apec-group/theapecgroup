@@ -1,4 +1,3 @@
-"use client";
 import SchemaMarkup from "./SchemaMarkup";
 
 export default function CareersSchema() {
@@ -10,10 +9,12 @@ export default function CareersSchema() {
         "@id": "https://www.theapecgroup.com/#organization",
         "name": "The APEC Group",
         "url": "https://www.theapecgroup.com",
-        "logo": "https://www.theapecgroup.com/logo.png",
+        "logo": "https://www.theapecgroup.com/logos/APEC.webp",
         "sameAs": [
-          "https://www.linkedin.com/company/theapecgroup/",
-          "https://www.facebook.com/theapecgroup/"
+          "https://www.facebook.com/people/APEC-Group/100078538340182/",
+          "https://www.linkedin.com/company/apec-group-petroleum-equipment-and-services",
+          "https://twitter.com/theapecgroup",
+          "https://www.instagram.com/the_apec_group/"
         ],
         "description":
           "Join APEC Group for petroleum careers in gas station construction, fuel delivery, and compliance across Georgia, Texas, and the Southeast.",
@@ -28,7 +29,7 @@ export default function CareersSchema() {
       },
       {
         "@type": "JobPosting",
-        "@id": "https://www.theapecgroup.com/careers#service-technician",
+        "@id": "https://www.theapecgroup.com/petroleum-companies-jobs#service-technician",
         "title": "Service Technician",
         "description":
           "Looking for an experienced technician with expertise in POS systems and fuel dispensers. Past certifications and at least two years of experience are required. Must be willing to work long hours and be on-call on weekends.",
@@ -41,8 +42,8 @@ export default function CareersSchema() {
           "@type": "Place",
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": "Main Office - Tucker, GA",
-            "addressLocality": "Atlanta",
+            "streetAddress": "4732-E North Royal Atlanta Drive",
+            "addressLocality": "Tucker",
             "addressRegion": "GA",
             "postalCode": "30084",
             "addressCountry": "US"
@@ -52,7 +53,7 @@ export default function CareersSchema() {
           "@type": "Country",
           "name": "United States"
         },
-        "validThrough": "2025-12-31T23:59",
+        "validThrough": "2026-12-31T23:59",
         "industry": "Petroleum Services",
         "identifier": {
           "@type": "PropertyValue",
@@ -62,7 +63,7 @@ export default function CareersSchema() {
       },
       {
         "@type": "FAQPage",
-        "@id": "https://www.theapecgroup.com/careers#faq",
+        "@id": "https://www.theapecgroup.com/petroleum-companies-jobs#faq",
         "mainEntity": [
           {
             "@type": "Question",

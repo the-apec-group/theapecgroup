@@ -1,4 +1,3 @@
-"use client";
 import SchemaMarkup from "./SchemaMarkup";
 
 export default function CanopyImagingSchema() {
@@ -6,20 +5,25 @@ export default function CanopyImagingSchema() {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "LocalBusiness",
-        "@id": "https://www.theapecgroup.com/#localbusiness",
+        "@type": ["LocalBusiness", "GeneralContractor", "ProfessionalService"],
+        "@id": "https://www.theapecgroup.com/#localbusiness-tucker",
         "name": "The APEC Group",
         "url": "https://www.theapecgroup.com",
         "telephone": "855-444-2732",
         "description":
-          "Custom canopy imaging solutions for gas stations in Georgia, Texas, and Atlanta. Design, production, and installation for standout branding.",
+          "Custom commercial gas station canopy design, fabrication, LED lighting, and re-imaging across Georgia, Texas, and the Southeast.",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "4732-E North Royal Atlanta Drive",
           "addressLocality": "Tucker",
           "addressRegion": "GA",
           "postalCode": "30084",
-          "addressCountry": "US"
+          "addressCountry": "US",
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 33.8560,
+          "longitude": -84.2155,
         },
         "areaServed": [
           { "@type": "Place", "name": "Georgia" },
@@ -29,12 +33,11 @@ export default function CanopyImagingSchema() {
       },
       {
         "@type": "Service",
-        "@id": "https://www.theapecgroup.com/canopy-imaging#service",
+        "@id":
+          "https://www.theapecgroup.com/services/canopy-imaging-solutions#service",
         "serviceType": "Canopy Imaging Solutions",
         "provider": {
-          "@type": "LocalBusiness",
-          "name": "The APEC Group",
-          "@id": "https://www.theapecgroup.com/#localbusiness",
+          "@id": "https://www.theapecgroup.com/#localbusiness-tucker",
         },
         "areaServed": [
           { "@type": "Place", "name": "Georgia" },
@@ -42,11 +45,12 @@ export default function CanopyImagingSchema() {
           { "@type": "Place", "name": "Atlanta" },
         ],
         "description":
-          "Full-service canopy imaging including custom design, production, installation, and refurbishment for gas stations.",
+          "Full-service canopy imaging including custom design, structural fabrication, ACM fascia panels, LED lighting, and brand re-imaging for retail gas stations.",
       },
       {
         "@type": "FAQPage",
-        "@id": "https://www.theapecgroup.com/canopy-imaging#faq",
+        "@id":
+          "https://www.theapecgroup.com/services/canopy-imaging-solutions#faq",
         "mainEntity": [
           {
             "@type": "Question",
@@ -54,7 +58,7 @@ export default function CanopyImagingSchema() {
             "acceptedAnswer": {
               "@type": "Answer",
               "text":
-                "Yes — we provide full-service canopy imaging from design to final install.",
+                "The APEC Group delivers turnkey canopy imaging solutions from custom architectural concept design and 3D brand renderings through structural steel engineering, fabrication, and certified field installation. We act as single-source contractor for independent retailers and major national fuel brands.",
             },
           },
           {
@@ -63,7 +67,7 @@ export default function CanopyImagingSchema() {
             "acceptedAnswer": {
               "@type": "Answer",
               "text":
-                "Absolutely — we can refurbish, rebrand, or upgrade your current canopy for a fresh new look.",
+                "The APEC Group refurbishes and re-images existing fueling canopies through structural fascia replacements, ACM (aluminum composite material) paneling, modern brand decals, and high-output LED under-canopy lighting. Re-imaging enhances curb appeal and increases daily customer traffic at a fraction of rebuild costs.",
             },
           },
           {
@@ -71,7 +75,8 @@ export default function CanopyImagingSchema() {
             "name": "Where do you offer canopy imaging services?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "We serve Georgia, Texas, and Atlanta with local expertise.",
+              "text":
+                "The APEC Group provides canopy fabrication, imaging, and re-branding services across Georgia, Texas, and neighboring Southeastern markets. Our installation crews are equipped with boom trucks, cranes, and certified rigging equipment to execute rapid site branding with minimal forecourt disruption.",
             },
           },
           {
@@ -80,7 +85,7 @@ export default function CanopyImagingSchema() {
             "acceptedAnswer": {
               "@type": "Answer",
               "text":
-                "Yes — we use high-quality, durable materials built to withstand the elements and keep your station looking sharp.",
+                "The APEC Group utilizes industrial-grade, weather-resistant aluminum composite panels, UV-stabilized architectural exterior vinyls, galvanized structural steel, and sealed IP67-rated exterior LED fixtures. Our materials are engineered to withstand high wind loads, intense UV exposure, and severe Southeastern weather conditions.",
             },
           },
           {
@@ -89,7 +94,7 @@ export default function CanopyImagingSchema() {
             "acceptedAnswer": {
               "@type": "Answer",
               "text":
-                "Yes — we can incorporate LED lighting and digital elements into your canopy design.",
+                "The APEC Group seamlessly integrates dimmable LED under-canopy fixtures, perimeter LED light bands, high-resolution electronic price displays, and digital pump-topper signage. All electrical lighting is installed by licensed commercial electricians to ensure full NEC hazardous location code compliance.",
             },
           },
         ],

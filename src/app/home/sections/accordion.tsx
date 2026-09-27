@@ -8,42 +8,44 @@ const items: AccordionItem[] = [
     id: "one",
     title: "Who do you serve?",
     content:
-      "APEC Group serves gas stations, fleet yards, fuel distributors, convenience stores, and commercial fueling sites across Georgia and Texas. Whether you operate a single site or a multi-location network, we work directly with owners, operators, and developers from initial planning through ongoing maintenance.",
+      "The APEC Group serves independent gas station owners, commercial fleet operators, fuel distributors, and convenience store chains across Georgia, Texas, and the Southeast. We deliver end-to-end petroleum equipment solutions, ground-up facility construction, EPA compliance testing, and 24/7 emergency dispatch services.",
   },
   {
     id: "two",
     title:
       "Do you supply petroleum products directly, or just install equipment?",
     content:
-      "Both. We supply fuels, lubricants, and alternative fuels, and we handle the complete equipment side too — tank installation and replacement, pump systems, fuel lines, monitoring technology, and environmental compliance. Most of our clients use us for both so they have one point of contact instead of juggling separate vendors.",
+      "The APEC Group provides turnkey petroleum solutions by delivering bulk wholesale fuels, lubricants, and DEF alongside full equipment contracting. We manage underground storage tank (UST) installations, fuel dispenser systems, electronic monitoring consoles, and ongoing environmental compliance through a single accountable partner.",
   },
   {
     id: "three",
     title: "Can you help me choose the right products or equipment?",
     content:
-      "Yes. We assess your site's specific needs, fuel types, and long-term growth plans to recommend safe, efficient, and future-ready solutions. Our goal is to ensure you install the right equipment the first time, saving you money and preventing headaches down the road.",
+      "Yes. Our petroleum engineering and equipment specialists evaluate site throughput, fuel chemistries, fleet profiles, and regulatory mandates to specify optimal equipment. We ensure complete compatibility across Wayne, Gilbarco, and Verifone systems while future-proofing infrastructure for alternative fuels and EV expansion.",
   },
   {
     id: "four",
     title: "Do you handle alternative fuels?",
-    content: "Yes, we design and install systems ready for ethanol blends, biodiesel, and other alternative fuels. As the petroleum landscape shifts, we make sure your infrastructure is flexible enough to handle new consumer demands without requiring constant retrofits.",
+    content:
+      "The APEC Group designs, installs, and certifies fueling infrastructure compatible with high-blend biofuels, E85 ethanol, biodiesel, and renewable diesel. Our certified technicians verify tank liner compatibility, dispenser hydraulics, and leak detection systems to satisfy federal EPA and state environmental standards.",
   },
   {
     id: "five",
     title: "Can you manage compliance?",
     content:
-      "100%. We handle all the permits, inspections, certified testing, and required documentation so you don't have to. We stay on top of the latest EPA and state-level regulations in both Georgia and Texas to ensure your site is never caught off guard.",
+      "The APEC Group manages comprehensive petroleum environmental compliance under federal EPA mandates, Georgia EPD rules, and Texas Commission on Environmental Quality (TCEQ) regulations. We oversee annual compliance testing, hydrostatic containment testing, ATG certifications, and agency documentation to keep stations operating penalty-free.",
   },
   {
     id: "six",
     title: "What if I have an emergency?",
     content:
-      "Call us immediately. Our dedicated emergency response team acts fast to limit damage, contain spills, and restore operations as quickly as possible. We prioritize minimizing your downtime and protecting your site's environmental safety.",
+      "The APEC Group operates a rapid 24/7 emergency response dispatch for fuel leaks, line ruptures, dispenser failures, and critical POS outages. Our certified hazardous-materials technicians quickly contain environmental risks, perform emergency system repairs, and restore operational retail fueling with minimal downtime.",
   },
   {
     id: "seven",
     title: "Do you handle full fueling site projects?",
-    content: "Yes — from the initial blueprints and permitting to construction and final sign-off, we manage the entire process. Our turnkey project management means you have a single, accountable partner delivering a fully operational site on schedule.",
+    content:
+      "The APEC Group acts as a licensed general contractor delivering turnkey commercial fueling facilities from raw ground to ribbon cutting. We oversee civil engineering, environmental permitting, underground storage tank burial, canopy steel erection, fuel dispenser commissioning, and final regulatory inspection sign-offs.",
   },
 ];
 

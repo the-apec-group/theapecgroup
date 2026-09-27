@@ -4,6 +4,7 @@ import { Metadata } from "next";
 import ServicesBoxLinks from "@/components/servicesLinks";
 import AccordionElectrical from "./sections/accordion";
 import CTA from "@/components/cta";
+import ElectricalSchema from "@/components/schema/ElectricalSchema";
 
 export const metadata: Metadata = {
   title: "Gas Station Electrical Services | Atlanta, GA",
@@ -33,6 +34,7 @@ export const metadata: Metadata = {
 const ServicesElectrical: React.FC = () => {
   return (
     <div className="flex flex-col">
+      <ElectricalSchema />
       <Hero />
       <MainElectrical />
       <AccordionElectrical />
