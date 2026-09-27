@@ -88,6 +88,8 @@ const Header: React.FC = () => {
               alt="APEC Group"
               width={227}
               height={208}
+              priority
+              loading="eager"
               className="relative w-auto h-16 lg:h-20 xl:h-24 transition-transform duration-300 group-hover:scale-105"
             />
           </Link>

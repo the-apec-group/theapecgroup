@@ -106,6 +106,7 @@ const About: React.FC = () => {
                 src="/home/chevron_canopy.webp"
                 alt="APEC Operations"
                 fill
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 45vw"
                 className="object-cover hover:scale-105 transition-transform duration-700"
               />
               {/* Overlay tint for depth */}
@@ -118,6 +119,7 @@ const About: React.FC = () => {
                 src="/home/green_pumps.webp"
                 alt="APEC Project"
                 fill
+                sizes="(max-width: 768px) 80vw, (max-width: 1200px) 35vw, 25vw"
                 className="object-cover hover:scale-110 transition-transform duration-700"
               />
             </div>
