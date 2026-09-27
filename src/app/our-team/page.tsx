@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Meet the APEC Team | Atlanta, GA",
     description:
-      "Project managers, engineers, and compliance specialists with 30+ years of combined experience in petroleum systems.",
+      "Project managers, engineers, and compliance specialists with 35+ years of combined experience in petroleum systems.",
     type: "website",
     images: [
       {

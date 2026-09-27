@@ -8,7 +8,7 @@ import { fadeUp } from "@/lib/animations";
 
 const checklistItems = [
   "Licensed, certified, and safety-trained professionals",
-  "30+ years of experience across construction, compliance, and maintenance",
+  "35+ years of experience across construction, compliance, and maintenance",
   "Deep knowledge of state and federal petroleum regulations",
   "Local expertise across Georgia",
   "Friendly, responsive, and solutions-focused",
@@ -57,7 +57,7 @@ const IntroTeam: React.FC = () => (
             </span>{" "}
             our strength lies in our people. From project managers and engineers
             to compliance specialists and service technicians, each member of
-            our team is dedicated to your success. With 30+ years of combined
+            our team is dedicated to your success. With 35+ years of combined
             experience in petroleum systems, our professionals are not only
             skilled — they’re deeply committed to safety, precision, and
             innovation.

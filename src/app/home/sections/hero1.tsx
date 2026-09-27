@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useState, useRef, useCallback } from "react";
-import { motion, useMotionValue, useSpring, animate } from "framer-motion";
+import { motion, useMotionValue, useSpring } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
@@ -20,53 +20,16 @@ interface Particle {
 
 interface StatItem {
   value: string;
-  numericValue: number;
-  suffix: string;
   label: string;
+  ariaLabel: string;
 }
 
 /* ─── DATA ────────────────────────────────────────────────────────────────── */
 const stats: StatItem[] = [
-  { value: "1989", numericValue: 1989, suffix: "", label: "Founded" },
-  { value: "30+", numericValue: 30, suffix: "+", label: "Years Experience" },
-  { value: "6", numericValue: 6, suffix: "", label: "Core Services" },
+  { value: "1989", label: "Founded", ariaLabel: "Founded 1989" },
+  { value: "35+", label: "Years Experience", ariaLabel: "35+ Years Experience" },
+  { value: "6", label: "Core Services", ariaLabel: "6 Core Services" },
 ];
-
-/* ─── ANIMATED COUNTER ────────────────────────────────────────────────────── */
-function AnimatedCounter({ target, suffix }: { target: number; suffix: string }) {
-  const [display, setDisplay] = useState(0);
-  const hasRun = useRef(false);
-  const ref = useRef<HTMLSpanElement>(null);
-
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting && !hasRun.current) {
-          hasRun.current = true;
-          const controls = animate(0, target, {
-            duration: 1.8,
-            ease: [0.16, 1, 0.3, 1],
-            onUpdate: (v) => setDisplay(Math.round(v)),
-          });
-          return () => controls.stop();
-        }
-      },
-      { threshold: 0.5 }
-    );
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, [target]);
-
-  return (
-    <span ref={ref}>
-      {display}
-      {suffix}
-    </span>
-  );
-}
 
 /* ─── PARTICLE FIELD ──────────────────────────────────────────────────────── */
 function ParticleField() {
@@ -169,6 +132,8 @@ function StatCard({ stat, index }: { stat: StatItem; index: number }) {
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.7, delay: 0.65 + index * 0.1, ease: [0.22, 1, 0.36, 1] }}
       className="relative flex flex-col items-start px-5 py-3 rounded-xl overflow-hidden"
+      role="group"
+      aria-label={stat.ariaLabel}
       style={{
         background: "rgba(255,255,255,0.04)",
         border: "1px solid rgba(255,255,255,0.08)",
@@ -183,12 +148,12 @@ function StatCard({ stat, index }: { stat: StatItem; index: number }) {
           transform: "translate(-30%, -30%)",
         }}
       />
-      <span className="text-2xl font-black text-white tracking-tight drop-shadow-lg relative z-10">
-        <AnimatedCounter target={stat.numericValue} suffix={stat.suffix} />
-      </span>
-      <span className="text-[10px] font-bold tracking-widest uppercase text-white/50 mt-0.5 relative z-10">
+      <div className="text-2xl font-black text-white tracking-tight drop-shadow-lg relative z-10">
+        {stat.value}
+      </div>
+      <div className="text-[10px] font-bold tracking-widest uppercase text-white/50 mt-0.5 relative z-10">
         {stat.label}
-      </span>
+      </div>
     </motion.div>
   );
 }
@@ -575,18 +540,20 @@ const Hero1: React.FC = () => {
             {stats.map((stat) => (
               <div
                 key={stat.label}
+                role="group"
+                aria-label={stat.ariaLabel}
                 className="flex flex-col items-center text-center rounded-xl py-3 px-2"
                 style={{
                   background: "rgba(255,255,255,0.03)",
                   border: "1px solid rgba(255,255,255,0.06)",
                 }}
               >
-                <span className="text-2xl font-black text-white tracking-tight">
-                  <AnimatedCounter target={stat.numericValue} suffix={stat.suffix} />
-                </span>
-                <span className="text-[9px] font-bold tracking-widest uppercase text-white/30 mt-0.5">
+                <div className="text-2xl font-black text-white tracking-tight">
+                  {stat.value}
+                </div>
+                <div className="text-[9px] font-bold tracking-widest uppercase text-white/30 mt-0.5">
                   {stat.label}
-                </span>
+                </div>
               </div>
             ))}
           </motion.div>

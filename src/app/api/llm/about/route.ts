@@ -5,6 +5,11 @@ export async function GET() {
 
 The APEC Group is a one-stop-shop for all petroleum needs — fuels, tanks, pumps, compliance, and emergency services.
 
+## Key Facts
+- **Founded**: 1989 (Atlanta Petroleum Equipment Company Inc)
+- **Experience**: 35+ Years of Proven Industry Leadership
+- **Core Services**: Gas Station Construction, Environmental Compliance, Petroleum Equipment, Tank Services, Electrical & Canopy Imaging, 24/7 Emergency Support
+
 ## Our Mission
 To provide seamless, start-to-finish petroleum services for convenience stores, commercial fueling operations, and industrial sites across the southern United States. By acting as a single point of contact and primary contractor, we remove the complexity of managing multiple vendors.
 
