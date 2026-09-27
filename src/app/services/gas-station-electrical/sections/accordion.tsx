@@ -8,31 +8,31 @@ const items: AccordionItem[] = [
     id: "one",
     title: "Who do you serve with your electrical services?",
     content:
-      "We support gas stations, petroleum facilities, fleet yards, and convenience store operators across Georgia — from single-site independent operators to multi-location chains needing standardized electrical systems across every location.",
+      "The APEC Group provides specialized commercial petroleum electrical services to retail gas stations, convenience store operators, commercial fleet depots, and wholesale fuel terminals across Georgia and Texas. We support single-store upgrades as well as enterprise multi-site electrical standardization programs.",
   },
   {
     id: "two",
     title: "Do you handle both new builds and existing stations?",
     content:
-      "Yes — we provide turnkey electrical installations for new fuel stations and retrofit or upgrade work for existing sites, including bringing older stations up to current code without a full rebuild.",
+      "The APEC Group delivers complete electrical contracting for ground-up fueling construction as well as electrical modernization for existing stations. We execute service panel upgrades, generator transfer switches, dispenser rewiring, and LED retrofits with zero unplanned interruptions to active fuel sales.",
   },
   {
     id: "three",
     title: "Are your services code-compliant?",
     content:
-      "Absolutely — we follow NEC, OSHA, and local codes to ensure 100% compliance and safety.",
+      "The APEC Group executes licensed commercial electrical work meeting National Electrical Code (NEC) hazardous-location standards (Class 1, Division 1 and 2), OSHA safety regulations, and local municipal codes for fuel dispensers, emergency shut-offs, canopy lighting, and automatic tank gauge consoles.",
   },
   {
     id: "four",
     title: "Do you install canopy and lot lighting?",
     content:
-      "Yes — we install and maintain canopy and parking lot lighting to keep your station safe and visible.",
+      "The APEC Group designs and installs high-efficiency, commercial-grade LED canopy fixtures, perimeter lot pole lights, building wall packs, and illuminated signage. Our photometric layouts maximize driver visibility and customer safety while drastically reducing monthly kilowatt-hour consumption for retail station owners.",
   },
   {
     id: "five",
     title: "Do you provide emergency electrical service?",
     content:
-      "Yes — our 24/7 emergency support keeps your fuel station online and prevents costly downtime.",
+      "The APEC Group operates 24/7 on-call emergency electrical support to resolve power outages, tripped dispenser breaker circuits, emergency stop (E-Stop) malfunctions, and tank monitor communication drops. Our master electricians troubleshoot hazardous petroleum wiring rapidly to restore revenue generation safely.",
   },
 ];
 

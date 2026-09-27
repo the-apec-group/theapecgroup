@@ -8,30 +8,31 @@ const items: AccordionItem[] = [
     id: "one",
     title: "Do you handle permits and compliance?",
     content:
-      "Yes — we manage the full permitting process from application through final inspection, including coordination with local fire marshals, environmental agencies, and zoning authorities. You won't need a separate permitting consultant.",
+      "The APEC Group manages comprehensive petroleum construction permitting and regulatory approvals across Georgia and Texas. We secure municipal zoning variances, environmental EPA and state clearances, Fire Marshal permits, SWPPP stormwater approvals, and final certificate of occupancy documentation for turnkey convenience store developments.",
   },
   {
     id: "two",
     title: "Can you design and build the entire station?",
     content:
-      "Absolutely — we handle design, permitting, construction, and final inspection as a single project. That means one point of contact and one team accountable for the whole build, rather than managing separate contractors for each phase.",
+      "The APEC Group delivers turnkey design-build construction for commercial fueling stations, truck stops, and convenience stores. We coordinate site civil engineering, underground storage tank (UST) installation, piping trenching, reinforced concrete paving, steel canopy erection, and fuel dispenser system commissioning under single-source accountability.",
   },
   {
     id: "three",
     title: "Where do you provide these services?",
-    content: "We provide full fueling site construction services across Georgia and Texas. Whether you are building a new station in the heart of Atlanta or expanding your footprint into Houston, our teams are equipped and licensed to handle your project.",
+    content:
+      "The APEC Group provides gas station construction and petroleum contracting throughout the Southeast, anchored by primary operations in Georgia (Atlanta, Tucker, Macon, Savannah) and Texas (Houston, Dallas-Fort Worth, Austin, San Antonio). Our regional crews mobilize with specialized heavy equipment for on-schedule project completion.",
   },
   {
     id: "four",
     title: "Do you build canopies and convenience store structures too?",
     content:
-      "Yes, we handle complete fueling site construction. This includes not just the underground tanks and dispensers, but also the full canopy installation and the complete build-out of the convenience store structure.",
+      "The APEC Group constructs complete retail fueling infrastructure, including structural steel canopies, high-output LED fascia lighting, and ground-up convenience store retail facilities. We execute interior commercial build-outs, food service areas, modern restrooms, customer checkout counters, and specialized walk-in cooler installations.",
   },
   {
     id: "five",
     title: "How long does construction take?",
     content:
-      "Timelines vary depending on the scope of the project, site conditions, and permitting requirements. However, we provide clear, detailed schedules upfront and leverage our turnkey project management to minimize delays and deliver your site on time.",
+      "Turnkey gas station construction typically spans three to six months, contingent on municipal permit approval timelines, site civil conditions, and project scope. The APEC Group provides detailed critical-path scheduling, transparent milestone tracking, and proactive vendor coordination to accelerate commissioning and opening dates.",
   },
 ];
 
