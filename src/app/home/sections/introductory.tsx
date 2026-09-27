@@ -7,7 +7,7 @@ import CheckmarkBadge from "@/components/checkmarkBadge";
 import { fadeUp } from "@/lib/animations";
 
 const checklistItems = [
-  "30+ years of petroleum systems expertise",
+  "35+ years of petroleum systems expertise",
   "Licensed, insured, and safety-first on every project",
   "Complete solutions — fuels, tanks, pumps, compliance, emergency response",
   "Local experts across Georgia and Texas",

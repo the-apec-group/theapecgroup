@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Environmental Compliance Solutions | Atlanta, GA",
-    description: "30+ years keeping petroleum businesses compliant with local, state, and federal requirements — from Atlanta's trusted partner.",
+    description: "35+ years keeping petroleum businesses compliant with local, state, and federal requirements — from Atlanta's trusted partner.",
     type: "website",
     images: [
       {

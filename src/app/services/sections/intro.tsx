@@ -15,8 +15,8 @@ const features = [
   {
     title: "Expertise That Saves You Millions",
     description:
-      "Over 30 years of proven success helping gas station owners avoid fines, delays, and costly mistakes.",
-    stat: "30+ Years",
+      "Over 35 years of proven success helping gas station owners avoid fines, delays, and costly mistakes.",
+    stat: "35+ Years",
   },
   {
     title: "Sustainability First",

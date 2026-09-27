@@ -7,9 +7,9 @@ import { fadeUp } from "@/lib/animations";
 
 
 const stats = [
-  { value: "1989", label: "Founded" },
-  { value: "30+", label: "Years Experience" },
-  { value: "6", label: "Core Services" },
+  { value: "1989", label: "Founded", ariaLabel: "Founded 1989" },
+  { value: "35+", label: "Years Experience", ariaLabel: "35+ Years Experience" },
+  { value: "6", label: "Core Services", ariaLabel: "6 Core Services" },
 ];
 
 const Hero3: React.FC = () => (
@@ -67,7 +67,7 @@ const Hero3: React.FC = () => (
             {...fadeUp(0.15)}
             className="text-4xl lg:text-5xl xl:text-6xl font-black text-[#111] leading-[1.05] tracking-tight mb-6"
           >
-            Backed by <span className="text-[#c62931]">30+ Years</span> of
+            Backed by <span className="text-[#c62931]">35+ Years</span> of
             Proven Excellence.
           </motion.h2>
 
@@ -100,15 +100,19 @@ const Hero3: React.FC = () => (
           >
             {stats.map((stat, i) => (
               <React.Fragment key={stat.label}>
-                <div className="flex flex-col items-center lg:items-start px-6 first:pl-0">
-                  <span
+                <div
+                  role="group"
+                  aria-label={stat.ariaLabel}
+                  className="flex flex-col items-center lg:items-start px-6 first:pl-0"
+                >
+                  <div
                     className="text-3xl font-black text-[#111] tracking-tight"
                   >
                     {stat.value}
-                  </span>
-                  <span className="text-[10px] font-bold tracking-widest uppercase text-[#111]/35 mt-0.5">
+                  </div>
+                  <div className="text-[10px] font-bold tracking-widest uppercase text-[#111]/35 mt-0.5">
                     {stat.label}
-                  </span>
+                  </div>
                 </div>
                 {i < stats.length - 1 && (
                   <div className="w-px h-10 bg-[#111]/[0.1] mx-2" />
