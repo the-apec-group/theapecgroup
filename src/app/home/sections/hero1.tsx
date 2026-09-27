@@ -214,6 +214,7 @@ const Hero1: React.FC = () => {
               alt="AI Technology Hero"
               fill
               priority
+              sizes="100vw"
               quality={90}
               className="object-cover object-[85%_15%]"
             />

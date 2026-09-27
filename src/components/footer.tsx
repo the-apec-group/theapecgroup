@@ -63,6 +63,7 @@ const Footer: React.FC = () => (
               alt="APEC Since 1989"
               width={260}
               height={260}
+              loading="eager"
               className="w-auto h-16 transition-transform duration-300 hover:scale-105"
             />
           </Link>

@@ -60,6 +60,7 @@ export default function HomeSchema() {
         "@type": ["LocalBusiness", "GeneralContractor", "ProfessionalService"],
         "@id": "https://www.theapecgroup.com/#localbusiness-tucker",
         "name": "The APEC Group - Atlanta Headquarters",
+        "legalName": "Atlanta Petroleum Equipment Company Inc.",
         "url": "https://www.theapecgroup.com/",
         "telephone": "855-444-2732",
         "email": "sales@theapecgroup.com",
@@ -96,6 +97,21 @@ export default function HomeSchema() {
           }
         ],
         "hasOfferCatalog": offerCatalog,
+        "knowsAbout": [
+          "Wayne Fueling Systems Dispensers",
+          "OPW Retail Fueling Containment & Nozzles",
+          "Verifone Forecourt POS & Commander Site Controller",
+          "Franklin Fueling Systems Submersible Turbine Pumps",
+          "Dover Fueling Solutions",
+          "UL 2085 Protected AST Tanks",
+          "UL 142 Aboveground Storage Tanks",
+          "UL 1316 Underground Fiberglass Storage Tanks",
+          "Underground Storage Tank (UST) Installation & Removal",
+          "Aboveground Storage Tank (AST) Engineering",
+          "EPA 40 CFR Part 280 Regulations",
+          "Georgia EPD UST Environmental Compliance",
+          "TCEQ Title 30 TAC Chapter 334 Compliance"
+        ],
         "areaServed": [
           { "@type": "Place", "name": "Georgia" },
           { "@type": "Place", "name": "Atlanta" },
@@ -104,28 +120,38 @@ export default function HomeSchema() {
         "memberOf": [
           {
             "@type": "Organization",
-            "name": "Atlanta Retailers Association",
+            "name": "Atlanta Retailers Association (ARA)",
             "sameAs": "https://www.araonline.us/"
           },
           {
             "@type": "Organization",
             "name": "Georgia Association of Convenience Stores (GACS)",
-            "sameAs": "http://gacs.com/"
+            "sameAs": "https://www.gacs.com/"
           },
           {
             "@type": "Organization",
-            "name": "Georgia Oilman’s Association",
+            "name": "Georgia Oilmen's Association (GOA)",
             "sameAs": "https://www.georgiaoilmensassoc.com/"
           },
           {
             "@type": "Organization",
             "name": "Georgia Tank & Environmental Contractors Association (GTECA)",
-            "sameAs": "https://www.gteca.com/"
+            "sameAs": "https://gteca.com/"
           },
           {
             "@type": "Organization",
             "name": "Petroleum Equipment Institute (PEI)",
-            "sameAs": "https://pei.org/"
+            "sameAs": "https://www.pei.org/"
+          },
+          {
+            "@type": "Organization",
+            "name": "Greater Houston Retailers Cooperative Association (GHRA)",
+            "sameAs": "https://www.ghraonline.com/"
+          },
+          {
+            "@type": "Organization",
+            "name": "Texas Food & Fuel Association (TFFA)",
+            "sameAs": "https://www.tffa.com/"
           }
         ],
         "slogan": "One-Stop-Shop for All Your Petroleum Needs",
@@ -142,6 +168,7 @@ export default function HomeSchema() {
         "@type": ["LocalBusiness", "GeneralContractor", "ProfessionalService"],
         "@id": "https://www.theapecgroup.com/#localbusiness-houston",
         "name": "The APEC Group - Texas Branch",
+        "legalName": "Atlanta Petroleum Equipment Company Inc.",
         "url": "https://www.theapecgroup.com/",
         "telephone": "855-444-2732",
         "email": "sales@theapecgroup.com",
@@ -178,6 +205,21 @@ export default function HomeSchema() {
           }
         ],
         "hasOfferCatalog": offerCatalog,
+        "knowsAbout": [
+          "Wayne Fueling Systems Dispensers",
+          "OPW Retail Fueling Containment & Nozzles",
+          "Verifone Forecourt POS & Commander Site Controller",
+          "Franklin Fueling Systems Submersible Turbine Pumps",
+          "Dover Fueling Solutions",
+          "UL 2085 Protected AST Tanks",
+          "UL 142 Aboveground Storage Tanks",
+          "UL 1316 Underground Fiberglass Storage Tanks",
+          "Underground Storage Tank (UST) Installation & Removal",
+          "Aboveground Storage Tank (AST) Engineering",
+          "EPA 40 CFR Part 280 Regulations",
+          "Texas Commission on Environmental Quality (TCEQ) Title 30 TAC 334",
+          "Georgia EPD UST Environmental Compliance"
+        ],
         "areaServed": [
           { "@type": "Place", "name": "Texas" },
           { "@type": "Place", "name": "Houston" }
@@ -190,13 +232,33 @@ export default function HomeSchema() {
           },
           {
             "@type": "Organization",
-            "name": "Texas Food & Fuel Association",
+            "name": "Texas Food & Fuel Association (TFFA)",
             "sameAs": "https://www.tffa.com/"
           },
           {
             "@type": "Organization",
             "name": "Petroleum Equipment Institute (PEI)",
-            "sameAs": "https://pei.org/"
+            "sameAs": "https://www.pei.org/"
+          },
+          {
+            "@type": "Organization",
+            "name": "Atlanta Retailers Association (ARA)",
+            "sameAs": "https://www.araonline.us/"
+          },
+          {
+            "@type": "Organization",
+            "name": "Georgia Association of Convenience Stores (GACS)",
+            "sameAs": "https://www.gacs.com/"
+          },
+          {
+            "@type": "Organization",
+            "name": "Georgia Oilmen's Association (GOA)",
+            "sameAs": "https://www.georgiaoilmensassoc.com/"
+          },
+          {
+            "@type": "Organization",
+            "name": "Georgia Tank & Environmental Contractors Association (GTECA)",
+            "sameAs": "https://gteca.com/"
           }
         ],
         "slogan": "One-Stop-Shop for All Your Petroleum Needs",

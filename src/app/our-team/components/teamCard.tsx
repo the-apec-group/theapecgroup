@@ -16,6 +16,7 @@ const TeamCard: React.FC<TeamCardProps> = ({ name, title }) => (
         src="/placeholders/profile.png"
         alt={`${name}'s profile`}
         fill
+        sizes="56px"
         className="object-cover"
       />
     </div>
