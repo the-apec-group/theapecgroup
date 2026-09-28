@@ -11,6 +11,7 @@ const NAV_LINKS = [
   { label: "About", path: "/about-us" },
   { label: "Team", path: "/our-team" },
   { label: "Services", path: "/services" },
+  { label: "Locations", path: "/locations" },
   { label: "Careers", path: "/petroleum-companies-jobs" },
   { label: "Blog", path: "/blogs" },
   { label: "Contact", path: "/contact-us" },
@@ -38,14 +39,22 @@ const SERVICES_DROPDOWN = [
   },
 ];
 
+const LOCATIONS_DROPDOWN = [
+  { label: "Regional Hubs Overview", href: "/locations" },
+  { label: "Atlanta, GA (Corporate HQ)", href: "/locations/atlanta-ga" },
+  { label: "Houston, TX (Regional Branch)", href: "/locations/houston-tx" },
+];
+
 const Header: React.FC = () => {
   const pathname = usePathname();
   const [isOpen, setIsOpen] = useState(false);
   const [showDropdown, setShowDropdown] = useState(false);
+  const [showLocationsDropdown, setShowLocationsDropdown] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [visible, setVisible] = useState(true);
   const lastScrollY = useRef(0);
   const dropdownRef = useRef<HTMLDivElement>(null);
+  const locationsDropdownRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const onScroll = () => {
@@ -95,7 +104,7 @@ const Header: React.FC = () => {
           </Link>
 
           {/* Desktop Nav — absolutely centered */}
-          <nav className="hidden xl:flex items-center gap-8 absolute left-1/2 -translate-x-1/2 uppercase">
+          <nav className="hidden xl:flex items-center gap-7 absolute left-1/2 -translate-x-1/2 uppercase text-[13px]">
             {NAV_LINKS.map(({ label, path }) =>
               label === "Services" ? (
                 <div
@@ -115,7 +124,7 @@ const Header: React.FC = () => {
                   >
                     {label}
                     <ChevronDown
-                      className={`w-6 h-6 transition-transform duration-200 ${showDropdown ? "rotate-180 text-[#c62931]" : ""}`}
+                      className={`w-4 h-4 transition-transform duration-200 ${showDropdown ? "rotate-180 text-[#c62931]" : ""}`}
                     />
                   </Link>
                   {isActive(path) && (
@@ -139,6 +148,54 @@ const Header: React.FC = () => {
                             ? { target: "_blank", rel: "noopener noreferrer" }
                             : {})}
                           onClick={() => setShowDropdown(false)}
+                          className="flex items-center gap-2 px-4 py-2.5 text-sm text-white/80 hover:text-white hover:bg-[#c62931]/10 transition-all duration-200 group"
+                        >
+                          <span className="w-1 h-1 rounded-full bg-[#c62931] opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex-shrink-0" />
+                          {label}
+                        </Link>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              ) : label === "Locations" ? (
+                <div
+                  key={path}
+                  ref={locationsDropdownRef}
+                  className="relative"
+                  onMouseEnter={() => setShowLocationsDropdown(true)}
+                  onMouseLeave={() => setShowLocationsDropdown(false)}
+                >
+                  <Link
+                    href={path}
+                    className={`flex items-center gap-1 font-bold transition-colors duration-200 drop-shadow-[0_1px_3px_rgba(0,0,0,0.8)] ${
+                      isActive(path)
+                        ? "text-white/80"
+                        : "text-white hover:text-[#c62931]"
+                    }`}
+                  >
+                    {label}
+                    <ChevronDown
+                      className={`w-4 h-4 transition-transform duration-200 ${showLocationsDropdown ? "rotate-180 text-[#c62931]" : ""}`}
+                    />
+                  </Link>
+                  {isActive(path) && (
+                    <span className="absolute -bottom-1 left-0 right-0 h-px bg-[#c62931]" />
+                  )}
+
+                  {/* Locations Dropdown */}
+                  <div
+                    className={`absolute top-full left-0 pt-3 transition-all duration-200 ${
+                      showLocationsDropdown
+                        ? "opacity-100 translate-y-0 pointer-events-auto"
+                        : "opacity-0 -translate-y-1 pointer-events-none"
+                    }`}
+                  >
+                    <div className="w-64 border border-white/[0.08] bg-[#0a0a0a] rounded-2xl py-2 overflow-hidden shadow-2xl">
+                      {LOCATIONS_DROPDOWN.map(({ label, href }) => (
+                        <Link
+                          key={href}
+                          href={href}
+                          onClick={() => setShowLocationsDropdown(false)}
                           className="flex items-center gap-2 px-4 py-2.5 text-sm text-white/80 hover:text-white hover:bg-[#c62931]/10 transition-all duration-200 group"
                         >
                           <span className="w-1 h-1 rounded-full bg-[#c62931] opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex-shrink-0" />
@@ -213,7 +270,7 @@ const Header: React.FC = () => {
       {/* Mobile menu */}
       <div
         className={`xl:hidden transition-all duration-300 overflow-hidden ${
-          isOpen ? "max-h-[700px] opacity-100" : "max-h-0 opacity-0"
+          isOpen ? "max-h-[750px] opacity-100" : "max-h-0 opacity-0"
         }`}
       >
         <div className="border-t border-white/[0.06] bg-[#0a0a0a]/98 backdrop-blur-md px-4 py-4">
@@ -237,6 +294,22 @@ const Header: React.FC = () => {
 
           <div className="mt-3 pt-3 border-t border-white/[0.05]">
             <p className="font-bold tracking-[0.2em] uppercase text-white/75 mb-3">
+              Regional Hubs
+            </p>
+            <div className="grid grid-cols-2 gap-2 mb-4">
+              {LOCATIONS_DROPDOWN.map(({ label, href }) => (
+                <Link
+                  key={href}
+                  href={href}
+                  onClick={() => setIsOpen(false)}
+                  className="text-white/80 hover:text-white uppercase py-1.5 transition-colors duration-200 text-xs"
+                >
+                  {label}
+                </Link>
+              ))}
+            </div>
+
+            <p className="font-bold tracking-[0.2em] uppercase text-white/75 mb-3">
               Our Services
             </p>
             <div className="grid grid-cols-2 gap-2">
@@ -248,7 +321,7 @@ const Header: React.FC = () => {
                     ? { target: "_blank", rel: "noopener noreferrer" }
                     : {})}
                   onClick={() => setIsOpen(false)}
-                  className="text-white uppercase py-2 transition-colors duration-200"
+                  className="text-white/80 hover:text-white uppercase py-1.5 transition-colors duration-200 text-xs"
                 >
                   {label}
                 </Link>

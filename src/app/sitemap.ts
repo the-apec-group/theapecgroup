@@ -59,6 +59,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${baseUrl}/services/gas-station-financing`,
       lastModified: new Date(),
     },
+    {
+      url: `${baseUrl}/locations`,
+      lastModified: new Date(),
+    },
+    {
+      url: `${baseUrl}/locations/atlanta-ga`,
+      lastModified: new Date(),
+    },
+    {
+      url: `${baseUrl}/locations/houston-tx`,
+      lastModified: new Date(),
+    },
     // Add more static pages as needed
   ]
 }

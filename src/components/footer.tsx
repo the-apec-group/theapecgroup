@@ -6,6 +6,7 @@ import { MapPin, Phone, Mail } from "lucide-react";
 
 const navLinks = [
   { label: "Services", href: "/services" },
+  { label: "Locations", href: "/locations" },
   { label: "Construction", href: "/services/gas-station-construction" },
   { label: "Financing", href: "/services/gas-station-financing" },
   { label: "Electrical", href: "/services/gas-station-electrical" },
@@ -24,14 +25,16 @@ const socials = [
 
 const offices = [
   {
-    label: "Main Office",
+    label: "Main Office (Atlanta HQ)",
     address: "4732-E North Royal Atlanta Drive",
     city: "Tucker, GA 30084",
+    href: "/locations/atlanta-ga",
   },
   {
-    label: "Branch Office",
+    label: "Branch Office (Houston)",
     address: "505 Garden Oaks Blvd",
     city: "Houston, TX 77018",
+    href: "/locations/houston-tx",
   },
 ];
 
@@ -140,21 +143,27 @@ const Footer: React.FC = () => (
             Our Offices
           </p>
           <div className="space-y-6">
-            {offices.map(({ label, address, city }) => (
-              <div key={label} className="flex items-start gap-3">
-                <span className="flex items-center justify-center w-8 h-8 rounded-lg border border-white/[0.07] bg-white/[0.03] flex-shrink-0 mt-0.5">
+            {offices.map(({ label, address, city, href }) => (
+              <Link
+                key={label}
+                href={href}
+                className="group flex items-start gap-3 transition-colors"
+              >
+                <span className="flex items-center justify-center w-8 h-8 rounded-lg border border-white/[0.07] group-hover:border-[#c62931]/50 bg-white/[0.03] group-hover:bg-[#c62931]/10 flex-shrink-0 mt-0.5 transition-colors">
                   <MapPin className="w-3.5 h-3.5 text-[#c62931]" />
                 </span>
                 <div>
-                  <p className="text-xs font-bold tracking-wide uppercase text-white/30 mb-0.5">
-                    {label}
+                  <p className="text-xs font-bold tracking-wide uppercase text-white/30 group-hover:text-[#c62931] mb-0.5 transition-colors flex items-center gap-1">
+                    <span>{label}</span>
                   </p>
-                  <p className="text-sm text-white/60 leading-relaxed">
+                  <p className="text-sm text-white/60 group-hover:text-white leading-relaxed transition-colors">
                     {address}
                   </p>
-                  <p className="text-sm text-white/60">{city}</p>
+                  <p className="text-sm text-white/40 group-hover:text-white/80 transition-colors">
+                    {city}
+                  </p>
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
         </div>
