@@ -18,8 +18,21 @@ const MainCompliance: React.FC = () => (
         risk. At{" "}
         <span className="font-semibold text-white/80">The APEC Group</span>, we
         provide custom environmental compliance solutions that protect your
-        business from fines, shutdowns, and environmental harm. With 35+ years
-        of expertise, we help fuel retailers and operators meet or exceed all
+        business from fines, shutdowns, and environmental harm. Operating under{" "}
+        <a
+          href="/locations/atlanta-ga"
+          className="text-[#c62931] hover:underline font-semibold"
+        >
+          Georgia EPD Rules 391-3-15
+        </a>{" "}
+        in Atlanta and{" "}
+        <a
+          href="/locations/houston-tx"
+          className="text-[#c62931] hover:underline font-semibold"
+        >
+          TCEQ Title 30 TAC Chapter 334
+        </a>{" "}
+        in Houston, we help fuel retailers and operators meet or exceed all
         local, state, and federal requirements.
       </>
     }
@@ -34,7 +47,9 @@ const MainCompliance: React.FC = () => (
       "35+ years’ experience managing petroleum system compliance",
       "Licensed, insured, and known for a spotless safety record",
       "Complete solutions — inspections, permitting, testing, remediation",
-      "Trusted local experts on Georgia’s regulatory requirements",
+      "Georgia EPD Rules 391-3-15 certified testing across Metro Atlanta & GA",
+      "Texas TCEQ Chapter 334 & Harris County compliance testing in Houston",
+      "Custom fuel storage tanks manufactured by Metal Products USA & installed to EPA standards",
       "Compliance guarantee — we stand behind our work",
     ]}
     servicesHeading={

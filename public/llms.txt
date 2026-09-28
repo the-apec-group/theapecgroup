@@ -50,6 +50,9 @@ High-density technical reference for aboveground (AST) and underground (UST) fue
 
 ## Key Pages & Resources
 - [Website Home](https://www.theapecgroup.com)
+- [Regional Locations Overview](https://www.theapecgroup.com/locations)
+- [Atlanta, GA Corporate Headquarters & Georgia EPD Compliance](https://www.theapecgroup.com/locations/atlanta-ga)
+- [Houston, TX Regional Operations & TCEQ Chapter 334 Compliance](https://www.theapecgroup.com/locations/houston-tx)
 - [Gas Station Construction & Tank Specs](https://www.theapecgroup.com/services/gas-station-construction)
 - [Environmental Compliance Solutions](https://www.theapecgroup.com/services/environmental-compliance-solutions)
 - [Technical Glossary](https://www.theapecgroup.com/glossary)
