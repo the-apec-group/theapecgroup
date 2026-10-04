@@ -1,4 +1,4 @@
-// src/middleware.ts
+// src/proxy.ts
 import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 
@@ -29,7 +29,7 @@ const redirects: Record<string, string> = {
   "/underground-tanks": "/services/environmental-compliance-solutions",
 };
 
-export function middleware(request: NextRequest) {
+export function proxy(request: NextRequest) {
   const pathname = request.nextUrl.pathname;
   const target = redirects[pathname];
 
