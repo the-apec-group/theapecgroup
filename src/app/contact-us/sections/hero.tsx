@@ -12,7 +12,7 @@ const Hero: React.FC = () => {
   const scrollToForm = () => {
     const section = document.getElementById("MainContactForm");
     if (section) {
-      const y = section.getBoundingClientRect().top + window.scrollY - 180;
+      const y = section.getBoundingClientRect().top + window.scrollY - 110;
       window.scrollTo({ top: y, behavior: "smooth" });
     }
   };

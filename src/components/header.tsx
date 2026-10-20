@@ -242,16 +242,22 @@ const Header: React.FC = () => {
             </Link>
           </div>
 
-          {/* Mobile — phone + hamburger */}
-          <div className="flex xl:hidden items-center gap-3">
+          {/* Mobile — phone call + consultation link + hamburger */}
+          <div className="flex xl:hidden items-center gap-2 sm:gap-3">
             <a
               href="tel:8554442732"
-              className="flex items-center gap-2 bg-[#c62931] text-white text-xs font-bold px-4 py-2.5 rounded-full"
+              aria-label="Call 855-444-2732"
+              className="flex items-center justify-center w-10 h-10 rounded-xl border border-white/20 text-white hover:border-white/40 hover:text-[#c62931] transition-all duration-200"
             >
-              <Phone className="w-3.5 h-3.5" />
-              <span className="hidden scrn-350:block">Free Consultation</span>
-              <span className="scrn-350:hidden">Call</span>
+              <Phone className="w-4 h-4" />
             </a>
+            <Link
+              href="/contact-us#MainContactForm"
+              scroll={false}
+              className="flex items-center gap-1.5 bg-[#c62931] hover:bg-[#a8232a] text-white text-xs font-bold px-3.5 py-2.5 rounded-full transition-all duration-200"
+            >
+              <span className="hidden scrn-400:inline">Free </span>Consultation
+            </Link>
             <button
               onClick={() => setIsOpen((p) => !p)}
               className="flex items-center justify-center w-10 h-10 rounded-xl border border-white/20 text-white hover:border-white/40 transition-all duration-200"

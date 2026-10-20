@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { Phone, Mail, ArrowUpRight } from "lucide-react";
 import { fadeUp } from "@/lib/animations";
@@ -77,7 +78,7 @@ const CTA: React.FC = () => (
 
           {/* CTA Button */}
           <motion.div {...fadeUp(0.3)}>
-            <a
+            <Link
               href="/contact-us"
               className="group inline-flex items-center gap-3 bg-[#c62931] hover:bg-[#a8232a] text-white font-bold text-sm tracking-wide px-8 py-4 rounded-full transition-all duration-300 hover:shadow-[0_0_40px_rgba(198,41,49,0.4)]"
             >
@@ -85,7 +86,7 @@ const CTA: React.FC = () => (
               <span className="flex items-center justify-center w-6 h-6 rounded-full bg-white/15 group-hover:bg-white/25 transition-colors duration-300">
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </span>
-            </a>
+            </Link>
           </motion.div>
         </div>
 
