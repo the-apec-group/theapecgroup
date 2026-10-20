@@ -40,7 +40,7 @@ const MembershipGrid = () => {
       />
 
       {/* Top border */}
-      <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931]/40 to-transparent" />
+      <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931]/40 to-transparent" />
 
       <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
@@ -59,7 +59,7 @@ const MembershipGrid = () => {
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
             <div>
               <h2
-                className="text-4xl sm:text-5xl lg:text-6xl font-black text-[#111] leading-[1.0] tracking-tight"
+                className="text-4xl sm:text-5xl lg:text-6xl font-black text-[#111] leading-none tracking-tight"
                 style={{ fontFamily: "'Georgia', serif" }}
               >
                 Proud Member of Leading <span className="text-[#c62931]">Petroleum Networks.</span>
@@ -68,12 +68,12 @@ const MembershipGrid = () => {
                 The APEC Group operates in active, certified standing across major national and regional petroleum associations, convenience store cooperatives, and environmental contractor councils.
               </p>
             </div>
-            <div className="flex items-center gap-2 text-xs font-semibold text-[#111]/70 bg-white/80 border border-[#111]/10 px-4 py-2.5 rounded-xl shadow-sm">
+            <div className="flex items-center gap-2 text-xs font-semibold text-[#111]/70 bg-white/80 border border-[#111]/10 px-4 py-2.5 rounded-xl shadow-xs">
               <ShieldCheck className="w-4 h-4 text-[#c62931]" />
               <span>Verified Entity Registry</span>
             </div>
           </div>
-          <div className="mt-8 h-px bg-[#111]/[0.08]" />
+          <div className="mt-8 h-px bg-[#111]/8" />
         </motion.div>
 
         {/* Association Cards Grid */}
@@ -89,7 +89,7 @@ const MembershipGrid = () => {
                 href={assoc.link}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex flex-col justify-between h-full p-5 sm:p-6 rounded-2xl bg-white border border-[#111]/[0.08] shadow-sm hover:shadow-md hover:border-[#c62931]/30 transition-all duration-300"
+                className="group flex flex-col justify-between h-full p-5 sm:p-6 rounded-2xl bg-white border border-[#111]/8 shadow-xs hover:shadow-md hover:border-[#c62931]/30 transition-all duration-300"
               >
                 <div>
                   <div className="h-20 flex items-center justify-center p-2 mb-4 bg-[#f7f5f2]/50 rounded-xl group-hover:bg-[#f7f5f2] transition-colors">
@@ -113,7 +113,7 @@ const MembershipGrid = () => {
                     {assoc.name}
                   </p>
                 </div>
-                <div className="pt-3 border-t border-[#111]/[0.06] flex items-center justify-between text-[11px]">
+                <div className="pt-3 border-t border-[#111]/6 flex items-center justify-between text-[11px]">
                   <span className="text-[#c62931] font-semibold">
                     {assoc.standing}
                   </span>
@@ -129,9 +129,9 @@ const MembershipGrid = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6, delay: 0.3 }}
-          className="mt-12 rounded-2xl bg-white border border-[#111]/10 p-6 sm:p-8 shadow-sm"
+          className="mt-12 rounded-2xl bg-white border border-[#111]/10 p-6 sm:p-8 shadow-xs"
         >
-          <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 pb-6 border-b border-[#111]/[0.08]">
+          <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 pb-6 border-b border-[#111]/8">
             <div>
               <div className="flex items-center gap-2 text-xs font-bold text-[#c62931] uppercase tracking-wider mb-1">
                 <CheckCircle2 className="w-4 h-4" />
@@ -144,7 +144,7 @@ const MembershipGrid = () => {
                 The APEC Group maintains verifiable directory listings across PEI, GACS, GHRA, TFFA, ARA, GOA, and GTECA. All regional petroleum installations, UST closures, and dispenser upgrades conform strictly to state EPD and TCEQ licensing standards.
               </p>
             </div>
-            <div className="flex-shrink-0 flex items-center gap-2">
+            <div className="shrink-0 flex items-center gap-2">
               <span className="inline-block px-3 py-1.5 rounded-lg bg-[#c62931]/10 text-[#c62931] font-mono text-xs font-bold border border-[#c62931]/20">
                 Founded 1989 &bull; 35+ Years Active
               </span>
@@ -153,7 +153,7 @@ const MembershipGrid = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 pt-6 text-xs text-[#111]/70">
             <div className="flex items-start gap-3">
-              <Building2 className="w-4 h-4 text-[#c62931] flex-shrink-0 mt-0.5" />
+              <Building2 className="w-4 h-4 text-[#c62931] shrink-0 mt-0.5" />
               <div>
                 <strong className="block text-[#111] font-bold text-sm mb-0.5">Corporate Headquarters (Georgia)</strong>
                 <p>4732-E North Royal Atlanta Drive, Tucker, GA 30084</p>
@@ -167,7 +167,7 @@ const MembershipGrid = () => {
             </div>
 
             <div className="flex items-start gap-3">
-              <MapPin className="w-4 h-4 text-[#c62931] flex-shrink-0 mt-0.5" />
+              <MapPin className="w-4 h-4 text-[#c62931] shrink-0 mt-0.5" />
               <div>
                 <strong className="block text-[#111] font-bold text-sm mb-0.5">Texas Regional Service Coverage</strong>
                 <p>505 Garden Oaks Blvd, Houston, TX 77018</p>
@@ -179,7 +179,7 @@ const MembershipGrid = () => {
             </div>
 
             <div className="flex items-start gap-3">
-              <ShieldCheck className="w-4 h-4 text-[#c62931] flex-shrink-0 mt-0.5" />
+              <ShieldCheck className="w-4 h-4 text-[#c62931] shrink-0 mt-0.5" />
               <div>
                 <strong className="block text-[#111] font-bold text-sm mb-0.5">Licensing &amp; Certified Disciplines</strong>
                 <p>Certified UST/AST Installation, Cathodic Protection, Stage I/II Vapor Recovery, and Wayne / Verifone Forecourt Automation.</p>
@@ -190,7 +190,7 @@ const MembershipGrid = () => {
       </div>
 
       {/* Bottom border */}
-      <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#111]/10 to-transparent" />
+      <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#111]/10 to-transparent" />
     </section>
   );
 };

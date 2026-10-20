@@ -38,7 +38,7 @@ const CTA: React.FC = () => (
     <div className="absolute -bottom-20 -right-20 w-[400px] h-[400px] rounded-full bg-[#c62931] opacity-10 blur-[100px] pointer-events-none" />
 
     {/* Top border accent */}
-    <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931] to-transparent" />
+    <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931] to-transparent" />
 
     <div className="relative z-10 max-w-6xl mx-auto px-6 py-24">
       <div className="grid lg:grid-cols-2 gap-16 items-center">
@@ -55,7 +55,7 @@ const CTA: React.FC = () => (
           {/* Heading */}
           <motion.h2
             {...fadeUp(0.1)}
-            className="text-5xl lg:text-6xl font-black text-white leading-[1.0] tracking-tight mb-6"
+            className="text-5xl lg:text-6xl font-black text-white leading-none tracking-tight mb-6"
             style={{ fontFamily: "'Georgia', serif" }}
           >
             Build Your
@@ -99,7 +99,7 @@ const CTA: React.FC = () => (
             ].map(({ value, label }) => (
               <div
                 key={label}
-                className="border border-white/[0.07] bg-white/[0.03] rounded-2xl p-6 backdrop-blur-sm"
+                className="border border-white/[0.07] bg-white/3 rounded-2xl p-6 backdrop-blur-xs"
               >
                 <p
                   className="text-4xl font-black text-white tracking-tight mb-1"
@@ -115,7 +115,7 @@ const CTA: React.FC = () => (
           </motion.div>
 
           {/* Divider */}
-          <motion.div {...fadeUp(0.25)} className="h-px bg-white/[0.06]" />
+          <motion.div {...fadeUp(0.25)} className="h-px bg-white/6" />
 
           {/* Contact cards */}
           <motion.div {...fadeUp(0.3)} className="flex flex-col gap-3">
@@ -123,7 +123,7 @@ const CTA: React.FC = () => (
               <a
                 key={href}
                 href={href}
-                className="group flex items-center gap-4 border border-white/[0.07] hover:border-[#c62931]/40 bg-white/[0.02] hover:bg-[#c62931]/5 rounded-2xl px-5 py-4 transition-all duration-300"
+                className="group flex items-center gap-4 border border-white/[0.07] hover:border-[#c62931]/40 bg-white/2 hover:bg-[#c62931]/5 rounded-2xl px-5 py-4 transition-all duration-300"
               >
                 <span className="flex items-center justify-center w-10 h-10 rounded-xl border border-white/10 group-hover:border-[#c62931]/40 bg-white/5 group-hover:bg-[#c62931]/10 transition-all duration-300">
                   <Icon className="w-4 h-4 text-white/60 group-hover:text-[#c62931] transition-colors duration-300" />
@@ -150,7 +150,7 @@ const CTA: React.FC = () => (
               {[...Array(4)].map((_, i) => (
                 <div
                   key={i}
-                  className="w-7 h-7 rounded-full border-2 border-[#0a0a0a] bg-gradient-to-br from-white/20 to-white/5"
+                  className="w-7 h-7 rounded-full border-2 border-[#0a0a0a] bg-linear-to-br from-white/20 to-white/5"
                 />
               ))}
             </div>
@@ -167,7 +167,7 @@ const CTA: React.FC = () => (
     </div>
 
     {/* Bottom border accent */}
-    <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" />
+    <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-white/10 to-transparent" />
   </section>
 );
 

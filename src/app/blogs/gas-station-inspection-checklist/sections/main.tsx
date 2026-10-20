@@ -69,7 +69,7 @@ const Main = () => {
           alt="Fuel pump system illustration"
           width={1024}
           height={500}
-          className='rounded-lg shadow w-full h-auto my-3'
+          className='rounded-lg shadow-sm w-full h-auto my-3'
         />
         <p className='text-gray-800 lg:text-lg whitespace-pre-line'>
           The primary item on the checklist is thoroughly examining the leakage or damage in the oil storage tanks
@@ -105,7 +105,7 @@ const Main = () => {
           alt="Fuel pump system illustration"
           width={1024}
           height={500}
-          className='rounded-lg shadow w-full h-auto my-3'
+          className='rounded-lg shadow-sm w-full h-auto my-3'
         />
         <p className='text-gray-800 lg:text-lg whitespace-pre-line'>
           They ensure that all the warning sign boards are located near the fuel dispensers and tanks to warn people about the hazards. Warning signs include no smoking, no mobile phone, a stop engine, and no naked flame.

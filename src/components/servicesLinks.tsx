@@ -95,7 +95,7 @@ const ServiceCard: React.FC<{ feature: Service; index: number }> = ({
         {...(isExternal
           ? { target: "_blank", rel: "noopener noreferrer" }
           : {})}
-        className="group relative flex flex-col h-full border border-[#111]/[0.08] hover:border-[#c62931]/60 bg-white rounded-2xl overflow-hidden transition-all duration-500 hover:shadow-2xl"
+        className="group relative flex flex-col h-full border border-[#111]/8 hover:border-[#c62931]/60 bg-white rounded-2xl overflow-hidden transition-all duration-500 hover:shadow-2xl"
         onMouseEnter={() => setHovered(true)}
         onMouseLeave={() => setHovered(false)}
       >
@@ -108,7 +108,7 @@ const ServiceCard: React.FC<{ feature: Service; index: number }> = ({
         />
 
         {/* Image area */}
-        <div className="relative flex items-center justify-center h-36 bg-[#f7f5f2] border-b border-[#111]/[0.06] overflow-hidden">
+        <div className="relative flex items-center justify-center h-36 bg-[#f7f5f2] border-b border-[#111]/6 overflow-hidden">
           <div className="absolute inset-0 bg-[#c62931] opacity-0 group-hover:opacity-[0.03] transition-opacity duration-500" />
           <Image
             src={feature.imageSrc}
@@ -169,7 +169,7 @@ const ServicesBoxLinks: React.FC = () => {
       <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-[600px] h-[260px] bg-[#c62931] opacity-[0.06] blur-[100px] pointer-events-none rounded-full" />
 
       {/* Top border */}
-      <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931]/40 to-transparent" />
+      <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931]/40 to-transparent" />
 
       <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
@@ -182,14 +182,14 @@ const ServicesBoxLinks: React.FC = () => {
           </div>
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
             <h2
-              className="text-5xl lg:text-6xl font-black text-[#111] leading-[1.0] tracking-tight"
+              className="text-5xl lg:text-6xl font-black text-[#111] leading-none tracking-tight"
               style={{ fontFamily: "'Georgia', serif" }}
             >
               You May Also{" "}
               <span className="text-[#c62931]">Be Interested In.</span>
             </h2>
           </div>
-          <div className="mt-10 h-px bg-[#111]/[0.08]" />
+          <div className="mt-10 h-px bg-[#111]/8" />
         </motion.div>
 
         {/* Grid */}
@@ -201,7 +201,7 @@ const ServicesBoxLinks: React.FC = () => {
       </div>
 
       {/* Bottom border */}
-      <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#111]/10 to-transparent" />
+      <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#111]/10 to-transparent" />
     </section>
   );
 };

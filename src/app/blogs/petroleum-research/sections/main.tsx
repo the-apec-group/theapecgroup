@@ -55,7 +55,7 @@ const Main = () => {
           alt="Fuel pump system illustration"
           width={1024}
           height={500}
-          className='rounded-lg shadow w-full h-auto my-3'
+          className='rounded-lg shadow-sm w-full h-auto my-3'
         />
         <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-4'>
           There are various types of <span className='text-[#c62931]'>petroleum research</span>. Some of them are given below:
@@ -129,7 +129,7 @@ const Main = () => {
           alt="Fuel pump system illustration"
           width={1024}
           height={500}
-          className='rounded-lg shadow w-full h-auto my-3'
+          className='rounded-lg shadow-sm w-full h-auto my-3'
         />
         <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-4'>
           Some well-known petroleum research institutes focus on different aspects of <span className='text-[#c62931]'>PCRA</span>,
@@ -196,7 +196,7 @@ const Main = () => {
           alt="Fuel pump system illustration"
           width={1024}
           height={500}
-          className='rounded-lg shadow w-full h-auto my-3'
+          className='rounded-lg shadow-sm w-full h-auto my-3'
         />
         <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-4'>
           Here, we discuss tools and resources essential for petroleum research that contribute to the advancements of the petroleum industry.

@@ -81,16 +81,16 @@ const Header: React.FC = () => {
       } ${
         scrolled
           ? "bg-[#0a0a0a]/95 backdrop-blur-md shadow-[0_1px_0_rgba(255,255,255,0.06)]"
-          : "bg-gradient-to-b from-black/60 to-transparent"
+          : "bg-linear-to-b from-black/60 to-transparent"
       }`}
     >
       {/* Top accent line */}
-      <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931] to-transparent" />
+      <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931] to-transparent" />
 
       <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-24 lg:h-28 relative">
           {/* Logo — larger, with subtle glow */}
-          <Link href="/" className="flex-shrink-0 relative group">
+          <Link href="/" className="shrink-0 relative group">
             <div className="absolute -inset-3 rounded-xl blur-md transition-all duration-300" />
             <Image
               src="/logos/APEC.webp"
@@ -139,7 +139,7 @@ const Header: React.FC = () => {
                         : "opacity-0 -translate-y-1 pointer-events-none"
                     }`}
                   >
-                    <div className="w-72 border border-white/[0.08] bg-[#0a0a0a] rounded-2xl py-2 overflow-hidden shadow-2xl">
+                    <div className="w-72 border border-white/8 bg-[#0a0a0a] rounded-2xl py-2 overflow-hidden shadow-2xl">
                       {SERVICES_DROPDOWN.map(({ label, href, external }) => (
                         <Link
                           key={href}
@@ -150,7 +150,7 @@ const Header: React.FC = () => {
                           onClick={() => setShowDropdown(false)}
                           className="flex items-center gap-2 px-4 py-2.5 text-sm text-white/80 hover:text-white hover:bg-[#c62931]/10 transition-all duration-200 group"
                         >
-                          <span className="w-1 h-1 rounded-full bg-[#c62931] opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex-shrink-0" />
+                          <span className="w-1 h-1 rounded-full bg-[#c62931] opacity-0 group-hover:opacity-100 transition-opacity duration-200 shrink-0" />
                           {label}
                         </Link>
                       ))}
@@ -190,7 +190,7 @@ const Header: React.FC = () => {
                         : "opacity-0 -translate-y-1 pointer-events-none"
                     }`}
                   >
-                    <div className="w-64 border border-white/[0.08] bg-[#0a0a0a] rounded-2xl py-2 overflow-hidden shadow-2xl">
+                    <div className="w-64 border border-white/8 bg-[#0a0a0a] rounded-2xl py-2 overflow-hidden shadow-2xl">
                       {LOCATIONS_DROPDOWN.map(({ label, href }) => (
                         <Link
                           key={href}
@@ -198,7 +198,7 @@ const Header: React.FC = () => {
                           onClick={() => setShowLocationsDropdown(false)}
                           className="flex items-center gap-2 px-4 py-2.5 text-sm text-white/80 hover:text-white hover:bg-[#c62931]/10 transition-all duration-200 group"
                         >
-                          <span className="w-1 h-1 rounded-full bg-[#c62931] opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex-shrink-0" />
+                          <span className="w-1 h-1 rounded-full bg-[#c62931] opacity-0 group-hover:opacity-100 transition-opacity duration-200 shrink-0" />
                           {label}
                         </Link>
                       ))}
@@ -273,13 +273,13 @@ const Header: React.FC = () => {
           isOpen ? "max-h-[750px] opacity-100" : "max-h-0 opacity-0"
         }`}
       >
-        <div className="border-t border-white/[0.06] bg-[#0a0a0a]/98 backdrop-blur-md px-4 py-4">
+        <div className="border-t border-white/6 bg-[#0a0a0a]/98 backdrop-blur-md px-4 py-4">
           {NAV_LINKS.map(({ label, path }) => (
             <Link
               key={path}
               href={path}
               onClick={() => setIsOpen(false)}
-              className={`flex uppercase items-center justify-between py-3 border-b border-white/[0.05] last:border-0 text-sm font-medium tracking-wide transition-colors duration-200 ${
+              className={`flex uppercase items-center justify-between py-3 border-b border-white/5 last:border-0 text-sm font-medium tracking-wide transition-colors duration-200 ${
                 isActive(path)
                   ? "text-[#c62931]"
                   : "text-white/80 hover:text-white"
@@ -292,7 +292,7 @@ const Header: React.FC = () => {
             </Link>
           ))}
 
-          <div className="mt-3 pt-3 border-t border-white/[0.05]">
+          <div className="mt-3 pt-3 border-t border-white/5">
             <p className="font-bold tracking-[0.2em] uppercase text-white/75 mb-3">
               Regional Hubs
             </p>

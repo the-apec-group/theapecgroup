@@ -68,7 +68,7 @@ const Main = () => {
           alt="Fuel pump system illustration"
           width={1024}
           height={500}
-          className='rounded-lg shadow w-full h-auto my-3'
+          className='rounded-lg shadow-sm w-full h-auto my-3'
         />
         <p className='text-gray-800 lg:text-lg whitespace-pre-line'>
           Petroleum industries have some rules and regulations to follow from the state and federal governments.
@@ -141,7 +141,7 @@ const Main = () => {
           alt="Fuel pump system illustration"
           width={1024}
           height={500}
-          className='rounded-lg shadow w-full h-auto my-3'
+          className='rounded-lg shadow-sm w-full h-auto my-3'
         />
         <p className='text-gray-800 lg:text-lg whitespace-pre-line'>
           There are many amazing opportunities in the petroleum industry. Some of these are given below:
@@ -185,7 +185,7 @@ const Main = () => {
           alt="Fuel pump system illustration"
           width={1024}
           height={500}
-          className='rounded-lg shadow w-full h-auto my-3'
+          className='rounded-lg shadow-sm w-full h-auto my-3'
         />
         <p className='text-gray-800 lg:text-lg whitespace-pre-line'>
           The petroleum industry is undergoing significant changes driven by advancements, shifting global demand,

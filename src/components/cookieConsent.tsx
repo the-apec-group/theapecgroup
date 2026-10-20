@@ -51,7 +51,7 @@ export default function CookieConsent() {
       )}
 
       {showBanner && (
-        <div className="fixed bottom-0 left-0 right-0 z-[9999] bg-[#0a0a0a] text-white p-4 sm:p-6 shadow-[0_-10px_40px_rgba(0,0,0,0.5)] border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-6">
+        <div className="fixed bottom-0 left-0 right-0 z-9999 bg-[#0a0a0a] text-white p-4 sm:p-6 shadow-[0_-10px_40px_rgba(0,0,0,0.5)] border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-6">
           <div className="text-sm text-white/70 max-w-4xl leading-relaxed">
             We use cookies and third-party tracking technologies (such as Google Analytics and Vercel Analytics) to improve your browsing experience and analyze site traffic. By clicking &quot;Accept&quot;, you consent to our use of cookies as described in our{" "}
             <Link href="/privacy-policy" className="text-white font-medium underline hover:text-[#c62931] transition-colors">

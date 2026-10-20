@@ -17,7 +17,7 @@ const ChooseUs: React.FC = () => (
       }}
     />
     <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[300px] bg-[#c62931] opacity-[0.06] blur-[120px] pointer-events-none rounded-full" />
-    <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931]/40 to-transparent" />
+    <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931]/40 to-transparent" />
 
     <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
       {/* Eyebrow */}
@@ -29,12 +29,12 @@ const ChooseUs: React.FC = () => (
           </span>
         </div>
         <h2
-          className="text-5xl lg:text-6xl font-black text-[#111] leading-[1.0] tracking-tight"
+          className="text-5xl lg:text-6xl font-black text-[#111] leading-none tracking-tight"
           style={{ fontFamily: "'Georgia', serif" }}
         >
           Why <span className="text-[#c62931]">Choose Us.</span>
         </h2>
-        <div className="mt-10 h-px bg-[#111]/[0.08]" />
+        <div className="mt-10 h-px bg-[#111]/8" />
       </motion.div>
 
       {/* Content */}
@@ -91,7 +91,7 @@ const ChooseUs: React.FC = () => (
       </div>
     </div>
 
-    <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#111]/10 to-transparent" />
+    <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#111]/10 to-transparent" />
   </section>
 );
 

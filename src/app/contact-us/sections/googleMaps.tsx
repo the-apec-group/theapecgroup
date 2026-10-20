@@ -16,7 +16,7 @@ const GoogleMaps: React.FC = () => (
     />
 
     {/* Top border */}
-    <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931]/40 to-transparent" />
+    <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931]/40 to-transparent" />
 
     <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
       {/* Header */}
@@ -35,7 +35,7 @@ const GoogleMaps: React.FC = () => (
         </div>
         <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
           <h2
-            className="text-5xl lg:text-6xl font-black text-[#111] leading-[1.0] tracking-tight"
+            className="text-5xl lg:text-6xl font-black text-[#111] leading-none tracking-tight"
             style={{ fontFamily: "'Georgia', serif" }}
           >
             Visit Our <span className="text-[#c62931]">Office.</span>
@@ -50,7 +50,7 @@ const GoogleMaps: React.FC = () => (
             4732-E North Royal Atlanta Drive, Tucker, GA 30084
           </a>
         </div>
-        <div className="mt-10 h-px bg-[#111]/[0.08]" />
+        <div className="mt-10 h-px bg-[#111]/8" />
       </motion.div>
 
       {/* Map */}
@@ -59,7 +59,7 @@ const GoogleMaps: React.FC = () => (
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 0.8, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
-        className="w-full h-[480px] lg:h-[560px] rounded-2xl overflow-hidden border border-[#111]/[0.08] shadow-2xl"
+        className="w-full h-[480px] lg:h-[560px] rounded-2xl overflow-hidden border border-[#111]/8 shadow-2xl"
       >
         <iframe
           title="Google Map Location"
@@ -75,7 +75,7 @@ const GoogleMaps: React.FC = () => (
     </div>
 
     {/* Bottom border */}
-    <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#111]/10 to-transparent" />
+    <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#111]/10 to-transparent" />
   </section>
 );
 

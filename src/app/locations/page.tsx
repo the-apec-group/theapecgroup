@@ -35,10 +35,10 @@ export default function LocationsHubPage() {
           }}
         />
         <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-[700px] h-[400px] rounded-full bg-[#c62931] opacity-20 blur-[140px] pointer-events-none" />
-        <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931] to-transparent z-20" />
+        <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931] to-transparent z-20" />
 
         <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.06] border border-white/[0.1] text-xs font-bold text-white/80 uppercase tracking-widest mb-6">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/6 border border-white/10 text-xs font-bold text-white/80 uppercase tracking-widest mb-6">
             <span className="w-2 h-2 rounded-full bg-[#c62931]" />
             Dual-State Operational Coverage
           </div>
@@ -59,7 +59,7 @@ export default function LocationsHubPage() {
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-2 gap-8">
             {/* Atlanta / Georgia Card */}
-            <div className="group relative flex flex-col justify-between rounded-3xl border border-[#111]/[0.08] hover:border-[#c62931]/60 bg-white p-8 sm:p-12 transition-all duration-500 hover:shadow-2xl overflow-hidden">
+            <div className="group relative flex flex-col justify-between rounded-3xl border border-[#111]/8 hover:border-[#c62931]/60 bg-white p-8 sm:p-12 transition-all duration-500 hover:shadow-2xl overflow-hidden">
               <div className="absolute left-0 top-0 bottom-0 w-[4px] bg-[#c62931] scale-y-0 group-hover:scale-y-100 origin-bottom transition-transform duration-300" />
               <div>
                 <div className="flex items-center justify-between mb-6">
@@ -79,7 +79,7 @@ export default function LocationsHubPage() {
                       </h2>
                     </div>
                   </div>
-                  <span className="text-xs font-bold px-3 py-1 rounded-full bg-[#f7f5f2] border border-[#111]/[0.08] text-[#111]/60">
+                  <span className="text-xs font-bold px-3 py-1 rounded-full bg-[#f7f5f2] border border-[#111]/8 text-[#111]/60">
                     Est. 1989
                   </span>
                 </div>
@@ -88,17 +88,17 @@ export default function LocationsHubPage() {
                   Our corporate headquarters in Tucker, GA oversees turnkey gas station construction, Georgia EPD Rules 391-3-15 compliance, Wayne forecourt automation, and commercial tank installations across Metro Atlanta, North Georgia, and statewide.
                 </p>
 
-                <div className="space-y-3 py-6 border-t border-b border-[#111]/[0.06] text-xs text-[#111]/70 mb-8">
+                <div className="space-y-3 py-6 border-t border-b border-[#111]/6 text-xs text-[#111]/70 mb-8">
                   <div className="flex items-start gap-2.5">
-                    <MapPin className="w-4 h-4 text-[#c62931] flex-shrink-0 mt-0.5" />
+                    <MapPin className="w-4 h-4 text-[#c62931] shrink-0 mt-0.5" />
                     <span>4732-E North Royal Atlanta Drive, Tucker, GA 30084</span>
                   </div>
                   <div className="flex items-center gap-2.5">
-                    <Phone className="w-4 h-4 text-[#c62931] flex-shrink-0" />
+                    <Phone className="w-4 h-4 text-[#c62931] shrink-0" />
                     <span className="font-semibold text-[#111]">(404) 472-9200 / (855) 444-2732</span>
                   </div>
                   <div className="flex items-center gap-2.5">
-                    <ShieldCheck className="w-4 h-4 text-[#c62931] flex-shrink-0" />
+                    <ShieldCheck className="w-4 h-4 text-[#c62931] shrink-0" />
                     <span>Georgia EPD Certified • GTECA, GACS, ARA &amp; GOA Member</span>
                   </div>
                 </div>
@@ -116,7 +116,7 @@ export default function LocationsHubPage() {
             </div>
 
             {/* Houston / Texas Card */}
-            <div className="group relative flex flex-col justify-between rounded-3xl border border-[#111]/[0.08] hover:border-[#c62931]/60 bg-white p-8 sm:p-12 transition-all duration-500 hover:shadow-2xl overflow-hidden">
+            <div className="group relative flex flex-col justify-between rounded-3xl border border-[#111]/8 hover:border-[#c62931]/60 bg-white p-8 sm:p-12 transition-all duration-500 hover:shadow-2xl overflow-hidden">
               <div className="absolute left-0 top-0 bottom-0 w-[4px] bg-[#c62931] scale-y-0 group-hover:scale-y-100 origin-bottom transition-transform duration-300" />
               <div>
                 <div className="flex items-center justify-between mb-6">
@@ -136,7 +136,7 @@ export default function LocationsHubPage() {
                       </h2>
                     </div>
                   </div>
-                  <span className="text-xs font-bold px-3 py-1 rounded-full bg-[#f7f5f2] border border-[#111]/[0.08] text-[#111]/60">
+                  <span className="text-xs font-bold px-3 py-1 rounded-full bg-[#f7f5f2] border border-[#111]/8 text-[#111]/60">
                     GHRA Partner
                   </span>
                 </div>
@@ -145,17 +145,17 @@ export default function LocationsHubPage() {
                   Our Houston branch provides full-spectrum petroleum contracting, TCEQ Title 30 TAC Chapter 334 environmental testing, Wayne dispenser maintenance, and commercial fuel storage tanks across Harris County, Southeast Texas, and the Gulf Coast.
                 </p>
 
-                <div className="space-y-3 py-6 border-t border-b border-[#111]/[0.06] text-xs text-[#111]/70 mb-8">
+                <div className="space-y-3 py-6 border-t border-b border-[#111]/6 text-xs text-[#111]/70 mb-8">
                   <div className="flex items-start gap-2.5">
-                    <MapPin className="w-4 h-4 text-[#c62931] flex-shrink-0 mt-0.5" />
+                    <MapPin className="w-4 h-4 text-[#c62931] shrink-0 mt-0.5" />
                     <span>505 Garden Oaks Blvd, Houston, TX 77018</span>
                   </div>
                   <div className="flex items-center gap-2.5">
-                    <Phone className="w-4 h-4 text-[#c62931] flex-shrink-0" />
+                    <Phone className="w-4 h-4 text-[#c62931] shrink-0" />
                     <span className="font-semibold text-[#111]">(855) 444-2732</span>
                   </div>
                   <div className="flex items-center gap-2.5">
-                    <ShieldCheck className="w-4 h-4 text-[#c62931] flex-shrink-0" />
+                    <ShieldCheck className="w-4 h-4 text-[#c62931] shrink-0" />
                     <span>TCEQ Chapter 334 Certified • GHRA &amp; TFFA Preferred Vendor</span>
                   </div>
                 </div>

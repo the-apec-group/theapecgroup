@@ -35,12 +35,12 @@ const PageHero: React.FC<PageHeroProps> = ({
         className="object-cover object-center"
         priority
       />
-      <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/50 to-black/20" />
+      <div className="absolute inset-0 bg-linear-to-r from-black/85 via-black/50 to-black/20" />
       <div className="absolute inset-0 bg-[rgba(198,41,49,0.12)] mix-blend-multiply" />
     </div>
 
     {/* Top accent line */}
-    <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931] to-transparent z-20" />
+    <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931] to-transparent z-20" />
 
     {/* Content */}
     <div className="relative z-20 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 w-full">
@@ -62,7 +62,7 @@ const PageHero: React.FC<PageHeroProps> = ({
         initial={{ opacity: 0, y: 28 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.9, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-        className="text-white font-black leading-[1.0] tracking-tight
+        className="text-white font-black leading-none tracking-tight
           text-4xl md:text-5xl lg:text-6xl xl:text-7xl
           max-w-xs md:max-w-xl lg:max-w-3xl mb-6"
         style={{ fontFamily: "'Georgia', serif" }}

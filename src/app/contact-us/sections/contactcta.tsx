@@ -52,7 +52,7 @@ const ContactCTA: React.FC = () => (
     <div className="absolute -bottom-20 -right-20 w-[400px] h-[400px] rounded-full bg-[#c62931] opacity-10 blur-[100px] pointer-events-none" />
 
     {/* Top border */}
-    <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931] to-transparent" />
+    <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931] to-transparent" />
 
     <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
       <div className="grid lg:grid-cols-2 gap-16 items-center">
@@ -119,7 +119,7 @@ const ContactCTA: React.FC = () => (
             );
 
             const cls =
-              "group flex items-center gap-4 border border-white/[0.07] hover:border-[#c62931]/40 bg-white/[0.02] hover:bg-[#c62931]/5 rounded-2xl px-5 py-4 transition-all duration-300";
+              "group flex items-center gap-4 border border-white/[0.07] hover:border-[#c62931]/40 bg-white/2 hover:bg-[#c62931]/5 rounded-2xl px-5 py-4 transition-all duration-300";
 
             return href ? (
               <a key={label} href={href} className={cls}>
@@ -136,7 +136,7 @@ const ContactCTA: React.FC = () => (
     </div>
 
     {/* Bottom border */}
-    <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" />
+    <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-white/10 to-transparent" />
   </section>
 );
 

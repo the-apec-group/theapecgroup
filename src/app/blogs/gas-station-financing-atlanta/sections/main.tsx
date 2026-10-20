@@ -72,7 +72,7 @@ const Main = () => {
           alt="Fuel pump system illustration"
           width={1024}
           height={500}
-          className='rounded-lg shadow w-full h-auto my-3'
+          className='rounded-lg shadow-sm w-full h-auto my-3'
         />
         <p className='text-[#c62931] lg:text-lg whitespace-pre-line mt-4'>
           BEST FOR ALL BUSINESS
@@ -158,7 +158,7 @@ const Main = () => {
           alt="Fuel pump system illustration"
           width={1024}
           height={500}
-          className='rounded-lg shadow w-full h-auto my-3'
+          className='rounded-lg shadow-sm w-full h-auto my-3'
         />
         <p className='text-[#c62931] lg:text-lg whitespace-pre-line mt-4'>
           Suitable For Small Business
@@ -230,7 +230,7 @@ const Main = () => {
           alt="Fuel pump system illustration"
           width={1024}
           height={500}
-          className='rounded-lg shadow w-full h-auto my-3'
+          className='rounded-lg shadow-sm w-full h-auto my-3'
         />
         <p className='text-[#c62931] lg:text-lg whitespace-pre-line mt-4'>
           Suitable For Small Business
@@ -299,7 +299,7 @@ const Main = () => {
           alt="Fuel pump system illustration"
           width={1024}
           height={500}
-          className='rounded-lg shadow w-full h-auto my-3'
+          className='rounded-lg shadow-sm w-full h-auto my-3'
         />
         <p className='text-[#c62931] lg:text-lg whitespace-pre-line mt-4'>
           Best For All Business

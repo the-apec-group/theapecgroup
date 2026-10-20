@@ -27,7 +27,7 @@ const Hero3: React.FC = () => (
     <div className="absolute top-0 right-0 w-[500px] h-[400px] bg-[#c62931] opacity-[0.06] blur-[100px] pointer-events-none rounded-full" />
 
     {/* Top border */}
-    <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931]/40 to-transparent" />
+    <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931]/40 to-transparent" />
 
     <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32">
       <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
@@ -37,7 +37,7 @@ const Hero3: React.FC = () => (
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-          className="flex-shrink-0 flex items-center justify-center w-56 h-56 md:w-72 md:h-72 lg:w-80 lg:h-80 xl:w-96 xl:h-96 rounded-3xl border border-[#111]/[0.08] bg-white shadow-xl overflow-hidden"
+          className="shrink-0 flex items-center justify-center w-56 h-56 md:w-72 md:h-72 lg:w-80 lg:h-80 xl:w-96 xl:h-96 rounded-3xl border border-[#111]/8 bg-white shadow-xl overflow-hidden"
         >
           <Image
             src="/logos/One-Stop-Shop.gif"
@@ -115,7 +115,7 @@ const Hero3: React.FC = () => (
                   </div>
                 </div>
                 {i < stats.length - 1 && (
-                  <div className="w-px h-10 bg-[#111]/[0.1] mx-2" />
+                  <div className="w-px h-10 bg-[#111]/10 mx-2" />
                 )}
               </React.Fragment>
             ))}
@@ -125,7 +125,7 @@ const Hero3: React.FC = () => (
     </div>
 
     {/* Bottom border */}
-    <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#111]/10 to-transparent" />
+    <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#111]/10 to-transparent" />
   </section>
 );
 

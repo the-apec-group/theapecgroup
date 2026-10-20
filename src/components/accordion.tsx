@@ -72,7 +72,7 @@ export default function Accordion({
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[260px] bg-[#c62931] opacity-[0.07] blur-[100px] pointer-events-none rounded-full" />
 
       {/* Top border */}
-      <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931]/40 to-transparent" />
+      <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931]/40 to-transparent" />
 
       <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header — only renders if any header prop is passed */}
@@ -90,7 +90,7 @@ export default function Accordion({
               <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
                 {heading && (
                   <h2
-                    className="text-5xl lg:text-6xl font-black text-[#111] leading-[1.0] tracking-tight"
+                    className="text-5xl lg:text-6xl font-black text-[#111] leading-none tracking-tight"
                     style={{ fontFamily: "'Georgia', serif" }}
                   >
                     {heading}
@@ -103,7 +103,7 @@ export default function Accordion({
                 )}
               </div>
             )}
-            <div className="mt-10 h-px bg-[#111]/[0.08]" />
+            <div className="mt-10 h-px bg-[#111]/8" />
           </motion.div>
         )}
 
@@ -124,7 +124,7 @@ export default function Accordion({
                 className={`relative rounded-2xl border bg-white overflow-hidden transition-all duration-300 ${
                   isOpen
                     ? "border-[#c62931]/50 shadow-xl"
-                    : "border-[#111]/[0.08] hover:border-[#c62931]/30 shadow-sm hover:shadow-lg"
+                    : "border-[#111]/8 hover:border-[#c62931]/30 shadow-xs hover:shadow-lg"
                 }`}
               >
                 {/* Red left-edge reveal */}
@@ -154,7 +154,7 @@ export default function Accordion({
                   </span>
 
                   <span
-                    className={`flex-shrink-0 ml-4 flex items-center justify-center w-7 h-7 rounded-full border transition-all duration-300 ${
+                    className={`shrink-0 ml-4 flex items-center justify-center w-7 h-7 rounded-full border transition-all duration-300 ${
                       isOpen
                         ? "bg-[#c62931] border-[#c62931] text-white"
                         : "border-[#111]/10 text-[#111]/40 group-hover:border-[#c62931]/40 group-hover:text-[#c62931]"
@@ -197,7 +197,7 @@ export default function Accordion({
       </div>
 
       {/* Bottom border */}
-      <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#111]/10 to-transparent" />
+      <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#111]/10 to-transparent" />
     </section>
   );
 }

@@ -33,7 +33,7 @@ const IntroContact: React.FC = () => (
     {/* Ambient glow */}
     <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-[600px] h-[260px] bg-[#c62931] opacity-[0.08] blur-[100px] pointer-events-none rounded-full" />
     {/* Top border */}f
-    <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931]/40 to-transparent" />
+    <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931]/40 to-transparent" />
     <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
       <div className="grid lg:grid-cols-2 gap-16 xl:gap-24 items-center">
         {/* Left — Heading */}
@@ -61,7 +61,7 @@ const IntroContact: React.FC = () => (
             {highlights.map(({ label }) => (
               <span
                 key={label}
-                className="inline-flex items-center gap-1.5 border border-[#111]/[0.08] bg-white text-[#111]/60 text-xs font-bold tracking-wide uppercase px-4 py-2 rounded-full"
+                className="inline-flex items-center gap-1.5 border border-[#111]/8 bg-white text-[#111]/60 text-xs font-bold tracking-wide uppercase px-4 py-2 rounded-full"
               >
                 <span className="w-1.5 h-1.5 rounded-full bg-[#c62931]" />
                 {label}
@@ -72,7 +72,7 @@ const IntroContact: React.FC = () => (
 
         {/* Right — Body text + CTA */}
         <motion.div {...fadeUp(0.15)}>
-          <div className="border border-[#111]/[0.08] bg-white rounded-2xl p-8 space-y-5">
+          <div className="border border-[#111]/8 bg-white rounded-2xl p-8 space-y-5">
             <p className="text-[#111]/60 text-base leading-relaxed">
               At{" "}
               <span className="font-semibold text-[#111]/80">
@@ -108,7 +108,7 @@ const IntroContact: React.FC = () => (
       </div>
     </div>
     {/* Bottom border */}
-    <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#111]/10 to-transparent" />
+    <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#111]/10 to-transparent" />
   </section>
 );
 

@@ -52,7 +52,7 @@ export default function GlossaryPage() {
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[300px] bg-[#c62931] opacity-[0.12] blur-[140px] pointer-events-none rounded-full" />
 
           {/* Bottom border line */}
-          <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931]/60 to-transparent" />
+          <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931]/60 to-transparent" />
 
           <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-3xl">

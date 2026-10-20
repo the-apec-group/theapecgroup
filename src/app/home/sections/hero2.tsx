@@ -98,7 +98,7 @@ const Hero2: React.FC = () => (
     <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[260px] bg-[#c62931] opacity-[0.05] blur-[120px] pointer-events-none rounded-full" />
 
     {/* Top border */}
-    <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931]/40 to-transparent" />
+    <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931]/40 to-transparent" />
 
     <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
       {/* Header */}
@@ -121,7 +121,7 @@ const Hero2: React.FC = () => (
             The APEC Group is an authorized distributor and certified installer of Wayne fuel dispensers, OPW containment systems, Verifone POS site controllers, and Franklin Fueling submersible pumping infrastructure across Georgia and Texas.
           </p>
         </div>
-        <div className="mt-10 h-px bg-[#111]/[0.08]" />
+        <div className="mt-10 h-px bg-[#111]/8" />
       </motion.div>
 
       {/* Partner Cards Grid */}
@@ -130,11 +130,11 @@ const Hero2: React.FC = () => (
           <motion.article
             key={partner.name}
             {...fadeUp(0.08 + index * 0.06)}
-            className="group relative rounded-2xl bg-white border border-[#111]/[0.08] hover:border-[#c62931]/50 p-7 flex flex-col justify-between transition-all duration-300 hover:shadow-xl"
+            className="group relative rounded-2xl bg-white border border-[#111]/8 hover:border-[#c62931]/50 p-7 flex flex-col justify-between transition-all duration-300 hover:shadow-xl"
           >
             <div>
               {/* Card Top: Logo & Role Badge */}
-              <div className="flex items-center justify-between gap-4 mb-6 pb-6 border-b border-[#111]/[0.06]">
+              <div className="flex items-center justify-between gap-4 mb-6 pb-6 border-b border-[#111]/6">
                 <div className="h-14 w-40 relative flex items-center">
                   <Image
                     src={partner.logo}
@@ -168,7 +168,7 @@ const Hero2: React.FC = () => (
             </div>
 
             {/* Key Product Tags */}
-            <div className="pt-4 border-t border-[#111]/[0.06]">
+            <div className="pt-4 border-t border-[#111]/6">
               <p className="text-[11px] font-bold uppercase tracking-wider text-[#111]/40 mb-2.5">
                 Key Certified Equipment:
               </p>
@@ -176,7 +176,7 @@ const Hero2: React.FC = () => (
                 {partner.products.map((prod) => (
                   <span
                     key={prod}
-                    className="inline-flex items-center gap-1 text-xs px-2.5 py-1 rounded-md bg-[#f7f5f2] text-[#111]/75 font-medium border border-[#111]/[0.05]"
+                    className="inline-flex items-center gap-1 text-xs px-2.5 py-1 rounded-md bg-[#f7f5f2] text-[#111]/75 font-medium border border-[#111]/5"
                   >
                     <CheckCircle2 className="w-3 h-3 text-[#c62931]" />
                     {prod}
@@ -223,11 +223,11 @@ const Hero2: React.FC = () => (
       </div>
 
       {/* Divider */}
-      <div className="mt-16 h-px bg-[#111]/[0.08]" />
+      <div className="mt-16 h-px bg-[#111]/8" />
     </div>
 
     {/* Bottom border */}
-    <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#111]/10 to-transparent" />
+    <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#111]/10 to-transparent" />
   </section>
 );
 

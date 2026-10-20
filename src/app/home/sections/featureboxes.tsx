@@ -49,7 +49,7 @@ const FeatureBoxes: React.FC = () => {
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[300px] bg-[#c62931] opacity-[0.06] blur-[120px] pointer-events-none rounded-full" />
 
       {/* Top border */}
-      <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931]/40 to-transparent" />
+      <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931]/40 to-transparent" />
 
       <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
@@ -68,7 +68,7 @@ const FeatureBoxes: React.FC = () => {
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
             <h2
               id="features-heading"
-              className="text-5xl lg:text-6xl font-black text-[#111] leading-[1.0] tracking-tight"
+              className="text-5xl lg:text-6xl font-black text-[#111] leading-none tracking-tight"
             >
               Why Choose <span className="text-[#c62931]">APEC?</span>
             </h2>
@@ -77,7 +77,7 @@ const FeatureBoxes: React.FC = () => {
               commitment to every project we take on.
             </p>
           </div>
-          <div className="mt-10 h-px bg-[#111]/[0.08]" />
+          <div className="mt-10 h-px bg-[#111]/8" />
         </motion.div>
 
         {/* Cards */}
@@ -95,13 +95,13 @@ const FeatureBoxes: React.FC = () => {
                 delay: index * 0.1,
                 ease: [0.22, 1, 0.36, 1],
               }}
-              className="group relative flex flex-col border border-[#111]/[0.08] hover:border-[#c62931]/60 bg-white rounded-2xl overflow-hidden transition-all duration-500 hover:shadow-2xl p-7"
+              className="group relative flex flex-col border border-[#111]/8 hover:border-[#c62931]/60 bg-white rounded-2xl overflow-hidden transition-all duration-500 hover:shadow-2xl p-7"
             >
               {/* Red left-edge reveal */}
               <div className="absolute left-0 top-0 bottom-0 w-[3px] bg-[#c62931] scale-y-0 group-hover:scale-y-100 origin-bottom transition-transform duration-300 ease-out" />
 
               {/* Icon */}
-              <div className="flex items-center justify-center w-12 h-12 rounded-xl border border-[#111]/[0.08] group-hover:border-[#c62931]/30 bg-[#f7f5f2] group-hover:bg-[#c62931]/5 transition-all duration-300 mb-6">
+              <div className="flex items-center justify-center w-12 h-12 rounded-xl border border-[#111]/8 group-hover:border-[#c62931]/30 bg-[#f7f5f2] group-hover:bg-[#c62931]/5 transition-all duration-300 mb-6">
                 <Icon className="w-5 h-5 text-[#111]/40 group-hover:text-[#c62931] transition-colors duration-300" />
               </div>
 
@@ -122,7 +122,7 @@ const FeatureBoxes: React.FC = () => {
       </div>
 
       {/* Bottom border */}
-      <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#111]/10 to-transparent" />
+      <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#111]/10 to-transparent" />
     </section>
   );
 };

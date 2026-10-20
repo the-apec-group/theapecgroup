@@ -9,9 +9,9 @@ type TeamCardProps = {
 };
 
 const TeamCard: React.FC<TeamCardProps> = ({ name, title }) => (
-  <div className="group flex items-center gap-4 border border-[#111]/[0.08] hover:border-[#c62931]/50 bg-white rounded-2xl px-5 py-4 transition-all duration-300 hover:shadow-lg">
+  <div className="group flex items-center gap-4 border border-[#111]/8 hover:border-[#c62931]/50 bg-white rounded-2xl px-5 py-4 transition-all duration-300 hover:shadow-lg">
     {/* Avatar */}
-    <div className="flex-shrink-0 relative w-14 h-14 rounded-full overflow-hidden border-2 border-[#111]/[0.08] group-hover:border-[#c62931]/40 transition-colors duration-300">
+    <div className="shrink-0 relative w-14 h-14 rounded-full overflow-hidden border-2 border-[#111]/8 group-hover:border-[#c62931]/40 transition-colors duration-300">
       <Image
         src="/placeholders/profile.png"
         alt={`${name}'s profile`}
