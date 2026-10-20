@@ -56,7 +56,7 @@ const features: Service[] = [
     title: "Free Consultation",
     description: "Speak with our team anytime",
     imageSrc: "/logos/APEC.webp",
-    slug: "https://www.theapecgroup.com/contact-us",
+    slug: "contact-us",
   },
 ];
 
@@ -72,7 +72,6 @@ const hiddenSlugsByPath: Record<string, string[]> = {
 
 const externalSlugs = [
   "metalproductsusa.com",
-  "https://www.theapecgroup.com/contact-us",
 ];
 
 const ServiceCard: React.FC<{ feature: Service; index: number }> = ({
@@ -83,9 +82,9 @@ const ServiceCard: React.FC<{ feature: Service; index: number }> = ({
 
   const isExternal = externalSlugs.includes(feature.slug);
   const href = isExternal
-    ? feature.slug.startsWith("http")
-      ? feature.slug
-      : `https://${feature.slug}`
+    ? `https://${feature.slug}`
+    : feature.slug === "contact-us"
+    ? "/contact-us"
     : `/services/${feature.slug}`;
 
   return (
