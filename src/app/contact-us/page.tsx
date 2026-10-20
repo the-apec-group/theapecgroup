@@ -3,9 +3,7 @@ import Hero from "./sections/hero";
 import { Metadata } from "next";
 import GoogleMaps from "./sections/googleMaps";
 import OurOffices from "./sections/ourOffices";
-import IntroContact from "./sections/intro";
 import HowWeWork from "./sections/howWeWork";
-import ContactCTA from "./sections/contactcta";
 import ContactPageSchema from "@/components/schema/ContactSchema";
 
 export const metadata: Metadata = {
@@ -38,12 +36,10 @@ const Contact: React.FC = () => {
     <div className="flex flex-col">
       <ContactPageSchema />
       <Hero />
-      <IntroContact />
-      <OurOffices />
-      <ContactCTA />
-      <HowWeWork />
       <MainContact />
+      <OurOffices />
       <GoogleMaps />
+      <HowWeWork />
     </div>
   );
 };

@@ -71,6 +71,51 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${baseUrl}/locations/houston-tx`,
       lastModified: new Date(),
     },
-    // Add more static pages as needed
+    // Blog articles
+    {
+      url: `${baseUrl}/blogs/future-of-gas-stations`,
+      lastModified: new Date(),
+    },
+    {
+      url: `${baseUrl}/blogs/gas-station-financing-atlanta`,
+      lastModified: new Date(),
+    },
+    {
+      url: `${baseUrl}/blogs/gas-station-inspection-checklist`,
+      lastModified: new Date(),
+    },
+    {
+      url: `${baseUrl}/blogs/how-gasoline-pumps-work`,
+      lastModified: new Date(),
+    },
+    {
+      url: `${baseUrl}/blogs/petroleum-equipment-innovations`,
+      lastModified: new Date(),
+    },
+    {
+      url: `${baseUrl}/blogs/petroleum-industry-segments`,
+      lastModified: new Date(),
+    },
+    {
+      url: `${baseUrl}/blogs/petroleum-research`,
+      lastModified: new Date(),
+    },
+    {
+      url: `${baseUrl}/blogs/top-oil-and-gas-equipment-companies-usa`,
+      lastModified: new Date(),
+    },
+    // Legal & Accessibility
+    {
+      url: `${baseUrl}/privacy-policy`,
+      lastModified: new Date(),
+    },
+    {
+      url: `${baseUrl}/terms-of-service`,
+      lastModified: new Date(),
+    },
+    {
+      url: `${baseUrl}/accessibility`,
+      lastModified: new Date(),
+    },
   ]
 }

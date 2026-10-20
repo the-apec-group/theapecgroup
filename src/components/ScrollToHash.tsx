@@ -14,7 +14,7 @@ export default function ScrollToHash() {
       if (hash) {
         const el = document.querySelector(hash);
         if (el) {
-          const y = el.getBoundingClientRect().top + window.scrollY - 300; //adjust preferred scroll height
+          const y = el.getBoundingClientRect().top + window.scrollY - 110; // offset for sticky header
           window.scrollTo({ top: y, behavior: "smooth" });
         }
       }
