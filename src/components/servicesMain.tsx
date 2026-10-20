@@ -54,7 +54,7 @@ const ServicePage: React.FC<ServicePageProps> = ({
         backgroundSize: "32px 32px",
       }}
     />
-    <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931]/40 to-transparent" />
+    <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931]/40 to-transparent" />
 
     {/* ── BAND 1: Dark intro banner ──────────────────────────────────────── */}
     <div className="relative bg-[#0a0a0a] overflow-hidden">
@@ -77,7 +77,7 @@ const ServicePage: React.FC<ServicePageProps> = ({
             </span>
           </div>
           <h2
-            className="text-5xl lg:text-6xl font-black text-white leading-[1.0] tracking-tight"
+            className="text-5xl lg:text-6xl font-black text-white leading-none tracking-tight"
             style={{ fontFamily: "'Georgia', serif" }}
           >
             {bannerHeading}
@@ -106,7 +106,7 @@ const ServicePage: React.FC<ServicePageProps> = ({
         </div>
         <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
           <h2
-            className="text-5xl lg:text-6xl font-black text-[#111] leading-[1.0] tracking-tight"
+            className="text-5xl lg:text-6xl font-black text-[#111] leading-none tracking-tight"
             style={{ fontFamily: "'Georgia', serif" }}
           >
             {whyHeading}
@@ -115,7 +115,7 @@ const ServicePage: React.FC<ServicePageProps> = ({
             {whySubtext}
           </p>
         </div>
-        <div className="mt-10 h-px bg-[#111]/[0.08]" />
+        <div className="mt-10 h-px bg-[#111]/8" />
       </motion.div>
 
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -123,9 +123,9 @@ const ServicePage: React.FC<ServicePageProps> = ({
           <motion.div
             key={i}
             {...fadeUp(0.08 + i * 0.06)}
-            className="flex items-start gap-3 border border-[#111]/[0.08] hover:border-[#c62931]/50 bg-white rounded-2xl px-5 py-5 transition-all duration-300 hover:shadow-lg group"
+            className="flex items-start gap-3 border border-[#111]/8 hover:border-[#c62931]/50 bg-white rounded-2xl px-5 py-5 transition-all duration-300 hover:shadow-lg group"
           >
-            <span className="flex-shrink-0 flex items-center justify-center w-6 h-6 rounded-full bg-[#c62931]/10 group-hover:bg-[#c62931]/20 transition-colors duration-300 mt-0.5">
+            <span className="shrink-0 flex items-center justify-center w-6 h-6 rounded-full bg-[#c62931]/10 group-hover:bg-[#c62931]/20 transition-colors duration-300 mt-0.5">
               <Check className="w-3.5 h-3.5 text-[#c62931]" />
             </span>
             <span className="text-sm text-[#111]/70 leading-relaxed">
@@ -167,7 +167,7 @@ const ServicePage: React.FC<ServicePageProps> = ({
         {/* Form */}
         <div className="relative z-10 px-4 sm:px-6 lg:px-16 pb-24" id={formId}>
           <motion.div {...fadeUp(0.1)} className="sticky top-28">
-            <div className="border border-[#111]/[0.08] bg-white rounded-3xl p-8 md:p-10 lg:p-12 shadow-xl">
+            <div className="border border-[#111]/8 bg-white rounded-3xl p-8 md:p-10 lg:p-12 shadow-xl">
               <div className="flex items-center gap-2 mb-5">
                 <span className="w-2 h-2 rounded-full bg-[#c62931]" />
                 <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/60">
@@ -191,7 +191,7 @@ const ServicePage: React.FC<ServicePageProps> = ({
       </div>
     </div>
 
-    <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#111]/10 to-transparent" />
+    <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#111]/10 to-transparent" />
   </section>
 );
 

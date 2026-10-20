@@ -51,7 +51,7 @@ const TeamPage: React.FC = () => {
         }}
       />
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[260px] bg-[#c62931] opacity-[0.06] blur-[120px] pointer-events-none rounded-full" />
-      <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931]/40 to-transparent" />
+      <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931]/40 to-transparent" />
 
       <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
@@ -64,7 +64,7 @@ const TeamPage: React.FC = () => {
           </div>
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
             <h2
-              className="text-5xl lg:text-6xl font-black text-[#111] leading-[1.0] tracking-tight"
+              className="text-5xl lg:text-6xl font-black text-[#111] leading-none tracking-tight"
               style={{ fontFamily: "'Georgia', serif" }}
             >
               Meet a Few of Our <span className="text-[#c62931]">Leaders.</span>
@@ -74,7 +74,7 @@ const TeamPage: React.FC = () => {
               every project.
             </p>
           </div>
-          <div className="mt-10 h-px bg-[#111]/[0.08]" />
+          <div className="mt-10 h-px bg-[#111]/8" />
         </motion.div>
 
         {/* Top Executives (Typography Focus) */}
@@ -83,17 +83,17 @@ const TeamPage: React.FC = () => {
             <motion.div
               key={member.name}
               {...fadeUp(0.08 + i * 0.08)}
-              className="group relative flex flex-col p-10 lg:p-12 border border-[#111]/[0.08] hover:border-[#c62931]/40 bg-white rounded-3xl overflow-hidden transition-all duration-500 hover:shadow-2xl"
+              className="group relative flex flex-col p-10 lg:p-12 border border-[#111]/8 hover:border-[#c62931]/40 bg-white rounded-3xl overflow-hidden transition-all duration-500 hover:shadow-2xl"
             >
               {/* Decorative Background */}
-              <div className="absolute -top-24 -right-24 w-64 h-64 bg-gradient-to-br from-[#c62931]/5 to-[#c62931]/0 rounded-full blur-3xl group-hover:bg-[#c62931]/10 transition-colors duration-700 pointer-events-none" />
+              <div className="absolute -top-24 -right-24 w-64 h-64 bg-linear-to-br from-[#c62931]/5 to-[#c62931]/0 rounded-full blur-3xl group-hover:bg-[#c62931]/10 transition-colors duration-700 pointer-events-none" />
               
               {/* Red left-edge reveal */}
               <div className="absolute left-0 top-0 bottom-0 w-[4px] bg-[#c62931] scale-y-0 group-hover:scale-y-100 origin-bottom transition-transform duration-500 ease-out z-10" />
 
               <div className="flex items-center gap-6 mb-8">
                 {/* Monogram Avatar */}
-                <div className="flex-shrink-0 flex items-center justify-center w-20 h-20 rounded-full bg-gradient-to-br from-[#c62931] to-[#8b1c22] text-white shadow-xl shadow-[#c62931]/20 group-hover:shadow-[#c62931]/40 transition-shadow duration-500">
+                <div className="shrink-0 flex items-center justify-center w-20 h-20 rounded-full bg-linear-to-br from-[#c62931] to-[#8b1c22] text-white shadow-xl shadow-[#c62931]/20 group-hover:shadow-[#c62931]/40 transition-shadow duration-500">
                   <span className="text-2xl font-black tracking-wider" style={{ fontFamily: "'Georgia', serif" }}>
                     {member.initials}
                   </span>
@@ -121,11 +121,11 @@ const TeamPage: React.FC = () => {
 
         {/* Team divider */}
         <motion.div {...fadeUp(0.1)} className="flex items-center gap-4 mb-10">
-          <div className="flex-1 h-px bg-[#111]/[0.08]" />
+          <div className="flex-1 h-px bg-[#111]/8" />
           <span className="text-[10px] font-bold tracking-[0.25em] uppercase text-[#111]/40">
             Operations & Sales Team
           </span>
-          <div className="flex-1 h-px bg-[#111]/[0.08]" />
+          <div className="flex-1 h-px bg-[#111]/8" />
         </motion.div>
 
         {/* Other Team Members */}
@@ -134,12 +134,12 @@ const TeamPage: React.FC = () => {
             <motion.div
               key={member.name}
               {...fadeUp(0.1 + (i % 4) * 0.05)}
-              className="group relative flex items-center gap-5 border border-[#111]/[0.05] hover:border-[#c62931]/30 bg-white/70 hover:bg-white rounded-2xl p-5 transition-all duration-300 hover:shadow-[0_8px_30px_rgba(198,41,49,0.06)] overflow-hidden"
+              className="group relative flex items-center gap-5 border border-[#111]/5 hover:border-[#c62931]/30 bg-white/70 hover:bg-white rounded-2xl p-5 transition-all duration-300 hover:shadow-[0_8px_30px_rgba(198,41,49,0.06)] overflow-hidden"
             >
-              <div className="absolute inset-0 bg-gradient-to-r from-[#c62931]/0 via-[#c62931]/[0.02] to-[#c62931]/0 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-1000 ease-in-out pointer-events-none" />
+              <div className="absolute inset-0 bg-linear-to-r from-[#c62931]/0 via-[#c62931]/2 to-[#c62931]/0 -translate-x-full group-hover:translate-x-full transition-transform duration-1000 ease-in-out pointer-events-none" />
 
               {/* Avatar Monogram */}
-              <span className="flex-shrink-0 flex items-center justify-center w-12 h-12 rounded-xl bg-[#f7f5f2] group-hover:bg-[#c62931]/10 text-[#111]/40 group-hover:text-[#c62931] transition-colors duration-300">
+              <span className="shrink-0 flex items-center justify-center w-12 h-12 rounded-xl bg-[#f7f5f2] group-hover:bg-[#c62931]/10 text-[#111]/40 group-hover:text-[#c62931] transition-colors duration-300">
                 <span className="text-sm font-bold tracking-wider" style={{ fontFamily: "'Georgia', serif" }}>
                   {member.initials}
                 </span>
@@ -162,7 +162,7 @@ const TeamPage: React.FC = () => {
         </div>
       </div>
 
-      <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#111]/10 to-transparent" />
+      <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#111]/10 to-transparent" />
     </section>
   );
 };

@@ -133,7 +133,7 @@ const Main = () => {
             alt="Fuel pump system illustration"
             width={1024}
             height={500}
-            className='rounded-lg shadow w-full h-auto'
+            className='rounded-lg shadow-sm w-full h-auto'
           />
 
           <p className='text-gray-800 lg:text-lg whitespace-pre-line'>
@@ -189,7 +189,7 @@ const Main = () => {
             alt="Fuel pump system illustration"
             width={1024}
             height={500}
-            className='rounded-lg shadow w-full h-auto'
+            className='rounded-lg shadow-sm w-full h-auto'
           />
 
           <p className='text-gray-800 lg:text-lg whitespace-pre-line'>

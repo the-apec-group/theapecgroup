@@ -54,7 +54,7 @@ const Footer: React.FC = () => (
     <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-[#c62931] opacity-[0.12] blur-[120px] pointer-events-none rounded-full" />
 
     {/* Top border */}
-    <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931] to-transparent" />
+    <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931] to-transparent" />
 
     <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 pt-20 pb-12">
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-16">
@@ -120,7 +120,7 @@ const Footer: React.FC = () => (
               href="tel:8554442732"
               className="group flex items-center gap-3 text-sm text-white/50 hover:text-white transition-colors duration-300"
             >
-              <span className="flex items-center justify-center w-8 h-8 rounded-lg border border-white/[0.07] group-hover:border-[#c62931]/40 bg-white/[0.03] group-hover:bg-[#c62931]/10 transition-all duration-300">
+              <span className="flex items-center justify-center w-8 h-8 rounded-lg border border-white/[0.07] group-hover:border-[#c62931]/40 bg-white/3 group-hover:bg-[#c62931]/10 transition-all duration-300">
                 <Phone className="w-3.5 h-3.5 text-white/40 group-hover:text-[#c62931] transition-colors duration-300" />
               </span>
               855-444-2732
@@ -129,7 +129,7 @@ const Footer: React.FC = () => (
               href="mailto:Sales@TheAPECgroup.com"
               className="group flex items-center gap-3 text-sm text-white/50 hover:text-white transition-colors duration-300"
             >
-              <span className="flex items-center justify-center w-8 h-8 rounded-lg border border-white/[0.07] group-hover:border-[#c62931]/40 bg-white/[0.03] group-hover:bg-[#c62931]/10 transition-all duration-300">
+              <span className="flex items-center justify-center w-8 h-8 rounded-lg border border-white/[0.07] group-hover:border-[#c62931]/40 bg-white/3 group-hover:bg-[#c62931]/10 transition-all duration-300">
                 <Mail className="w-3.5 h-3.5 text-white/40 group-hover:text-[#c62931] transition-colors duration-300" />
               </span>
               Sales@TheAPECgroup.com
@@ -149,7 +149,7 @@ const Footer: React.FC = () => (
                 href={href}
                 className="group flex items-start gap-3 transition-colors"
               >
-                <span className="flex items-center justify-center w-8 h-8 rounded-lg border border-white/[0.07] group-hover:border-[#c62931]/50 bg-white/[0.03] group-hover:bg-[#c62931]/10 flex-shrink-0 mt-0.5 transition-colors">
+                <span className="flex items-center justify-center w-8 h-8 rounded-lg border border-white/[0.07] group-hover:border-[#c62931]/50 bg-white/3 group-hover:bg-[#c62931]/10 shrink-0 mt-0.5 transition-colors">
                   <MapPin className="w-3.5 h-3.5 text-[#c62931]" />
                 </span>
                 <div>
@@ -170,7 +170,7 @@ const Footer: React.FC = () => (
       </div>
 
       {/* Bottom bar */}
-      <div className="mt-16 pt-6 border-t border-white/[0.06] flex flex-col-reverse lg:flex-row items-center justify-between gap-6">
+      <div className="mt-16 pt-6 border-t border-white/6 flex flex-col-reverse lg:flex-row items-center justify-between gap-6">
         <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-6 text-xs text-white/25 tracking-wide">
           <p>© {new Date().getFullYear()} The APEC Group. All rights reserved.</p>
           <div className="flex items-center gap-3">
@@ -192,7 +192,7 @@ const Footer: React.FC = () => (
           aria-label="Built by Northernware"
           className="group ft-mono relative inline-flex items-center gap-2.5"
         >
-          <span aria-hidden className="relative flex h-2.5 w-2.5 flex-shrink-0">
+          <span aria-hidden className="relative flex h-2.5 w-2.5 shrink-0">
             <span className="absolute inline-flex h-full w-full animate-ping bg-[#FF3800] opacity-40" />
             <span className="relative inline-flex h-2.5 w-2.5 bg-[#FF3800] transition-transform duration-300 group-hover:scale-125" />
           </span>

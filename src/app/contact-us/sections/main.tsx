@@ -31,7 +31,7 @@ const MainContact: React.FC = () => (
     <div className="absolute top-1/2 right-0 -translate-y-1/2 w-[500px] h-[500px] bg-[#c62931] opacity-[0.06] blur-[120px] pointer-events-none rounded-full" />
 
     {/* Top border */}
-    <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931]/40 to-transparent" />
+    <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931]/40 to-transparent" />
 
     <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
       <div className="grid md:grid-cols-2 gap-12 xl:gap-24 items-start">
@@ -44,7 +44,7 @@ const MainContact: React.FC = () => (
             </span>
           </div>
           <h2
-            className="text-5xl lg:text-6xl font-black text-[#111] leading-[1.0] tracking-tight mb-10"
+            className="text-5xl lg:text-6xl font-black text-[#111] leading-none tracking-tight mb-10"
             style={{ fontFamily: "'Georgia', serif" }}
           >
             What We Can <span className="text-[#c62931]">Help You With.</span>
@@ -60,7 +60,7 @@ const MainContact: React.FC = () => (
 
         {/* Right — Contact Form */}
         <motion.div {...fadeUp(0.15)}>
-          <div className="border border-[#111]/[0.08] bg-white rounded-3xl p-8 md:p-10 lg:p-12 shadow-xl">
+          <div className="border border-[#111]/8 bg-white rounded-3xl p-8 md:p-10 lg:p-12 shadow-xl">
             <div className="flex items-center gap-2 mb-5">
               <span className="w-2 h-2 rounded-full bg-[#c62931]" />
               <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/60">
@@ -80,7 +80,7 @@ const MainContact: React.FC = () => (
     </div>
 
     {/* Bottom border */}
-    <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#111]/10 to-transparent" />
+    <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#111]/10 to-transparent" />
   </section>
 );
 

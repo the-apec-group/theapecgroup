@@ -85,7 +85,7 @@ export default function GlossaryClient() {
   return (
     <div className="w-full">
       {/* Control Bar: Search & Category Pills */}
-      <div className="bg-white border border-[#111]/[0.08] rounded-2xl p-6 sm:p-8 shadow-sm mb-12">
+      <div className="bg-white border border-[#111]/8 rounded-2xl p-6 sm:p-8 shadow-xs mb-12">
         <div className="flex flex-col lg:flex-row gap-6 items-stretch lg:items-center justify-between">
           {/* Search Input */}
           <div className="relative flex-1">
@@ -96,7 +96,7 @@ export default function GlossaryClient() {
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Search by acronym (UST, AST, SPCC), term, or regulatory code..."
               aria-label="Search technical terms"
-              className="w-full pl-12 pr-4 py-3.5 rounded-xl border border-[#111]/15 bg-[#f7f5f2]/40 text-[#111] placeholder-[#111]/45 text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-[#c62931]/30 focus:border-[#c62931] transition-all"
+              className="w-full pl-12 pr-4 py-3.5 rounded-xl border border-[#111]/15 bg-[#f7f5f2]/40 text-[#111] placeholder-[#111]/45 text-sm sm:text-base focus:outline-hidden focus:ring-2 focus:ring-[#c62931]/30 focus:border-[#c62931] transition-all"
             />
             {search && (
               <button
@@ -120,7 +120,7 @@ export default function GlossaryClient() {
         </div>
 
         {/* Category Pills */}
-        <div className="flex flex-wrap gap-2 pt-6 mt-6 border-t border-[#111]/[0.08]">
+        <div className="flex flex-wrap gap-2 pt-6 mt-6 border-t border-[#111]/8">
           {CATEGORIES.map((category) => {
             const isSelected = selectedCategory === category;
             const count =
@@ -135,7 +135,7 @@ export default function GlossaryClient() {
                 className={`text-xs sm:text-sm font-medium px-4 py-2 rounded-xl transition-all duration-200 flex items-center gap-2 ${
                   isSelected
                     ? "bg-[#c62931] text-white shadow-md shadow-[#c62931]/20 font-semibold"
-                    : "bg-[#f7f5f2] text-[#111]/70 hover:bg-[#111]/[0.06] hover:text-[#111]"
+                    : "bg-[#f7f5f2] text-[#111]/70 hover:bg-[#111]/6 hover:text-[#111]"
                 }`}
               >
                 <span>{category}</span>
@@ -202,7 +202,7 @@ export default function GlossaryClient() {
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, scale: 0.98 }}
                   transition={{ duration: 0.2 }}
-                  className="relative rounded-2xl bg-white border border-[#111]/[0.08] hover:border-[#c62931]/40 hover:shadow-lg transition-all duration-300 p-7 flex flex-col justify-between group"
+                  className="relative rounded-2xl bg-white border border-[#111]/8 hover:border-[#c62931]/40 hover:shadow-lg transition-all duration-300 p-7 flex flex-col justify-between group"
                 >
                   {/* Top: Header & Badges */}
                   <div>
@@ -213,7 +213,7 @@ export default function GlossaryClient() {
                           {item.acronym}
                         </span>
                         {/* Category Tag */}
-                        <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#111]/[0.04] text-[#111]/60 text-xs font-medium">
+                        <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-[#111]/4 text-[#111]/60 text-xs font-medium">
                           <Layers className="w-3 h-3 text-[#111]/40" />
                           {item.category}
                         </span>
@@ -275,7 +275,7 @@ export default function GlossaryClient() {
                         {item.standards.map((std) => (
                           <span
                             key={std}
-                            className="text-[11px] font-mono px-2 py-1 rounded bg-[#111]/[0.04] text-[#111]/70 border border-[#111]/[0.06]"
+                            className="text-[11px] font-mono px-2 py-1 rounded-sm bg-[#111]/4 text-[#111]/70 border border-[#111]/6"
                           >
                             {std}
                           </span>
@@ -285,7 +285,7 @@ export default function GlossaryClient() {
                   </div>
 
                   {/* Bottom: Related Service Link */}
-                  <div className="pt-4 border-t border-[#111]/[0.08] flex items-center justify-between">
+                  <div className="pt-4 border-t border-[#111]/8 flex items-center justify-between">
                     <span className="text-xs text-[#111]/40 font-medium">
                       APEC Professional Implementation
                     </span>

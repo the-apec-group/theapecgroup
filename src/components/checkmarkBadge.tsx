@@ -15,7 +15,7 @@ const CheckmarkBadge: React.FC<CheckmarkBadgeProps> = ({
     <div className="flex items-center">
       {/* Circle Checkmark */}
       <div
-        className="flex justify-center items-center flex-shrink-0 rounded-full
+        className="flex justify-center items-center shrink-0 rounded-full
                    w-7 h-7 xl:w-8 xl:h-8"
         style={{ backgroundColor: bgColor }}
       >

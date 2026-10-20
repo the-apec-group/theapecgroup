@@ -34,7 +34,7 @@ const IntroTeam: React.FC = () => (
         }}
       />
       <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-[600px] h-[260px] bg-[#c62931] opacity-[0.08] blur-[100px] pointer-events-none rounded-full" />
-      <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931]/40 to-transparent" />
+      <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931]/40 to-transparent" />
 
       <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div {...fadeUp(0)} className="max-w-3xl">
@@ -70,7 +70,7 @@ const IntroTeam: React.FC = () => (
         </motion.div>
       </div>
 
-      <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#111]/10 to-transparent" />
+      <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#111]/10 to-transparent" />
     </section>
 
     {/* ── WHAT SETS OUR TEAM APART + TEAM VALUES ────────────────────────── */}
@@ -105,9 +105,9 @@ const IntroTeam: React.FC = () => (
                 <motion.div
                   key={i}
                   {...fadeUp(0.05 + i * 0.07)}
-                  className="flex items-start gap-3 border border-[#111]/[0.08] hover:border-[#c62931]/50 bg-white rounded-2xl px-5 py-4 transition-all duration-300 hover:shadow-lg group"
+                  className="flex items-start gap-3 border border-[#111]/8 hover:border-[#c62931]/50 bg-white rounded-2xl px-5 py-4 transition-all duration-300 hover:shadow-lg group"
                 >
-                  <span className="flex-shrink-0 flex items-center justify-center w-6 h-6 rounded-full bg-[#c62931]/10 group-hover:bg-[#c62931]/20 transition-colors duration-300 mt-0.5">
+                  <span className="shrink-0 flex items-center justify-center w-6 h-6 rounded-full bg-[#c62931]/10 group-hover:bg-[#c62931]/20 transition-colors duration-300 mt-0.5">
                     <Check className="w-3.5 h-3.5 text-[#c62931]" />
                   </span>
                   <span className="text-sm text-[#111]/70 leading-relaxed">
@@ -147,7 +147,7 @@ const IntroTeam: React.FC = () => (
         </div>
       </div>
 
-      <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#111]/10 to-transparent" />
+      <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#111]/10 to-transparent" />
     </section>
   </div>
 );

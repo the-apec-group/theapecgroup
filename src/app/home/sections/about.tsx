@@ -24,7 +24,7 @@ const About: React.FC = () => {
       <div className="absolute top-1/2 right-0 -translate-y-1/2 w-[500px] h-[500px] bg-[#c62931] opacity-[0.06] blur-[120px] pointer-events-none rounded-full" />
 
       {/* Top border */}
-      <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931]/40 to-transparent" />
+      <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931]/40 to-transparent" />
 
       <div
         ref={ref}
@@ -47,7 +47,7 @@ const About: React.FC = () => {
 
             {/* Heading */}
             <h2
-              className="text-5xl lg:text-6xl font-black text-[#111] leading-[1.0] tracking-tight mb-4"
+              className="text-5xl lg:text-6xl font-black text-[#111] leading-none tracking-tight mb-4"
             >
               Building Trust <br /> Since{" "}
               <span className="text-[#c62931]">1989.</span>
@@ -58,7 +58,7 @@ const About: React.FC = () => {
             </p>
 
             {/* Divider */}
-            <div className="h-px bg-[#111]/[0.08] mb-8" />
+            <div className="h-px bg-[#111]/8 mb-8" />
 
             {/* Body */}
             <div className="space-y-4 mb-10">
@@ -101,7 +101,7 @@ const About: React.FC = () => {
             className="relative flex flex-col items-center lg:items-end justify-center"
           >
             {/* Primary image */}
-            <div className="relative w-full lg:w-[90%] h-[300px] sm:h-[380px] lg:h-[480px] rounded-2xl overflow-hidden border border-[#111]/[0.08] shadow-2xl">
+            <div className="relative w-full lg:w-[90%] h-[300px] sm:h-[380px] lg:h-[480px] rounded-2xl overflow-hidden border border-[#111]/8 shadow-2xl">
               <Image
                 src="/home/chevron_canopy.webp"
                 alt="APEC Operations"
@@ -110,7 +110,7 @@ const About: React.FC = () => {
                 className="object-cover hover:scale-105 transition-transform duration-700"
               />
               {/* Overlay tint for depth */}
-              <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent pointer-events-none" />
+              <div className="absolute inset-0 bg-linear-to-t from-black/20 to-transparent pointer-events-none" />
             </div>
 
             {/* Floating secondary image */}
@@ -128,7 +128,7 @@ const About: React.FC = () => {
       </div>
 
       {/* Bottom border */}
-      <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#111]/10 to-transparent" />
+      <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#111]/10 to-transparent" />
     </section>
   );
 };

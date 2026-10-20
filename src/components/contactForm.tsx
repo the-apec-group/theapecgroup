@@ -74,9 +74,9 @@ export default function ContactForm({
   };
 
   const inputClass = `
-    w-full bg-[#f7f5f2] border border-[#111]/[0.08] rounded-xl px-4 py-3.5
+    w-full bg-[#f7f5f2] border border-[#111]/8 rounded-xl px-4 py-3.5
     text-sm text-[#111] placeholder-[#111]/60
-    focus:outline-none focus:border-[#c62931]/50 focus:bg-white
+    focus:outline-hidden focus:border-[#c62931]/50 focus:bg-white
     transition-all duration-200
   `;
 
@@ -155,7 +155,7 @@ export default function ContactForm({
 
       {submitted && (
         <div className="flex items-center gap-3 border border-green-200 bg-green-50 rounded-xl px-4 py-3">
-          <CheckCircle className="w-4 h-4 text-green-600 flex-shrink-0" />
+          <CheckCircle className="w-4 h-4 text-green-600 shrink-0" />
           <p className="text-sm text-green-700 font-medium">
             Thank you! We&apos;ll be in touch within one business day.
           </p>
@@ -164,7 +164,7 @@ export default function ContactForm({
 
       {error && (
         <div className="flex items-center gap-3 border border-red-200 bg-red-50 rounded-xl px-4 py-3">
-          <AlertCircle className="w-4 h-4 text-[#c62931] flex-shrink-0" />
+          <AlertCircle className="w-4 h-4 text-[#c62931] shrink-0" />
           <p className="text-sm text-[#c62931] font-medium">
             Something went wrong. Please try again or call us directly.
           </p>

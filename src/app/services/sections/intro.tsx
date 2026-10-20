@@ -53,7 +53,7 @@ const IntroServices: React.FC = () => (
     <div className="absolute -top-24 left-1/2 -translate-x-1/2 w-[600px] h-[260px] bg-[#c62931] opacity-[0.08] blur-[100px] pointer-events-none rounded-full" />
 
     {/* Top border */}
-    <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931]/40 to-transparent" />
+    <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931]/40 to-transparent" />
 
     <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
       {/* Intro paragraph */}
@@ -83,7 +83,7 @@ const IntroServices: React.FC = () => (
       <motion.div {...fadeUp(0.1)} className="mb-12">
         <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
           <h2
-            className="text-5xl lg:text-6xl font-black text-[#111] leading-[1.0] tracking-tight"
+            className="text-5xl lg:text-6xl font-black text-[#111] leading-none tracking-tight"
             style={{ fontFamily: "'Georgia', serif" }}
           >
             Why Choose <span className="text-[#c62931]">APEC?</span>
@@ -93,7 +93,7 @@ const IntroServices: React.FC = () => (
             critical projects.
           </p>
         </div>
-        <div className="mt-10 h-px bg-[#111]/[0.08]" />
+        <div className="mt-10 h-px bg-[#111]/8" />
       </motion.div>
 
       {/* Feature grid */}
@@ -106,7 +106,7 @@ const IntroServices: React.FC = () => (
               index === features.length - 1 ? "md:col-span-2 lg:col-span-1" : ""
             }
           >
-            <div className="group relative flex flex-col h-full border border-[#111]/[0.08] hover:border-[#c62931]/60 bg-white rounded-2xl overflow-hidden transition-all duration-500 hover:shadow-2xl p-7">
+            <div className="group relative flex flex-col h-full border border-[#111]/8 hover:border-[#c62931]/60 bg-white rounded-2xl overflow-hidden transition-all duration-500 hover:shadow-2xl p-7">
               {/* Red left-edge reveal */}
               <div className="absolute left-0 top-0 bottom-0 w-[3px] bg-[#c62931] scale-y-0 group-hover:scale-y-100 origin-bottom transition-transform duration-300 ease-out" />
 
@@ -150,7 +150,7 @@ const IntroServices: React.FC = () => (
     </div>
 
     {/* Bottom border */}
-    <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#111]/10 to-transparent" />
+    <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#111]/10 to-transparent" />
   </section>
 );
 

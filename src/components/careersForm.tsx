@@ -109,9 +109,9 @@ export default function CareersForm() {
   };
 
   const inputClass = `
-    w-full bg-[#f7f5f2] border border-[#111]/[0.08] rounded-xl px-4 py-3.5
+    w-full bg-[#f7f5f2] border border-[#111]/8 rounded-xl px-4 py-3.5
     text-sm text-[#111] placeholder-[#111]/60
-    focus:outline-none focus:border-[#c62931]/50 focus:bg-white
+    focus:outline-hidden focus:border-[#c62931]/50 focus:bg-white
     transition-all duration-200
   `;
 
@@ -191,7 +191,7 @@ export default function CareersForm() {
       <div className="flex items-center gap-3">
         <label
           htmlFor="resume"
-          className="group inline-flex items-center gap-2 border border-[#111]/[0.08] hover:border-[#c62931]/50 bg-white text-[#111]/50 hover:text-[#c62931] text-xs font-bold tracking-wide uppercase px-4 py-3 rounded-xl cursor-pointer transition-all duration-200"
+          className="group inline-flex items-center gap-2 border border-[#111]/8 hover:border-[#c62931]/50 bg-white text-[#111]/50 hover:text-[#c62931] text-xs font-bold tracking-wide uppercase px-4 py-3 rounded-xl cursor-pointer transition-all duration-200"
         >
           <Paperclip className="w-3.5 h-3.5" />
           Attach Resume
@@ -205,12 +205,12 @@ export default function CareersForm() {
           className="hidden"
         />
         {file ? (
-          <div className="flex items-center gap-2 text-xs text-[#111]/60 bg-white border border-[#111]/[0.08] rounded-xl px-3 py-2.5 max-w-[220px]">
+          <div className="flex items-center gap-2 text-xs text-[#111]/60 bg-white border border-[#111]/8 rounded-xl px-3 py-2.5 max-w-[220px]">
             <span className="truncate">{file.name}</span>
             <button
               type="button"
               onClick={() => setFile(null)}
-              className="flex-shrink-0 text-[#111]/30 hover:text-[#c62931] transition-colors duration-200"
+              className="shrink-0 text-[#111]/30 hover:text-[#c62931] transition-colors duration-200"
             >
               <X className="w-3 h-3" />
             </button>
@@ -240,7 +240,7 @@ export default function CareersForm() {
 
       {submitted && (
         <div className="flex items-center gap-3 border border-green-200 bg-green-50 rounded-xl px-4 py-3">
-          <CheckCircle className="w-4 h-4 text-green-600 flex-shrink-0" />
+          <CheckCircle className="w-4 h-4 text-green-600 shrink-0" />
           <p className="text-sm text-green-700 font-medium">
             Thank you! Your application has been sent successfully.
           </p>
@@ -249,7 +249,7 @@ export default function CareersForm() {
 
       {error && (
         <div className="flex items-center gap-3 border border-red-200 bg-red-50 rounded-xl px-4 py-3">
-          <AlertCircle className="w-4 h-4 text-[#c62931] flex-shrink-0" />
+          <AlertCircle className="w-4 h-4 text-[#c62931] shrink-0" />
           <p className="text-sm text-[#c62931] font-medium">{error}</p>
         </div>
       )}

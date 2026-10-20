@@ -36,7 +36,7 @@ const MainCareers: React.FC = () => (
           backgroundSize: "32px 32px",
         }}
       />
-      <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931]/40 to-transparent" />
+      <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931]/40 to-transparent" />
 
       <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div {...fadeUp(0)} className="mb-14">
@@ -47,12 +47,12 @@ const MainCareers: React.FC = () => (
             </span>
           </div>
           <h2
-            className="text-5xl lg:text-6xl font-black text-[#111] leading-[1.0] tracking-tight"
+            className="text-5xl lg:text-6xl font-black text-[#111] leading-none tracking-tight"
             style={{ fontFamily: "'Georgia', serif" }}
           >
             How to <span className="text-[#c62931]">Apply.</span>
           </h2>
-          <div className="mt-10 h-px bg-[#111]/[0.08]" />
+          <div className="mt-10 h-px bg-[#111]/8" />
         </motion.div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
@@ -60,14 +60,14 @@ const MainCareers: React.FC = () => (
             <motion.div
               key={step.title}
               {...fadeUp(0.1 + i * 0.08)}
-              className="group relative flex flex-col border border-[#111]/[0.08] hover:border-[#c62931]/60 bg-white rounded-2xl p-7 transition-all duration-500 hover:shadow-2xl overflow-hidden"
+              className="group relative flex flex-col border border-[#111]/8 hover:border-[#c62931]/60 bg-white rounded-2xl p-7 transition-all duration-500 hover:shadow-2xl overflow-hidden"
             >
               {/* Red left-edge reveal */}
               <div className="absolute left-0 top-0 bottom-0 w-[3px] bg-[#c62931] scale-y-0 group-hover:scale-y-100 origin-bottom transition-transform duration-300 ease-out" />
 
               {/* Step number */}
               <span
-                className="text-6xl font-black text-[#111]/[0.06] leading-none mb-4 select-none"
+                className="text-6xl font-black text-[#111]/6 leading-none mb-4 select-none"
                 style={{ fontFamily: "'Georgia', serif" }}
               >
                 0{i + 1}
@@ -116,7 +116,7 @@ const MainCareers: React.FC = () => (
           </div>
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6">
             <h2
-              className="text-5xl lg:text-6xl font-black text-[#111] leading-[1.0] tracking-tight"
+              className="text-5xl lg:text-6xl font-black text-[#111] leading-none tracking-tight"
               style={{ fontFamily: "'Georgia', serif" }}
             >
               Now <span className="text-[#c62931]">Hiring.</span>
@@ -126,13 +126,13 @@ const MainCareers: React.FC = () => (
               and delivery — with immediate openings.
             </p>
           </div>
-          <div className="mt-10 h-px bg-[#111]/[0.08]" />
+          <div className="mt-10 h-px bg-[#111]/8" />
         </motion.div>
 
         {/* Job card */}
         <motion.div
           {...fadeUp(0.1)}
-          className="group relative flex flex-col sm:flex-row sm:items-center justify-between gap-6 border border-[#111]/[0.08] hover:border-[#c62931]/60 bg-white rounded-2xl px-8 py-7 transition-all duration-500 hover:shadow-2xl overflow-hidden"
+          className="group relative flex flex-col sm:flex-row sm:items-center justify-between gap-6 border border-[#111]/8 hover:border-[#c62931]/60 bg-white rounded-2xl px-8 py-7 transition-all duration-500 hover:shadow-2xl overflow-hidden"
         >
           {/* Red left-edge reveal */}
           <div className="absolute left-0 top-0 bottom-0 w-[3px] bg-[#c62931] scale-y-0 group-hover:scale-y-100 origin-bottom transition-transform duration-300 ease-out" />
@@ -161,7 +161,7 @@ const MainCareers: React.FC = () => (
             </div>
           </div>
 
-          <div className="flex-shrink-0 flex items-center gap-2 text-[#111]/25 group-hover:text-[#c62931] transition-colors duration-300">
+          <div className="shrink-0 flex items-center gap-2 text-[#111]/25 group-hover:text-[#c62931] transition-colors duration-300">
             <span className="text-xs font-bold tracking-widest uppercase">
               Apply Now
             </span>
@@ -172,7 +172,7 @@ const MainCareers: React.FC = () => (
         </motion.div>
       </div>
 
-      <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#111]/10 to-transparent" />
+      <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#111]/10 to-transparent" />
     </section>
 
     {/* ── APPLICATION FORM ──────────────────────────────────────────────── */}
@@ -184,7 +184,7 @@ const MainCareers: React.FC = () => (
           backgroundSize: "32px 32px",
         }}
       />
-      <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931]/40 to-transparent" />
+      <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931]/40 to-transparent" />
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[300px] bg-[#c62931] opacity-[0.06] blur-[100px] pointer-events-none rounded-full" />
 
       <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -196,7 +196,7 @@ const MainCareers: React.FC = () => (
             </span>
           </div>
           <h2
-            className="text-5xl lg:text-6xl font-black text-[#111] leading-[1.0] tracking-tight"
+            className="text-5xl lg:text-6xl font-black text-[#111] leading-none tracking-tight"
             style={{ fontFamily: "'Georgia', serif" }}
           >
             Apply <span className="text-[#c62931]">Now.</span>
@@ -205,14 +205,14 @@ const MainCareers: React.FC = () => (
 
         <motion.div
           {...fadeUp(0.1)}
-          className="border border-[#111]/[0.08] bg-white rounded-3xl p-8 md:p-12 shadow-xl"
+          className="border border-[#111]/8 bg-white rounded-3xl p-8 md:p-12 shadow-xl"
           id="FinancingContactForm"
         >
           <CareersForm />
         </motion.div>
       </div>
 
-      <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#111]/10 to-transparent" />
+      <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#111]/10 to-transparent" />
     </section>
   </div>
 );

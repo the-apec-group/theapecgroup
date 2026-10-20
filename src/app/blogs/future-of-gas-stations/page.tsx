@@ -41,7 +41,7 @@ const BlogArticlePage: React.FC = () => {
       <FutureGasStationsFAQSchema />
       <Main />
       <div className="w-full">
-        <div className="h-4 bg-gradient-to-r from-gray-800 to-red-600 -mb-1" />
+        <div className="h-4 bg-linear-to-r from-gray-800 to-red-600 -mb-1" />
       </div>
     </div>
   );

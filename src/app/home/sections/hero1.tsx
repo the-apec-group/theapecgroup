@@ -50,7 +50,7 @@ function ParticleField() {
   }, []);
 
   return (
-    <div className="absolute inset-0 z-[25] pointer-events-none overflow-hidden">
+    <div className="absolute inset-0 z-25 pointer-events-none overflow-hidden">
       {particles.map((p) => (
         <motion.div
           key={p.id}
@@ -112,7 +112,7 @@ function ParticleField() {
 function LightSweep() {
   return (
     <motion.div
-      className="absolute inset-0 z-[22] pointer-events-none"
+      className="absolute inset-0 z-22 pointer-events-none"
       initial={{ opacity: 0 }}
       animate={{ opacity: [0, 0.12, 0] }}
       transition={{ duration: 3, delay: 1.2, ease: "easeInOut", repeat: Infinity, repeatDelay: 8 }}
@@ -239,7 +239,7 @@ const Hero1: React.FC = () => {
 
         {/* ── Pulsing red ambient glow (bottom-left) ── */}
         <motion.div
-          className="absolute z-[21] pointer-events-none rounded-full"
+          className="absolute z-21 pointer-events-none rounded-full"
           style={{
             width: 600,
             height: 400,
@@ -283,7 +283,7 @@ const Hero1: React.FC = () => {
             initial={{ opacity: 0, y: 32 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.0, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-            className="text-white font-black leading-[1.0] tracking-tight drop-shadow-2xl
+            className="text-white font-black leading-none tracking-tight drop-shadow-2xl
               text-3xl md:text-4xl lg:text-5xl xl:text-6xl 2xl:text-7xl
               max-w-xs md:max-w-md lg:max-w-xl xl:max-w-3xl 2xl:max-w-4xl mb-7"
             style={{ fontFamily: "'Georgia', serif" }}
@@ -410,7 +410,7 @@ const Hero1: React.FC = () => {
           animate={{ opacity: [0.6, 1, 0.6], scale: [1, 1.1, 1] }}
           transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
         />
-        <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931] to-transparent" />
+        <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931] to-transparent" />
 
         {/* Mobile particles (lighter set) */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -536,7 +536,7 @@ const Hero1: React.FC = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7, delay: 0.4, ease: [0.22, 1, 0.36, 1] }}
-            className="grid grid-cols-3 gap-3 border-t border-white/[0.06] pt-8"
+            className="grid grid-cols-3 gap-3 border-t border-white/6 pt-8"
           >
             {stats.map((stat) => (
               <div
@@ -560,7 +560,7 @@ const Hero1: React.FC = () => {
           </motion.div>
         </div>
 
-        <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-white/10 to-transparent" />
+        <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-white/10 to-transparent" />
       </section>
     </>
   );

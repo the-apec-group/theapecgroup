@@ -77,7 +77,7 @@ const fadeUp = (delay = 0) => ({
 
 export default function TankSpecs() {
   return (
-    <section className="relative w-full overflow-hidden bg-white py-24 sm:py-28 border-t border-[#111]/[0.08]">
+    <section className="relative w-full overflow-hidden bg-white py-24 sm:py-28 border-t border-[#111]/8">
       <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <motion.div {...fadeUp(0)} className="mb-14">
@@ -112,19 +112,19 @@ export default function TankSpecs() {
               </Link>
               <Link
                 href="/glossary"
-                className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-[#c62931] hover:bg-[#a82229] text-xs font-bold text-white shadow-sm transition-colors"
+                className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-[#c62931] hover:bg-[#a82229] text-xs font-bold text-white shadow-xs transition-colors"
               >
                 <span>Technical Glossary</span>
               </Link>
             </div>
           </div>
-          <div className="mt-8 h-px bg-[#111]/[0.08]" />
+          <div className="mt-8 h-px bg-[#111]/8" />
         </motion.div>
 
         {/* Structured Spec Table */}
         <motion.div
           {...fadeUp(0.1)}
-          className="rounded-2xl border border-[#111]/10 bg-[#f7f5f2]/40 overflow-hidden shadow-sm"
+          className="rounded-2xl border border-[#111]/10 bg-[#f7f5f2]/40 overflow-hidden shadow-xs"
         >
           <div className="overflow-x-auto">
             <table className="w-full text-left border-collapse min-w-[900px]">
@@ -146,7 +146,7 @@ export default function TankSpecs() {
                   >
                     <td className="py-5 px-6 font-bold text-[#111]">
                       <div className="flex items-center gap-2">
-                        <span className="w-1.5 h-1.5 rounded-full bg-[#c62931] flex-shrink-0" />
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#c62931] shrink-0" />
                         <span style={{ fontFamily: "'Georgia', serif" }} className="text-base font-black">
                           {tank.model}
                         </span>
@@ -156,7 +156,7 @@ export default function TankSpecs() {
                       {tank.capacity}
                     </td>
                     <td className="py-5 px-6">
-                      <span className="inline-block px-2.5 py-1 rounded bg-[#c62931]/10 text-[#c62931] font-mono text-xs font-bold border border-[#c62931]/20">
+                      <span className="inline-block px-2.5 py-1 rounded-sm bg-[#c62931]/10 text-[#c62931] font-mono text-xs font-bold border border-[#c62931]/20">
                         {tank.standard}
                       </span>
                     </td>
@@ -195,7 +195,7 @@ export default function TankSpecs() {
           {/* Table Footer Callout */}
           <div className="bg-[#f7f5f2] p-5 sm:p-6 border-t border-[#111]/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs text-[#111]/60">
             <div className="flex items-center gap-2">
-              <ShieldCheck className="w-4 h-4 text-[#c62931] flex-shrink-0" />
+              <ShieldCheck className="w-4 h-4 text-[#c62931] shrink-0" />
               <span>
                 All commercial tanks installed by The APEC Group satisfy federal <strong>EPA 40 CFR Part 280</strong>, <strong>Georgia EPD</strong>, and <strong>Texas TCEQ Title 30 TAC 334</strong> engineering standards.
               </span>

@@ -66,7 +66,7 @@ const Main = () => {
           alt="Fuel pump system illustration"
           width={1024}
           height={500}
-          className='rounded-lg shadow w-full h-auto my-3'
+          className='rounded-lg shadow-sm w-full h-auto my-3'
         />
         <p className='text-gray-800 scrn-1000:text-lg whitespace-pre-line'>
           APEC Petroleum Equipment Services is the largest Atlanta petroleum equipment company in the USA,
@@ -126,7 +126,7 @@ const Main = () => {
           alt="Fuel pump system illustration"
           width={1024}
           height={500}
-          className='rounded-lg shadow w-full h-auto my-3'
+          className='rounded-lg shadow-sm w-full h-auto my-3'
         />
         <p className='text-gray-800 scrn-1000:text-lg whitespace-pre-line'>
           ExxonMobil is a leading American oil and gas company founded on November 30, 1999. It is based in Irving,
@@ -182,7 +182,7 @@ const Main = () => {
           alt="Fuel pump system illustration"
           width={1024}
           height={500}
-          className='rounded-lg shadow w-full h-auto my-3'
+          className='rounded-lg shadow-sm w-full h-auto my-3'
         />
         <p className='text-gray-800 scrn-1000:text-lg whitespace-pre-line'>
           Chevron Corporation is a top-notch American multinational energy corporation founded on September 10, 1879.
@@ -236,7 +236,7 @@ const Main = () => {
           alt="Fuel pump system illustration"
           width={1024}
           height={500}
-          className='rounded-lg shadow w-full h-auto my-3'
+          className='rounded-lg shadow-sm w-full h-auto my-3'
         />
         <p className='text-gray-800 scrn-1000:text-lg whitespace-pre-line'>
           Schlumberger is an American oilfield services company founded in 1926. It is one of the leading global companies
@@ -284,7 +284,7 @@ const Main = () => {
           alt="Fuel pump system illustration"
           width={1024}
           height={500}
-          className='rounded-lg shadow w-full h-auto my-3'
+          className='rounded-lg shadow-sm w-full h-auto my-3'
         />
         <p className='text-gray-800 scrn-1000:text-lg whitespace-pre-line'>
           Halliburton is a giant American Multinational corporation founded in 1919. It plays a significant
@@ -337,7 +337,7 @@ const Main = () => {
           alt="Fuel pump system illustration"
           width={1024}
           height={500}
-          className='rounded-lg shadow w-full h-auto my-3'
+          className='rounded-lg shadow-sm w-full h-auto my-3'
         />
         <p className='text-gray-800 scrn-1000:text-lg whitespace-pre-line'>
           Baker Hughes is another giant American company based in Houston that operates in over 120 countries.
@@ -386,7 +386,7 @@ const Main = () => {
           alt="Fuel pump system illustration"
           width={1024}
           height={500}
-          className='rounded-lg shadow w-full h-auto my-3'
+          className='rounded-lg shadow-sm w-full h-auto my-3'
         />
         <p className='text-gray-800 scrn-1000:text-lg whitespace-pre-line'>
           National Oilwell Varco is an American Multinational company founded in 1841. It has been based in Houston, Texas,
@@ -436,7 +436,7 @@ const Main = () => {
           alt="Fuel pump system illustration"
           width={1024}
           height={500}
-          className='rounded-lg shadow w-full h-auto my-3'
+          className='rounded-lg shadow-sm w-full h-auto my-3'
         />
         <p className='text-gray-800 scrn-1000:text-lg whitespace-pre-line'>
           Marathon Petroleum is a multinational American company headquartered in Findlay, Ohio. It is well-known and
@@ -488,7 +488,7 @@ const Main = () => {
           alt="Fuel pump system illustration"
           width={1024}
           height={500}
-          className='rounded-lg shadow w-full h-auto my-3'
+          className='rounded-lg shadow-sm w-full h-auto my-3'
         />
         <p className='text-gray-800 scrn-1000:text-lg whitespace-pre-line'>
           Valero Energy Corporation is an American downstream company founded on January 1, 1980, headquartered in San Antonio,
@@ -537,7 +537,7 @@ const Main = () => {
           alt="Fuel pump system illustration"
           width={1024}
           height={500}
-          className='rounded-lg shadow w-full h-auto my-3'
+          className='rounded-lg shadow-sm w-full h-auto my-3'
         />
         <p className='text-gray-800 scrn-1000:text-lg whitespace-pre-line'>
           Conoco Phillips is the largest American-based company, founded on August 30, 2002. It is headquartered in Houston, Texas,

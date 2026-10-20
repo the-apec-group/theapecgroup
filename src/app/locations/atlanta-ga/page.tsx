@@ -139,7 +139,7 @@ export default function AtlantaLocationPage() {
         />
         <div className="absolute -top-32 -left-32 w-[600px] h-[600px] rounded-full bg-[#c62931] opacity-20 blur-[140px] pointer-events-none" />
         <div className="absolute top-1/2 right-0 w-[450px] h-[450px] rounded-full bg-[#c62931] opacity-10 blur-[120px] pointer-events-none" />
-        <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#c62931] to-transparent z-20" />
+        <div className="absolute top-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#c62931] to-transparent z-20" />
 
         <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
           {/* Breadcrumb & Eyebrow */}
@@ -153,7 +153,7 @@ export default function AtlantaLocationPage() {
             <span className="text-[#c62931]">Atlanta, GA</span>
           </div>
 
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.06] border border-white/[0.1] text-xs font-bold text-white/80 uppercase tracking-widest mb-6">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/6 border border-white/10 text-xs font-bold text-white/80 uppercase tracking-widest mb-6">
             <span className="w-2 h-2 rounded-full bg-[#c62931] animate-pulse" />
             Georgia Corporate Headquarters • Tucker, GA
           </div>
@@ -181,7 +181,7 @@ export default function AtlantaLocationPage() {
                 </Link>
                 <a
                   href="tel:4044729200"
-                  className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full bg-white/[0.08] hover:bg-white/[0.15] border border-white/[0.12] text-white font-semibold text-sm transition-all"
+                  className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full bg-white/8 hover:bg-white/15 border border-white/12 text-white font-semibold text-sm transition-all"
                 >
                   <Phone className="w-4 h-4 text-[#c62931]" />
                   <span>Call Tucker HQ: (404) 472-9200</span>
@@ -190,8 +190,8 @@ export default function AtlantaLocationPage() {
             </div>
 
             {/* Quick NAP Hub Card */}
-            <div className="lg:col-span-4 rounded-2xl border border-white/[0.1] bg-[#111]/80 backdrop-blur-md p-6 sm:p-7 text-white">
-              <div className="flex items-center gap-3 pb-4 mb-4 border-b border-white/[0.08]">
+            <div className="lg:col-span-4 rounded-2xl border border-white/10 bg-[#111]/80 backdrop-blur-md p-6 sm:p-7 text-white">
+              <div className="flex items-center gap-3 pb-4 mb-4 border-b border-white/8">
                 <div className="w-10 h-10 rounded-xl bg-[#c62931]/15 border border-[#c62931]/30 flex items-center justify-center text-[#c62931]">
                   <Building2 className="w-5 h-5" />
                 </div>
@@ -205,7 +205,7 @@ export default function AtlantaLocationPage() {
 
               <div className="space-y-4 text-xs text-white/70">
                 <div className="flex items-start gap-3">
-                  <MapPin className="w-4 h-4 text-[#c62931] flex-shrink-0 mt-0.5" />
+                  <MapPin className="w-4 h-4 text-[#c62931] shrink-0 mt-0.5" />
                   <div>
                     <p className="font-semibold text-white">4732-E North Royal Atlanta Drive</p>
                     <p>Tucker, GA 30084</p>
@@ -213,7 +213,7 @@ export default function AtlantaLocationPage() {
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <Phone className="w-4 h-4 text-[#c62931] flex-shrink-0 mt-0.5" />
+                  <Phone className="w-4 h-4 text-[#c62931] shrink-0 mt-0.5" />
                   <div>
                     <p className="font-semibold text-white">(404) 472-9200 / (855) 444-2732</p>
                     <p className="text-white/40">Direct Corporate &amp; Dispatch Line</p>
@@ -221,7 +221,7 @@ export default function AtlantaLocationPage() {
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <Clock className="w-4 h-4 text-[#c62931] flex-shrink-0 mt-0.5" />
+                  <Clock className="w-4 h-4 text-[#c62931] shrink-0 mt-0.5" />
                   <div>
                     <p className="font-semibold text-white">Mon–Fri: 8:00 AM – 5:00 PM</p>
                     <p className="text-[#c62931] font-bold">24/7 Emergency Spill &amp; Pump Dispatch</p>
@@ -229,19 +229,19 @@ export default function AtlantaLocationPage() {
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <Mail className="w-4 h-4 text-[#c62931] flex-shrink-0 mt-0.5" />
+                  <Mail className="w-4 h-4 text-[#c62931] shrink-0 mt-0.5" />
                   <div>
                     <p className="font-semibold text-white">sales@theapecgroup.com</p>
                   </div>
                 </div>
               </div>
 
-              <div className="mt-6 pt-4 border-t border-white/[0.08]">
+              <div className="mt-6 pt-4 border-t border-white/8">
                 <a
                   href="https://maps.google.com/?q=4732+N+Royal+Atlanta+Drive+Tucker+GA+30084"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl bg-white/[0.06] hover:bg-[#c62931] text-xs font-bold text-white transition-colors"
+                  className="w-full flex items-center justify-center gap-2 py-2.5 rounded-xl bg-white/6 hover:bg-[#c62931] text-xs font-bold text-white transition-colors"
                 >
                   <span>Open in Google Maps</span>
                   <ExternalLink className="w-3.5 h-3.5" />
@@ -251,26 +251,26 @@ export default function AtlantaLocationPage() {
           </div>
 
           {/* Quick Metrics Bar */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-16 pt-12 border-t border-white/[0.08]">
-            <div className="p-4 rounded-xl bg-white/[0.02] border border-white/[0.05]">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-16 pt-12 border-t border-white/8">
+            <div className="p-4 rounded-xl bg-white/2 border border-white/5">
               <div className="text-2xl sm:text-3xl font-black text-white" style={{ fontFamily: "'Georgia', serif" }}>
                 35+ Years
               </div>
               <p className="text-xs text-white/50 mt-1 uppercase tracking-wider">Serving Georgia (1989)</p>
             </div>
-            <div className="p-4 rounded-xl bg-white/[0.02] border border-white/[0.05]">
+            <div className="p-4 rounded-xl bg-white/2 border border-white/5">
               <div className="text-2xl sm:text-3xl font-black text-[#c62931]" style={{ fontFamily: "'Georgia', serif" }}>
                 500+ Sites
               </div>
               <p className="text-xs text-white/50 mt-1 uppercase tracking-wider">Forecourts Built &amp; Upgraded</p>
             </div>
-            <div className="p-4 rounded-xl bg-white/[0.02] border border-white/[0.05]">
+            <div className="p-4 rounded-xl bg-white/2 border border-white/5">
               <div className="text-2xl sm:text-3xl font-black text-white" style={{ fontFamily: "'Georgia', serif" }}>
                 GA EPD &amp; GTECA
               </div>
               <p className="text-xs text-white/50 mt-1 uppercase tracking-wider">Certified Compliance Experts</p>
             </div>
-            <div className="p-4 rounded-xl bg-white/[0.02] border border-white/[0.05]">
+            <div className="p-4 rounded-xl bg-white/2 border border-white/5">
               <div className="text-2xl sm:text-3xl font-black text-[#c62931]" style={{ fontFamily: "'Georgia', serif" }}>
                 24/7 Response
               </div>
@@ -281,7 +281,7 @@ export default function AtlantaLocationPage() {
       </section>
 
       {/* Georgia Regulatory & EPD Standards Focus Section */}
-      <section className="relative w-full py-24 bg-[#f7f5f2] border-b border-[#111]/[0.08]">
+      <section className="relative w-full py-24 bg-[#f7f5f2] border-b border-[#111]/8">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center gap-2 mb-4">
             <span className="w-2 h-2 rounded-full bg-[#c62931]" />
@@ -317,7 +317,7 @@ export default function AtlantaLocationPage() {
                   "Municipal fire marshal permitting across City of Atlanta, Fulton, and DeKalb",
                 ].map((item, idx) => (
                   <div key={idx} className="flex items-start gap-3">
-                    <CheckCircle2 className="w-4 h-4 text-[#c62931] flex-shrink-0 mt-1" />
+                    <CheckCircle2 className="w-4 h-4 text-[#c62931] shrink-0 mt-1" />
                     <span className="text-sm font-semibold text-[#111]/85">{item}</span>
                   </div>
                 ))}
@@ -326,7 +326,7 @@ export default function AtlantaLocationPage() {
 
             {/* Ecosystem Callout: Metal Products USA Tanks */}
             <div className="lg:col-span-6">
-              <div className="rounded-2xl border border-[#111]/10 bg-white p-8 sm:p-10 shadow-sm relative overflow-hidden">
+              <div className="rounded-2xl border border-[#111]/10 bg-white p-8 sm:p-10 shadow-xs relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-32 h-32 bg-[#c62931]/5 rounded-bl-full pointer-events-none" />
                 <div className="flex items-center gap-2 mb-3">
                   <ShieldCheck className="w-5 h-5 text-[#c62931]" />
@@ -344,7 +344,7 @@ export default function AtlantaLocationPage() {
                   Custom fuel storage tanks installed by The APEC Group are manufactured in partnership with sister company <strong>Metal Products USA</strong>. We supply and install UL 2085 Fireguard® thermally insulated ASTs, UL 142 Flameshield® double-wall tanks, and UL 1316 fiberglass USTs engineered to withstand corrosive environments while satisfying all Georgia EPD and EPA specifications.
                 </p>
 
-                <div className="p-4 rounded-xl bg-[#f7f5f2] border border-[#111]/[0.06] mb-6">
+                <div className="p-4 rounded-xl bg-[#f7f5f2] border border-[#111]/6 mb-6">
                   <div className="text-xs font-bold text-[#111] uppercase tracking-wider mb-1">
                     Integrated Supply &amp; Install Chain
                   </div>
@@ -440,7 +440,7 @@ export default function AtlantaLocationPage() {
             ].map((service, idx) => (
               <div
                 key={idx}
-                className="group relative flex flex-col justify-between p-8 rounded-2xl border border-[#111]/[0.08] hover:border-[#c62931]/60 bg-[#f7f5f2]/50 hover:bg-white transition-all duration-300 hover:shadow-xl"
+                className="group relative flex flex-col justify-between p-8 rounded-2xl border border-[#111]/8 hover:border-[#c62931]/60 bg-[#f7f5f2]/50 hover:bg-white transition-all duration-300 hover:shadow-xl"
               >
                 <div>
                   <div className="flex items-center justify-between mb-4">
@@ -471,7 +471,7 @@ export default function AtlantaLocationPage() {
       </section>
 
       {/* Georgia Service Radius & Counties */}
-      <section className="relative w-full py-20 bg-[#f7f5f2] border-t border-b border-[#111]/[0.08]">
+      <section className="relative w-full py-20 bg-[#f7f5f2] border-t border-b border-[#111]/8">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-5">
@@ -488,7 +488,7 @@ export default function AtlantaLocationPage() {
                 Our Tucker equipment dispatch hub provides prompt mobilization for planned forecourt construction and same-day emergency repairs across all major Georgia transit corridors (I-85, I-75, I-20, and I-285).
               </p>
               <div className="p-4 rounded-xl bg-white border border-[#111]/10 flex items-center gap-3">
-                <MapPin className="w-5 h-5 text-[#c62931] flex-shrink-0" />
+                <MapPin className="w-5 h-5 text-[#c62931] shrink-0" />
                 <div className="text-xs text-[#111]/70">
                   <strong className="text-[#111]">Corporate HQ:</strong> 4732-E North Royal Atlanta Dr, Tucker, GA 30084
                 </div>
@@ -499,7 +499,7 @@ export default function AtlantaLocationPage() {
               {GEORGIA_COUNTIES.map((county, idx) => (
                 <div
                   key={idx}
-                  className="flex items-center gap-3 p-4 rounded-xl bg-white border border-[#111]/[0.08] shadow-sm"
+                  className="flex items-center gap-3 p-4 rounded-xl bg-white border border-[#111]/8 shadow-xs"
                 >
                   <span className="w-2 h-2 rounded-full bg-[#c62931]" />
                   <span className="text-xs sm:text-sm font-semibold text-[#111]/80">{county}</span>
@@ -511,7 +511,7 @@ export default function AtlantaLocationPage() {
       </section>
 
       {/* Trade Associations */}
-      <section className="py-16 bg-white border-b border-[#111]/[0.08]">
+      <section className="py-16 bg-white border-b border-[#111]/8">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-xs font-bold uppercase tracking-[0.25em] text-[#111]/40 mb-8">
             Georgia Industry Credentials &amp; Trade Associations
@@ -519,7 +519,7 @@ export default function AtlantaLocationPage() {
           <div className="flex flex-wrap items-center justify-center gap-8 lg:gap-14 opacity-80">
             {GEORGIA_ASSOCIATIONS.map((assoc) => (
               <div key={assoc.abbr} className="flex flex-col items-center gap-2 group">
-                <div className="relative w-24 h-14 flex items-center justify-center p-2 rounded-lg bg-[#f7f5f2] border border-[#111]/[0.06]">
+                <div className="relative w-24 h-14 flex items-center justify-center p-2 rounded-lg bg-[#f7f5f2] border border-[#111]/6">
                   <Image
                     src={assoc.logo}
                     alt={`${assoc.name} (${assoc.abbr})`}
@@ -549,7 +549,7 @@ export default function AtlantaLocationPage() {
       />
 
       {/* Cross-Link Hub: Texas Office */}
-      <section className="py-12 bg-[#0a0a0a] text-white border-t border-white/[0.08]">
+      <section className="py-12 bg-[#0a0a0a] text-white border-t border-white/8">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
           <div>
             <span className="text-xs font-bold text-[#c62931] uppercase tracking-wider">
