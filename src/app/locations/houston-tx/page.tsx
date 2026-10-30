@@ -34,12 +34,21 @@ export const metadata: Metadata = {
       "Licensed Texas petroleum contractor. Turnkey gas station builds, certified TCEQ UST compliance testing, UL 2085/142 fuel tanks, and 24/7 emergency dispatch.",
     type: "website",
     url: "https://www.theapecgroup.com/locations/houston-tx",
+    images: [
+      {
+        url: "https://www.theapecgroup.com/images/apec-og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "The APEC Group — Houston, TX Petroleum Contractor & TCEQ Compliance",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Houston Gas Station Contractor & Equipment | The APEC Group",
     description:
       "Texas branch located on Garden Oaks Blvd, Houston. Turnkey petroleum contracting, TCEQ testing, and commercial tank installations.",
+    images: ["https://www.theapecgroup.com/images/apec-og-image.png"],
   },
 };
 
@@ -138,15 +147,17 @@ export default function HoustonLocationPage() {
 
         <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
           {/* Breadcrumb & Eyebrow */}
-          <div className="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase tracking-wider text-white/40 mb-6">
+          <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase tracking-wider text-white/60 mb-6">
             <Link href="/" className="hover:text-white transition-colors">
               Home
             </Link>
             <span>/</span>
-            <span>Locations</span>
+            <Link href="/locations" className="hover:text-white transition-colors">
+              Locations
+            </Link>
             <span>/</span>
             <span className="text-[#c62931]">Houston, TX</span>
-          </div>
+          </nav>
 
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/6 border border-white/10 text-xs font-bold text-white/80 uppercase tracking-widest mb-6">
             <span className="w-2 h-2 rounded-full bg-[#c62931] animate-pulse" />
@@ -162,7 +173,7 @@ export default function HoustonLocationPage() {
                 Houston Gas Station Construction &amp;{" "}
                 <span className="text-[#c62931]">TCEQ Compliance.</span>
               </h1>
-              <p className="text-white/70 text-base sm:text-lg max-w-2xl leading-relaxed mb-8">
+              <p className="text-white/75 text-base sm:text-lg max-w-2xl leading-relaxed mb-8">
                 Operating out of our regional office on Garden Oaks Blvd, The APEC Group provides turnkey petroleum engineering, licensed gas station construction, TCEQ Title 30 TAC Chapter 334 environmental compliance, and fuel storage tanks fabricated with sister enterprise Metal Products USA across Greater Houston and Southeast Texas.
               </p>
 
@@ -191,14 +202,14 @@ export default function HoustonLocationPage() {
                   <Building2 className="w-5 h-5" />
                 </div>
                 <div>
-                  <h3 className="text-sm font-bold uppercase tracking-wider text-white">
+                  <h2 className="text-sm font-bold uppercase tracking-wider text-white">
                     Houston Branch Office
-                  </h3>
-                  <p className="text-xs text-white/50">Texas Operations Hub</p>
+                  </h2>
+                  <p className="text-xs text-white/60">Texas Operations Hub</p>
                 </div>
               </div>
 
-              <div className="space-y-4 text-xs text-white/70">
+              <div className="space-y-4 text-xs text-white/75">
                 <div className="flex items-start gap-3">
                   <MapPin className="w-4 h-4 text-[#c62931] shrink-0 mt-0.5" />
                   <div>
@@ -211,7 +222,7 @@ export default function HoustonLocationPage() {
                   <Phone className="w-4 h-4 text-[#c62931] shrink-0 mt-0.5" />
                   <div>
                     <p className="font-semibold text-white">(855) 444-2732</p>
-                    <p className="text-white/40">Toll-Free Dispatch &amp; Support</p>
+                    <p className="text-white/60">Toll-Free Dispatch &amp; Support</p>
                   </div>
                 </div>
 
@@ -251,25 +262,25 @@ export default function HoustonLocationPage() {
               <div className="text-2xl sm:text-3xl font-black text-white" style={{ fontFamily: "'Georgia', serif" }}>
                 GHRA Partner
               </div>
-              <p className="text-xs text-white/50 mt-1 uppercase tracking-wider">Preferred Equipment Vendor</p>
+              <p className="text-xs text-white/65 mt-1 uppercase tracking-wider">Preferred Equipment Vendor</p>
             </div>
             <div className="p-4 rounded-xl bg-white/2 border border-white/5">
               <div className="text-2xl sm:text-3xl font-black text-[#c62931]" style={{ fontFamily: "'Georgia', serif" }}>
                 TCEQ 334
               </div>
-              <p className="text-xs text-white/50 mt-1 uppercase tracking-wider">Licensed UST Compliance</p>
+              <p className="text-xs text-white/65 mt-1 uppercase tracking-wider">Licensed UST Compliance</p>
             </div>
             <div className="p-4 rounded-xl bg-white/2 border border-white/5">
               <div className="text-2xl sm:text-3xl font-black text-white" style={{ fontFamily: "'Georgia', serif" }}>
                 Southeast TX
               </div>
-              <p className="text-xs text-white/50 mt-1 uppercase tracking-wider">Full Regional Coverage</p>
+              <p className="text-xs text-white/65 mt-1 uppercase tracking-wider">Full Regional Coverage</p>
             </div>
             <div className="p-4 rounded-xl bg-white/2 border border-white/5">
               <div className="text-2xl sm:text-3xl font-black text-[#c62931]" style={{ fontFamily: "'Georgia', serif" }}>
                 24/7 Field
               </div>
-              <p className="text-xs text-white/50 mt-1 uppercase tracking-wider">Emergency Tech Dispatch</p>
+              <p className="text-xs text-white/65 mt-1 uppercase tracking-wider">Emergency Tech Dispatch</p>
             </div>
           </div>
         </div>
@@ -294,10 +305,10 @@ export default function HoustonLocationPage() {
                 TCEQ Title 30 TAC Chapter 334 &amp;{" "}
                 <span className="text-[#c62931]">Harris County Standards.</span>
               </h2>
-              <p className="text-[#111]/70 text-base leading-relaxed mb-6">
+              <p className="text-[#111]/75 text-base leading-relaxed mb-6">
                 Underground fuel storage systems in Texas are strictly regulated by the <strong>Texas Commission on Environmental Quality (TCEQ)</strong> under <strong>Title 30 Texas Administrative Code (TAC) Chapter 334</strong>. In Greater Houston, fueling facilities must additionally satisfy stringent requirements enforced by the <strong>Harris County Fire Marshal’s Office (HCFMO)</strong> and the City of Houston.
               </p>
-              <p className="text-[#111]/70 text-base leading-relaxed mb-8">
+              <p className="text-[#111]/75 text-base leading-relaxed mb-8">
                 The APEC Group provides licensed on-site oversight and certified testing for all Texas storage tank systems, ensuring that our fuel retail clients prevent catastrophic product loss, avoid civil penalties, and maintain operational compliance year after year.
               </p>
 
@@ -335,7 +346,7 @@ export default function HoustonLocationPage() {
                 >
                   Commercial Fuel Storage Tanks Fabricated by Metal Products USA
                 </h3>
-                <p className="text-sm text-[#111]/70 leading-relaxed mb-6">
+                <p className="text-sm text-[#111]/75 leading-relaxed mb-6">
                   Custom fuel storage tanks installed by The APEC Group across Texas are manufactured in partnership with sister company <strong>Metal Products USA</strong>. We supply and install UL 2085 Fireguard® thermally insulated ASTs, UL 142 Flameshield® double-wall tanks, and UL 1316 fiberglass USTs engineered to EPA 40 CFR 280 and TCEQ Chapter 334 specifications.
                 </p>
 
@@ -343,7 +354,7 @@ export default function HoustonLocationPage() {
                   <div className="text-xs font-bold text-[#111] uppercase tracking-wider mb-1">
                     Integrated Supply &amp; Install Chain
                   </div>
-                  <p className="text-xs text-[#111]/60 leading-relaxed">
+                  <p className="text-xs text-[#111]/70 leading-relaxed">
                     Custom fuel storage tanks manufactured by Metal Products USA and installed to EPA / TCEQ standards by The APEC Group.
                   </p>
                 </div>
@@ -360,7 +371,7 @@ export default function HoustonLocationPage() {
                     href="https://www.metalproductsusa.com/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 text-xs font-semibold text-[#111]/60 hover:text-[#111]"
+                    className="inline-flex items-center gap-2 text-xs font-semibold text-[#111]/70 hover:text-[#111]"
                   >
                     <span>Visit Metal Products USA</span>
                     <ExternalLink className="w-3 h-3" />
@@ -389,7 +400,7 @@ export default function HoustonLocationPage() {
             >
               Turnkey Petroleum Services in <span className="text-[#c62931]">Texas.</span>
             </h2>
-            <p className="text-[#111]/50 text-base max-w-md leading-relaxed lg:text-right">
+            <p className="text-[#111]/65 text-base max-w-md leading-relaxed lg:text-right">
               From Houston ground-up convenience builds to regional compliance testing across Southeast Texas.
             </p>
           </div>
@@ -439,10 +450,10 @@ export default function HoustonLocationPage() {
               >
                 <div>
                   <div className="flex items-center justify-between mb-4">
-                    <span className="text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full bg-white border border-[#111]/10 text-[#111]/60">
+                    <span className="text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full bg-white border border-[#111]/10 text-[#111]/70">
                       {service.tag}
                     </span>
-                    <ArrowUpRight className="w-4 h-4 text-[#111]/30 group-hover:text-[#c62931] transition-colors" />
+                    <ArrowUpRight className="w-4 h-4 text-[#111]/40 group-hover:text-[#c62931] transition-colors" />
                   </div>
                   <h3
                     className="text-xl font-bold text-[#111] group-hover:text-[#c62931] mb-2 transition-colors"
@@ -450,7 +461,7 @@ export default function HoustonLocationPage() {
                   >
                     {service.title}
                   </h3>
-                  <p className="text-sm text-[#111]/60 leading-relaxed mb-6">{service.desc}</p>
+                  <p className="text-sm text-[#111]/70 leading-relaxed mb-6">{service.desc}</p>
                 </div>
                 <Link
                   href={service.link}
@@ -479,12 +490,12 @@ export default function HoustonLocationPage() {
               >
                 Serving Greater Houston &amp; Southeast Texas.
               </h2>
-              <p className="text-sm text-[#111]/70 leading-relaxed mb-6">
+              <p className="text-sm text-[#111]/75 leading-relaxed mb-6">
                 Our Houston branch is strategically positioned on Garden Oaks Blvd to provide fast response along I-45, I-10, US-290, and Beltway 8, with regular dispatch extending across the Gulf Coast and into Central and North Texas.
               </p>
               <div className="p-4 rounded-xl bg-white border border-[#111]/10 flex items-center gap-3">
                 <MapPin className="w-5 h-5 text-[#c62931] shrink-0" />
-                <div className="text-xs text-[#111]/70">
+                <div className="text-xs text-[#111]/75">
                   <strong className="text-[#111]">Houston Branch:</strong> 505 Garden Oaks Blvd, Houston, TX 77018
                 </div>
               </div>
@@ -508,7 +519,7 @@ export default function HoustonLocationPage() {
       {/* Trade Associations */}
       <section className="py-16 bg-white border-b border-[#111]/8">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-xs font-bold uppercase tracking-[0.25em] text-[#111]/40 mb-8">
+          <p className="text-xs font-bold uppercase tracking-[0.25em] text-[#111]/60 mb-8">
             Texas Industry Credentials &amp; Partner Registries
           </p>
           <div className="flex flex-wrap items-center justify-center gap-8 lg:gap-14 opacity-80">
@@ -523,7 +534,7 @@ export default function HoustonLocationPage() {
                     className="max-h-10 w-auto object-contain transition-transform group-hover:scale-105"
                   />
                 </div>
-                <span className="text-[11px] font-bold text-[#111]/70">{assoc.abbr}</span>
+                <span className="text-[11px] font-bold text-[#111]/75">{assoc.abbr}</span>
               </div>
             ))}
           </div>
@@ -550,10 +561,10 @@ export default function HoustonLocationPage() {
             <span className="text-xs font-bold text-[#c62931] uppercase tracking-wider">
               Looking for Georgia Operations?
             </span>
-            <h3 className="text-lg font-bold text-white mt-1">
+            <h2 className="text-lg font-bold text-white mt-1">
               Visit our Corporate Headquarters in Atlanta, GA
-            </h3>
-            <p className="text-xs text-white/50">
+            </h2>
+            <p className="text-xs text-white/65">
               Corporate management, Georgia EPD compliance, and GTECA certified petroleum contracting.
             </p>
           </div>

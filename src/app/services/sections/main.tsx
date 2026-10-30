@@ -34,6 +34,7 @@ const services = [
     stat: "Custom Orders",
     image: "/servicesLogos/Logo_MPC_Main.webp",
     link: "https://www.metalproductsusa.com/",
+    external: true,
   },
   {
     title: "Gas Station Financing",
@@ -77,6 +78,9 @@ const ServiceCard: React.FC<{
     <motion.div {...fadeUp(index * 0.08)}>
       <Link
         href={service.link}
+        {...(service.external
+          ? { target: "_blank", rel: "noopener noreferrer" }
+          : {})}
         className="group relative flex flex-col h-full border border-[#111]/8 hover:border-[#c62931]/60 bg-white rounded-2xl overflow-hidden transition-all duration-500 hover:shadow-2xl"
         onMouseEnter={() => setHovered(true)}
         onMouseLeave={() => setHovered(false)}
@@ -99,7 +103,7 @@ const ServiceCard: React.FC<{
             height={120}
             className="relative z-10 max-h-16 w-auto object-contain transition-transform duration-500 group-hover:scale-105"
           />
-          <span className="text-[10px] font-bold tracking-widest uppercase px-3 py-1.5 rounded-full bg-[#111]/5 text-[#111]/40">
+          <span className="text-[10px] font-bold tracking-widest uppercase px-3 py-1.5 rounded-full bg-[#111]/5 text-[#111]/65">
             {service.tag}
           </span>
         </div>
@@ -111,7 +115,7 @@ const ServiceCard: React.FC<{
             <span className="text-xs font-black tracking-wide text-[#111]">
               {service.stat}
             </span>
-            <ChevronRight className="w-3 h-3 text-[#c62931]" />
+            <ChevronRight className="w-3 h-3 text-[#c62931]" aria-hidden="true" />
           </div>
 
           {/* Title */}
@@ -123,7 +127,7 @@ const ServiceCard: React.FC<{
           </h3>
 
           {/* Description */}
-          <p className="text-sm leading-relaxed text-[#111]/50 flex-1">
+          <p className="text-sm leading-relaxed text-[#111]/65 flex-1">
             {service.description}
           </p>
 
@@ -131,12 +135,12 @@ const ServiceCard: React.FC<{
           <div className="mt-5 mb-4 h-px bg-[#111]/[0.07]" />
 
           {/* Footer */}
-          <div className="flex items-center justify-between text-[#111]/25 group-hover:text-[#c62931] transition-colors duration-300">
+          <div className="flex items-center justify-between text-[#111]/60 group-hover:text-[#c62931] transition-colors duration-300">
             <span className="text-xs font-bold tracking-widest uppercase">
               Learn More
             </span>
             <span className="flex items-center justify-center w-7 h-7 rounded-full border border-current group-hover:bg-[#c62931] group-hover:border-[#c62931] transition-all duration-300">
-              <ArrowUpRight className="w-3.5 h-3.5 group-hover:text-white transition-colors duration-300" />
+              <ArrowUpRight className="w-3.5 h-3.5 group-hover:text-white transition-colors duration-300" aria-hidden="true" />
             </span>
           </div>
         </div>
@@ -169,7 +173,7 @@ const MainServices: React.FC = () => (
       <motion.div {...fadeUp(0)} className="mb-20">
         <div className="flex items-center gap-2 mb-5">
           <span className="w-2 h-2 rounded-full bg-[#c62931]" />
-          <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/60">
+          <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/80">
             What We Offer
           </span>
         </div>
@@ -180,7 +184,7 @@ const MainServices: React.FC = () => (
           >
             Core <span className="text-[#c62931]">Services.</span>
           </h2>
-          <p className="text-[#111]/40 text-base max-w-md leading-relaxed lg:text-right">
+          <p className="text-[#111]/60 text-base max-w-md leading-relaxed lg:text-right">
             Comprehensive petroleum solutions built on decades of experience —
             every stage covered under one roof.
           </p>

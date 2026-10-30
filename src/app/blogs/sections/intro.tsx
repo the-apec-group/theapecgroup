@@ -43,20 +43,20 @@ const IntroBlog: React.FC = () => (
         <motion.div {...fadeUp(0)} className="max-w-3xl">
           <div className="flex items-center gap-2 mb-5">
             <span className="w-2 h-2 rounded-full bg-[#c62931]" />
-            <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/60">
+            <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/80">
               APEC Blog
             </span>
           </div>
-          <h1
+          <h2
             className="text-5xl lg:text-6xl font-black text-[#111] leading-[1.05] tracking-tight mb-6"
             style={{ fontFamily: "'Georgia', serif" }}
           >
             Stay Informed, <span className="text-[#c62931]">Stay Ahead.</span>
-          </h1>
-          <p className="text-[#111]/50 text-base leading-relaxed">
+          </h2>
+          <p className="text-[#111]/65 text-base leading-relaxed">
             The oil and gas industry never stands still — and neither should
             you.{" "}
-            <span className="font-semibold text-[#111]/80">The APEC Group</span>{" "}
+            <span className="font-semibold text-[#111]/85">The APEC Group</span>{" "}
             Blog delivers timely, practical, and insightful content for fuel
             retailers, energy professionals, and anyone invested in petroleum
             operations. From compliance changes to construction tips and
@@ -86,7 +86,7 @@ const IntroBlog: React.FC = () => (
           <motion.div {...fadeUp(0)}>
             <div className="flex items-center gap-2 mb-5">
               <span className="w-2 h-2 rounded-full bg-[#c62931]" />
-              <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/60">
+              <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/80">
                 Blog Topics
               </span>
             </div>
@@ -107,7 +107,7 @@ const IntroBlog: React.FC = () => (
                   <span className="shrink-0 flex items-center justify-center w-6 h-6 rounded-full bg-[#c62931]/10 group-hover:bg-[#c62931]/20 transition-colors duration-300 mt-0.5">
                     <Check className="w-3.5 h-3.5 text-[#c62931]" />
                   </span>
-                  <span className="text-sm text-[#111]/70 leading-relaxed">
+                  <span className="text-sm text-[#111]/75 leading-relaxed">
                     {item}
                   </span>
                 </motion.div>
@@ -119,7 +119,7 @@ const IntroBlog: React.FC = () => (
           <motion.div {...fadeUp(0.1)}>
             <div className="flex items-center gap-2 mb-5">
               <span className="w-2 h-2 rounded-full bg-[#c62931]" />
-              <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/60">
+              <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/80">
                 For You If...
               </span>
             </div>
@@ -129,7 +129,7 @@ const IntroBlog: React.FC = () => (
             >
               Who Should <span className="text-[#c62931]">Read This Blog?</span>
             </h2>
-            <p className="text-[#111]/40 text-sm italic leading-relaxed mb-4">
+            <p className="text-[#111]/60 text-sm italic leading-relaxed mb-4">
               Written for the people who keep the petroleum industry moving.
             </p>
             <div className="space-y-4">

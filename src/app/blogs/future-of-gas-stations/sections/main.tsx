@@ -3,7 +3,7 @@ import Link from 'next/link';
 
 const Main = () => {
   return (
-    <div className='px-4 sm:px-12 md:px-20 max-w-7xl mx-auto mb-20'>
+    <article className='px-4 sm:px-12 md:px-20 max-w-7xl mx-auto mb-20'>
       <div className='mt-28 sm:mt-32 lg:mt-24 xl:mt-28 2xl:mt-32 items-end flex underline'>
         <Link
           href="/blogs"
@@ -14,7 +14,7 @@ const Main = () => {
       </div>
       <Image
         src="/blogImages/blogThumbnails/blog1.webp"
-        alt="Blog Image"
+        alt="Modern gas station forecourt featuring smart fueling dispensers and sustainable canopy design"
         width={1024}
         height={484}
         className='w-full object-center rounded-lg mb-6 2xl:h-172 mt-4'
@@ -40,10 +40,10 @@ const Main = () => {
         {/* END -INTRO */}
 
         {/* GROUP 1 */}
-        <p className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-6'>
+        <h2 className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-6'>
           Smart Fueling Technology
-        </p>
-        <p className='text-gray-800 lg:text-lg whitespace-pre-line'>
+        </h2>
+        <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-3'>
           Automation is changing the way we fuel our vehicles. Smart pumps with digital interfaces enable customers to make cashless payments,
           track fuel consumption, and receive personalized promotions. Mobile apps and contactless payment solutions are further enhancing convenience,
           reducing wait times, and boosting operational efficiency.
@@ -51,10 +51,10 @@ const Main = () => {
         {/* END - GROUP 1 */}
 
         {/* GROUP 2 */}
-        <p className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-6'>
+        <h2 className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-6'>
           Eco-Friendly Fueling Solutions
-        </p>
-        <p className='text-gray-800 lg:text-lg whitespace-pre-line'>
+        </h2>
+        <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-3'>
           Sustainability is a priority in the petroleum industry. Many gas stations are incorporating biofuels, electric vehicle (EV) charging stations,
           and solar-powered canopies to reduce their carbon footprint. Innovations such as vapor recovery systems and eco-friendly fuel dispensers are
           contributing to environmental conservation.
@@ -62,10 +62,10 @@ const Main = () => {
         {/* END - GROUP 2 */}
 
         {/* GROUP 3 */}
-        <p className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-6'>
+        <h2 className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-6'>
           Advanced Safety and Compliance Measures
-        </p>
-        <p className='text-gray-800 lg:text-lg whitespace-pre-line'>
+        </h2>
+        <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-3'>
           Safety regulations are constantly evolving, and compliance is crucial for fueling stations. Automated leak detection systems, real-time fuel
           tank monitoring, and AI-driven predictive maintenance are helping station owners prevent costly leaks and ensure compliance with environmental
           standards.
@@ -73,10 +73,10 @@ const Main = () => {
         {/* END - GROUP 3 */}
 
         {/* GROUP 4 */}
-        <p className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-6'>
+        <h2 className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-6'>
           Convenience Store Upgrades
-        </p>
-        <p className='text-gray-800 lg:text-lg whitespace-pre-line'>
+        </h2>
+        <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-3'>
           Gas station convenience stores are shifting towards a more customer-centric approach. Modern designs, self-checkout kiosks, fresh food options,
           and loyalty rewards programs are enhancing the customer experience. Integrated POS systems allow for seamless transactions, making fuel stations
           more competitive with standalone retail stores.
@@ -84,20 +84,20 @@ const Main = () => {
         {/* END - GROUP 4 */}
 
         {/* GROUP 5 */}
-        <p className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-6'>
+        <h2 className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-6'>
           The Role of Data Analytics
-        </p>
-        <p className='text-gray-800 lg:text-lg whitespace-pre-line'>
+        </h2>
+        <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-3'>
           Big data plays a crucial role in optimizing petroleum business operations. Fuel station owners use analytics to monitor inventory, predict demand,
           and adjust pricing strategies. Customer behavior insights also help in creating targeted promotions and improving service offerings.
         </p>
         {/* END - GROUP 5 */}
 
         {/* CONCLUSION */}
-        <p className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-6'>
+        <h2 className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-6'>
           Conclusion
-        </p>
-        <p className='text-gray-800 lg:text-lg whitespace-pre-line'>
+        </h2>
+        <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-3'>
           The future of gas stations is centered around innovation, efficiency, and sustainability. As the industry continues to evolve, businesses must
           stay ahead of emerging trends to remain competitive. The APEC Group is dedicated to delivering cutting-edge solutions for fueling stations,
           ensuring compliance, safety, and customer satisfaction.
@@ -112,38 +112,37 @@ const Main = () => {
 
         <hr className='my-4 border-2 border-gray-300' />
 
-
         {/* FAQ'S */}
-        <p className='text-4xl lg:text-5xl font-semibold whitespace-pre-line'>
+        <h2 className='text-4xl lg:text-5xl font-semibold whitespace-pre-line'>
           FAQ&apos;s
-        </p>
+        </h2>
 
-        <p className='text-[#c62931] lg:text-lg italic font-medium whitespace-pre-line'>
-          1. How gas stations work?
-        </p>
+        <h3 className='text-[#c62931] lg:text-lg italic font-medium whitespace-pre-line mt-4'>
+          1. How do gas stations work?
+        </h3>
 
         <p className='text-gray-800 whitespace-pre-line'>
           Gas stations provide fuel to vehicles through pumps, where customers select fuel types, pay, and fill their tanks.
         </p>
 
-        <p className='text-[#c62931] lg:text-lg italic font-medium whitespace-pre-line mt-6'>
-          2. Why gas stations have different prices?
-        </p>
+        <h3 className='text-[#c62931] lg:text-lg italic font-medium whitespace-pre-line mt-6'>
+          2. Why do gas stations have different prices?
+        </h3>
 
         <p className='text-gray-800 whitespace-pre-line'>
           Prices vary due to factors like location, supply chain costs, competition, taxes, and oil market fluctuations.
         </p>
 
-        <p className='text-[#c62931] lg:text-lg italic font-medium whitespace-pre-line mt-6'>
+        <h3 className='text-[#c62931] lg:text-lg italic font-medium whitespace-pre-line mt-6'>
           3. Can gas stations cash checks?
-        </p>
+        </h3>
 
         <p className='text-gray-800 whitespace-pre-line'>
-          Yes, we receive cash checks, and some gas stations may offer check-cashing services, but it depends on the location and available amenities.
+          Some gas stations offer check-cashing services, depending on the operator, location, and available convenience store amenities.
         </p>
         {/* END - FAQ'S */}
       </div>
-    </div>
+    </article>
   );
 };
 

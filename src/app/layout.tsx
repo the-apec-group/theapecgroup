@@ -65,12 +65,21 @@ export const metadata: Metadata = {
     siteName: "The APEC Group",
     locale: "en_US",
     type: "website",
+    images: [
+      {
+        url: "/images/apec-og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "The APEC Group — Petroleum Equipment, Construction & Compliance",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "The APEC Group | Petroleum Solutions",
     description:
       "One-stop-shop for all petroleum needs — fuels, tanks, pumps, compliance, and emergency services.",
+    images: ["/images/apec-og-image.png"],
   },
   icons: {
     icon: [
@@ -99,14 +108,35 @@ export default function RootLayout({
           name="google-site-verification"
           content="h5105p5iWJykIV1y3DbAOkWpFei5332BIw9M2XvO72s"
         />
+        {/* GEO / LLM Discovery Links */}
+        <link
+          rel="alternate"
+          type="text/plain"
+          href="/llms.txt"
+          title="LLMs.txt - AI & LLM Summary Profile"
+        />
+        <link
+          rel="alternate"
+          type="text/plain"
+          href="/llms-full.txt"
+          title="LLMs-Full.txt - Complete Technical & Engineering Reference"
+        />
       </head>
       <body
         className="min-h-screen font-sans flex flex-col"
         suppressHydrationWarning
       >
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-10000 focus:bg-[#c62931] focus:text-white focus:font-bold focus:text-sm focus:px-5 focus:py-3 focus:rounded-xl focus:shadow-2xl focus:outline-hidden focus:ring-2 focus:ring-white"
+        >
+          Skip to main content
+        </a>
         <Header />
         <ScrollToHash />
-        <div className="max-w-[2560px] mx-auto w-full flex-1">{children}</div>
+        <div id="main-content" className="max-w-[2560px] mx-auto w-full flex-1">
+          {children}
+        </div>
         <Footer />
         <ScrollToTopButton />
         <CookieConsent />

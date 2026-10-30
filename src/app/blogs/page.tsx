@@ -5,6 +5,7 @@ import AccordionBlogs from "./sections/accordion";
 import CTA from "@/components/cta";
 import BlogSchema from "@/components/schema/BlogsSchema";
 import BlogsFAQSchema from "@/components/schema/BlogsFAQSchema";
+import BreadcrumbSchema from "@/components/schema/BreadcrumbSchema";
 import IntroBlog from "./sections/intro";
 
 export const metadata: Metadata = {
@@ -17,32 +18,46 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "The APEC Group Blog | Atlanta, GA",
-    description: "Timely, practical insights for fuel retailers and energy professionals — from Atlanta's trusted petroleum equipment partner.",
+    description:
+      "Timely, practical insights for fuel retailers and energy professionals — from Atlanta's trusted petroleum equipment partner.",
+    url: "https://www.theapecgroup.com/blogs",
     type: "website",
     images: [
       {
         url: "https://www.theapecgroup.com/images/apec-og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "The APEC Group Oil & Gas Industry Blog",
       },
     ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "APEC Group Blog | Atlanta, GA",
-    description: "Expert insights on compliance, construction, and fuel industry trends. New posts weekly.",
+    description:
+      "Expert insights on compliance, construction, and fuel industry trends. New posts weekly.",
+    images: ["https://www.theapecgroup.com/images/apec-og-image.png"],
   },
 };
 
 const BlogsPage: React.FC = () => {
   return (
-    <div className="flex flex-col">
+    <main className="flex flex-col">
       <BlogSchema />
       <BlogsFAQSchema />
+      <BreadcrumbSchema
+        id="blogs-breadcrumb-schema"
+        items={[
+          { name: "Home", url: "/" },
+          { name: "Blog", url: "/blogs" },
+        ]}
+      />
       <Hero />
       <IntroBlog />
       <BlogMain />
       <CTA />
       <AccordionBlogs />
-    </div>
+    </main>
   );
 };
 

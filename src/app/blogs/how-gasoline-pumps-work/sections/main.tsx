@@ -3,7 +3,7 @@ import Link from 'next/link';
 
 const Main = () => {
   return (
-    <div className='px-4 sm:px-12 md:px-20 max-w-7xl mx-auto mb-20'>
+    <article className='px-4 sm:px-12 md:px-20 max-w-7xl mx-auto mb-20'>
       <div className='mt-28 sm:mt-32 lg:mt-24 xl:mt-28 2xl:mt-32 items-end flex underline'>
         <Link
           href="/blogs"
@@ -14,7 +14,7 @@ const Main = () => {
       </div>
       <Image
         src="/blogImages/blogThumbnails/blog2.webp"
-        alt="Blog Image"
+        alt="Commercial gasoline dispenser and fuel nozzle at a retail petroleum station"
         width={1024}
         height={500}
         className='w-full object-center rounded-lg mb-6 2xl:h-172 mt-4'
@@ -53,9 +53,9 @@ const Main = () => {
 
         {/* PARTS OF GASOLINE PUMP */}
         <div className='space-y-3'>
-          <p className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-10'>
-            Parts of a gasoline pump
-          </p>
+          <h2 className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-10'>
+            Parts of a Gasoline Pump
+          </h2>
 
           <p className='text-gray-800 lg:text-lg whitespace-pre-line'>
             A modern gasoline pump is divided into two main parts:
@@ -81,9 +81,9 @@ const Main = () => {
 
         {/* TYPES OF GASOLINE PUMP */}
         <div className='space-y-3'>
-          <p className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-10'>
-            Types of a Gasoline Pumps
-          </p>
+          <h2 className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-10'>
+            Types of Gasoline Pumps
+          </h2>
 
           <p className='text-gray-800 text-xl lg:text-2xl whitespace-pre-line'>
             There are some primary types of gasoline pumps, each of which is described below:
@@ -101,13 +101,13 @@ const Main = () => {
 
         {/* TYPE OF PUMP USED FOR GASOLINE */}
         <div className='space-y-3'>
-          <p className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-10'>
-            Type of pump used for gasoline
-          </p>
+          <h2 className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-10'>
+            Type of Pump Used for Gasoline
+          </h2>
 
-          <p className='font-semibold text-gray-800 text-xl lg:text-2xl whitespace-pre-line'>
+          <h3 className='font-semibold text-gray-800 text-xl lg:text-2xl whitespace-pre-line'>
             Centrifugal Pump
-          </p>
+          </h3>
 
           <p className='text-gray-800 lg:text-lg whitespace-pre-line'>
             Centrifugal pumps are the most common type in the oil and gasoline industry. The centrifugal pumps use
@@ -124,13 +124,13 @@ const Main = () => {
 
         {/* WORKING PRINCIPLE OF GASOLINE PUMPS */}
         <div className='space-y-3'>
-          <p className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-10'>
+          <h2 className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-10'>
             Working Principle of Gasoline Pumps
-          </p>
+          </h2>
 
           <Image
             src="/blogImages/Blog_2_Img_2.webp"
-            alt="Fuel pump system illustration"
+            alt="Diagram illustrating the working principle of submersible and suction gasoline pumps connected to underground storage tanks"
             width={1024}
             height={500}
             className='rounded-lg shadow-sm w-full h-auto'
@@ -151,28 +151,28 @@ const Main = () => {
             Most gasoline stations use one of two kinds of pumps to get the gas from the storage tanks into the dispenser:
           </p>
 
-          <p className='text-lg lg:text-xl font-semibold whitespace-pre-line mt-6'>
-            1.  Submersible Pump
-          </p>
+          <h3 className='text-lg lg:text-xl font-semibold whitespace-pre-line mt-6'>
+            1. Submersible Pump
+          </h3>
           <p className='text-gray-800 lg:text-lg whitespace-pre-line'>
-            A submersible pump is a deluge below the surface of the liquid. It uses a screw-like device called an impeller to move the Fuel upward into
+            A submersible pump is submerged below the surface of the liquid. It uses a screw-like device called an impeller to move the fuel upward into
             the pumps. Skewed blades on the rotating impeller push the liquid away.
           </p>
 
-          <p className='text-lg lg:text-xl font-semibold whitespace-pre-line mt-6'>
-            2.  Suction Pump
-          </p>
+          <h3 className='text-lg lg:text-xl font-semibold whitespace-pre-line mt-6'>
+            2. Suction Pump
+          </h3>
           <p className='text-gray-800 lg:text-lg whitespace-pre-line'>
-            The system contains an electrical motor, pump, and valves to manage the Fuel. A suction pump moves the gasoline using the principle of
-            unequal pressure.  A pipe is inserted into the liquid. The motor above the fluid level removes enough air from the pipe to decrease the
+            The system contains an electrical motor, pump, and valves to manage the fuel. A suction pump moves the gasoline using the principle of
+            unequal pressure. A pipe is inserted into the liquid. The motor above the fluid level removes enough air from the pipe to decrease the
             air pressure above the gasoline. When the air pressure inside the pipe is low enough, the gas climbs into the dispenser.
           </p>
 
-          <p className='text-lg lg:text-xl font-semibold whitespace-pre-line mt-6'>
-            3.  Electronic Monitor
-          </p>
+          <h3 className='text-lg lg:text-xl font-semibold whitespace-pre-line mt-6'>
+            3. Electronic Monitor
+          </h3>
           <p className='text-gray-800 lg:text-lg whitespace-pre-line'>
-            Electronic monitor, the sensor reading to show fuel volume and pressure details. Fuel monitoring devices provide accurate measurements
+            Electronic monitors read sensor telemetry to show fuel volume and pressure details. Fuel monitoring devices provide accurate measurements
             and improve efficiency.
           </p>
         </div>
@@ -180,13 +180,13 @@ const Main = () => {
 
         {/* KEEP YOUR GASOLINE PUMP HEALTHY */}
         <div className='space-y-3'>
-          <p className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-10'>
+          <h2 className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-10'>
             Keep Your Gasoline Pump Healthy
-          </p>
+          </h2>
 
           <Image
             src="/blogImages/Blog_2_Img_3.webp"
-            alt="Fuel pump system illustration"
+            alt="Preventive maintenance check on a commercial fuel dispenser and pumping unit"
             width={1024}
             height={500}
             className='rounded-lg shadow-sm w-full h-auto'
@@ -201,18 +201,18 @@ const Main = () => {
 
         {/* CONCLUSION */}
         <div>
-          <p className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-10'>
+          <h2 className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-10'>
             Conclusion
-          </p>
+          </h2>
           <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-6'>
             Gasoline pumps have been briefly described here, but a more detailed discussion is needed to fully understand the workings of gasoline
-            pumps. You are encouraged to visit the <span className='font-semibold text-[#c62931] italic'>APEC</span> website&apos;s gasoline pump based
+            pumps. You are encouraged to visit the <span className='font-semibold text-[#c62931] italic'>APEC</span> website&apos;s gasoline pump solutions based
             on your demand and application.
           </p>
         </div>
         {/*END - CONCLUSION */}
       </div>
-    </div>
+    </article>
   );
 };
 

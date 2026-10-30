@@ -10,7 +10,7 @@ const checklistItems = [
   "Real career paths — foreman, technician, project management, not just entry-level roles",
   "Hands-on training in a skilled trade that's always in demand",
   "Team-first culture with a serious focus on safety and looking out for each other",
-  "Steady work across Georgia, with growth potential into the Houston office",
+  "Steady work across Georgia and Texas, with growth opportunities at our Atlanta HQ and Houston office",
   "35+ years of stability and proven leadership in the petroleum equipment industry",
 ];
 
@@ -42,24 +42,24 @@ const IntroCareers: React.FC = () => (
         <motion.div {...fadeUp(0)} className="max-w-3xl">
           <div className="flex items-center gap-2 mb-5">
             <span className="w-2 h-2 rounded-full bg-[#c62931]" />
-            <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/60">
+            <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/80">
               Careers at APEC
             </span>
           </div>
-          <h1
+          <h2
             className="text-5xl lg:text-6xl font-black text-[#111] leading-[1.05] tracking-tight mb-6"
             style={{ fontFamily: "'Georgia', serif" }}
           >
             Build a Career That <span className="text-[#c62931]">Matters.</span>
-          </h1>
-          <p className="text-[#111]/50 text-base leading-relaxed mb-4">
+          </h2>
+          <p className="text-[#111]/65 text-base leading-relaxed mb-4">
             For over 35 years, we&apos;ve helped shape fuel infrastructure
-            across Georgia and surrounding regions — and we&apos;re just getting
+            across Georgia, Texas, and surrounding regions — and we&apos;re just getting
             started. Whether you&apos;re a seasoned foreman or entering the
             workforce, APEC offers career stability, growth potential, and
             meaningful work.
           </p>
-          <p className="text-[#c62931]/80 text-base leading-relaxed italic">
+          <p className="text-[#c62931] text-base leading-relaxed italic">
             If you&apos;re searching for petroleum jobs where you can grow,
             contribute, and thrive — this is it.
           </p>
@@ -86,7 +86,7 @@ const IntroCareers: React.FC = () => (
           <motion.div {...fadeUp(0)}>
             <div className="flex items-center gap-2 mb-5">
               <span className="w-2 h-2 rounded-full bg-[#c62931]" />
-              <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/60">
+              <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/80">
                 Our Difference
               </span>
             </div>
@@ -106,7 +106,7 @@ const IntroCareers: React.FC = () => (
                   <span className="shrink-0 flex items-center justify-center w-6 h-6 rounded-full bg-[#c62931]/10 group-hover:bg-[#c62931]/20 transition-colors duration-300 mt-0.5">
                     <Check className="w-3.5 h-3.5 text-[#c62931]" />
                   </span>
-                  <span className="text-sm text-[#111]/70 leading-relaxed">
+                  <span className="text-sm text-[#111]/75 leading-relaxed">
                     {item}
                   </span>
                 </motion.div>
@@ -118,7 +118,7 @@ const IntroCareers: React.FC = () => (
           <motion.div {...fadeUp(0.1)}>
             <div className="flex items-center gap-2 mb-5">
               <span className="w-2 h-2 rounded-full bg-[#c62931]" />
-              <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/60">
+              <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/80">
                 Why Join Us
               </span>
             </div>
@@ -129,7 +129,7 @@ const IntroCareers: React.FC = () => (
               Benefits of Working{" "}
               <span className="text-[#c62931]">at APEC.</span>
             </h2>
-            <p className="text-[#111]/40 text-sm italic leading-relaxed mb-8">
+            <p className="text-[#111]/60 text-sm italic leading-relaxed mb-8">
               We invest in our people with competitive benefits and a supportive
               culture.
             </p>

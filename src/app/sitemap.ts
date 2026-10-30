@@ -5,117 +5,118 @@ export const revalidate = 86400 // Re-generate daily
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.theapecgroup.com'
+  const lastModified = '2026-10-30'
 
   return [
     {
       url: `${baseUrl}/`,
-      lastModified: new Date(),
+      lastModified,
     },
     {
       url: `${baseUrl}/about-us`,
-      lastModified: new Date(),
+      lastModified,
     },
     {
       url: `${baseUrl}/blogs`,
-      lastModified: new Date(),
+      lastModified,
     },
     {
       url: `${baseUrl}/contact-us`,
-      lastModified: new Date(),
+      lastModified,
     },
     {
       url: `${baseUrl}/our-team`,
-      lastModified: new Date(),
+      lastModified,
     },
     {
       url: `${baseUrl}/petroleum-companies-jobs`,
-      lastModified: new Date(),
+      lastModified,
     },
     {
       url: `${baseUrl}/glossary`,
-      lastModified: new Date(),
+      lastModified,
     },
     {
       url: `${baseUrl}/services`,
-      lastModified: new Date(),
+      lastModified,
     },
     {
       url: `${baseUrl}/services/canopy-imaging-solutions`,
-      lastModified: new Date(),
+      lastModified,
     },
     {
       url: `${baseUrl}/services/environmental-compliance-solutions`,
-      lastModified: new Date(),
+      lastModified,
     },
     {
       url: `${baseUrl}/services/gas-station-construction`,
-      lastModified: new Date(),
+      lastModified,
     },
     {
       url: `${baseUrl}/services/gas-station-electrical`,
-      lastModified: new Date(),
+      lastModified,
     },
     {
       url: `${baseUrl}/services/gas-station-financing`,
-      lastModified: new Date(),
+      lastModified,
     },
     {
       url: `${baseUrl}/locations`,
-      lastModified: new Date(),
+      lastModified,
     },
     {
       url: `${baseUrl}/locations/atlanta-ga`,
-      lastModified: new Date(),
+      lastModified,
     },
     {
       url: `${baseUrl}/locations/houston-tx`,
-      lastModified: new Date(),
+      lastModified,
     },
     // Blog articles
     {
       url: `${baseUrl}/blogs/future-of-gas-stations`,
-      lastModified: new Date(),
+      lastModified,
     },
     {
       url: `${baseUrl}/blogs/gas-station-financing-atlanta`,
-      lastModified: new Date(),
+      lastModified,
     },
     {
       url: `${baseUrl}/blogs/gas-station-inspection-checklist`,
-      lastModified: new Date(),
+      lastModified,
     },
     {
       url: `${baseUrl}/blogs/how-gasoline-pumps-work`,
-      lastModified: new Date(),
+      lastModified,
     },
     {
       url: `${baseUrl}/blogs/petroleum-equipment-innovations`,
-      lastModified: new Date(),
+      lastModified,
     },
     {
       url: `${baseUrl}/blogs/petroleum-industry-segments`,
-      lastModified: new Date(),
+      lastModified,
     },
     {
       url: `${baseUrl}/blogs/petroleum-research`,
-      lastModified: new Date(),
+      lastModified,
     },
     {
       url: `${baseUrl}/blogs/top-oil-and-gas-equipment-companies-usa`,
-      lastModified: new Date(),
+      lastModified,
     },
     // Legal & Accessibility
     {
       url: `${baseUrl}/privacy-policy`,
-      lastModified: new Date(),
+      lastModified,
     },
     {
       url: `${baseUrl}/terms-of-service`,
-      lastModified: new Date(),
+      lastModified,
     },
     {
       url: `${baseUrl}/accessibility`,
-      lastModified: new Date(),
+      lastModified,
     },
   ]
 }

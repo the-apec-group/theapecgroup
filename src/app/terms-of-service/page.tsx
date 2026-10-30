@@ -1,11 +1,52 @@
+import type { Metadata } from "next";
+import BreadcrumbSchema from "@/components/schema/BreadcrumbSchema";
+
+export const metadata: Metadata = {
+  title: "Terms of Service | The APEC Group",
+  description:
+    "Review the Terms of Service governing the use of The APEC Group (Atlanta Petroleum Equipment Company Inc.) website and commercial petroleum resources.",
+  robots: "index, follow",
+  alternates: {
+    canonical: "https://www.theapecgroup.com/terms-of-service",
+  },
+  openGraph: {
+    title: "Terms of Service | The APEC Group",
+    description:
+      "Review the Terms of Service governing the use of The APEC Group (Atlanta Petroleum Equipment Company Inc.) website.",
+    url: "https://www.theapecgroup.com/terms-of-service",
+    type: "website",
+    images: [
+      {
+        url: "/images/apec-og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "The APEC Group Terms of Service",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Terms of Service | The APEC Group",
+    description:
+      "Review the Terms of Service governing the use of The APEC Group website.",
+    images: ["/images/apec-og-image.png"],
+  },
+};
 
 export default function TermsOfService() {
   return (
     <div className="flex flex-col">
+      <BreadcrumbSchema
+        id="terms-breadcrumb-schema"
+        items={[
+          { name: "Home", url: "/" },
+          { name: "Terms of Service", url: "/terms-of-service" },
+        ]}
+      />
       <main className="max-w-4xl mx-auto px-6 py-24 md:py-32">
         <div className="prose prose-lg max-w-none text-[#111]">
           <h1 className="text-4xl font-bold mb-4 text-[#c62931]">Terms of Service</h1>
-          <p className="text-gray-500 mb-12">Last Updated: {new Date().toLocaleDateString()}</p>
+          <p className="text-gray-500 mb-12">Last Updated: October 30, 2026</p>
 
           <h2 className="text-2xl font-bold mt-8 mb-4">1. Agreement to Terms</h2>
           <p className="mb-6 leading-relaxed text-gray-700">By viewing or using this website, you agree to be bound by these Terms of Service and our Privacy Policy. If you do not agree with any part of these terms, you must not use this website.</p>

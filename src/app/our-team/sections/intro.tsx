@@ -10,7 +10,7 @@ const checklistItems = [
   "Licensed, certified, and safety-trained professionals",
   "35+ years of experience across construction, compliance, and maintenance",
   "Deep knowledge of state and federal petroleum regulations",
-  "Local expertise across Georgia",
+  "Local expertise across Georgia, Texas, and the Southeast",
   "Friendly, responsive, and solutions-focused",
 ];
 
@@ -40,19 +40,19 @@ const IntroTeam: React.FC = () => (
         <motion.div {...fadeUp(0)} className="max-w-3xl">
           <div className="flex items-center gap-2 mb-5">
             <span className="w-2 h-2 rounded-full bg-[#c62931]" />
-            <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/60">
+            <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/80">
               Our Team
             </span>
           </div>
-          <h1
+          <h2
             className="text-5xl lg:text-6xl font-black text-[#111] leading-[1.05] tracking-tight mb-6"
             style={{ fontFamily: "'Georgia', serif" }}
           >
             Experts by <span className="text-[#c62931]">Your Side.</span>
-          </h1>
-          <p className="text-[#111]/50 text-base leading-relaxed mb-4">
+          </h2>
+          <p className="text-[#111]/65 text-base leading-relaxed mb-4">
             At{" "}
-            <span className="font-semibold text-[#111]/80">
+            <span className="font-semibold text-[#111]/85">
               The APEC Group,
             </span>{" "}
             our strength lies in our people. From project managers and engineers
@@ -62,7 +62,7 @@ const IntroTeam: React.FC = () => (
             skilled — they’re deeply committed to safety, precision, and
             innovation.
           </p>
-          <p className="text-[#c62931]/80 text-base leading-relaxed italic">
+          <p className="text-[#c62931] text-base leading-relaxed italic">
             Whether you’re building a gas station, repairing a fuel tank, or
             navigating regulations, you’ll have experts by your side — every
             step of the way.
@@ -90,7 +90,7 @@ const IntroTeam: React.FC = () => (
           <motion.div {...fadeUp(0)}>
             <div className="flex items-center gap-2 mb-5">
               <span className="w-2 h-2 rounded-full bg-[#c62931]" />
-              <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/60">
+              <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/80">
                 Our Difference
               </span>
             </div>
@@ -110,7 +110,7 @@ const IntroTeam: React.FC = () => (
                   <span className="shrink-0 flex items-center justify-center w-6 h-6 rounded-full bg-[#c62931]/10 group-hover:bg-[#c62931]/20 transition-colors duration-300 mt-0.5">
                     <Check className="w-3.5 h-3.5 text-[#c62931]" />
                   </span>
-                  <span className="text-sm text-[#111]/70 leading-relaxed">
+                  <span className="text-sm text-[#111]/75 leading-relaxed">
                     {item}
                   </span>
                 </motion.div>
@@ -122,7 +122,7 @@ const IntroTeam: React.FC = () => (
           <motion.div {...fadeUp(0.1)}>
             <div className="flex items-center gap-2 mb-5">
               <span className="w-2 h-2 rounded-full bg-[#c62931]" />
-              <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/60">
+              <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/80">
                 What We Stand For
               </span>
             </div>
@@ -132,7 +132,7 @@ const IntroTeam: React.FC = () => (
             >
               Our Team <span className="text-[#c62931]">Values.</span>
             </h2>
-            <p className="text-[#111]/40 text-sm italic leading-relaxed mb-8">
+            <p className="text-[#111]/60 text-sm italic leading-relaxed mb-8">
               The principles that guide every project, every decision, every
               day.
             </p>

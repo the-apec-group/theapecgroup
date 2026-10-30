@@ -13,7 +13,7 @@ import {
   Filter,
 } from "lucide-react";
 import Link from "next/link";
-import { GLOSSARY_TERMS, GlossaryTerm } from "@/components/schema/GlossarySchema";
+import { GLOSSARY_TERMS } from "@/components/schema/GlossarySchema";
 
 const CATEGORIES = [
   "All",

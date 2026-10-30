@@ -3,6 +3,8 @@ import { Metadata } from "next";
 import Link from "next/link";
 import { MapPin, Phone, ArrowUpRight, ShieldCheck, Building2 } from "lucide-react";
 import CTA from "@/components/cta";
+import OrganizationSchema from "@/components/schema/OrganizationSchema";
+import BreadcrumbSchema from "@/components/schema/BreadcrumbSchema";
 
 export const metadata: Metadata = {
   title: "Regional Locations | Atlanta, GA & Houston, TX | The APEC Group",
@@ -18,12 +20,35 @@ export const metadata: Metadata = {
       "Dual operational hubs in Tucker, GA and Houston, TX providing turnkey gas station construction, environmental compliance, and commercial fuel storage tanks.",
     type: "website",
     url: "https://www.theapecgroup.com/locations",
+    images: [
+      {
+        url: "https://www.theapecgroup.com/images/apec-og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "The APEC Group Regional Locations — Atlanta, GA & Houston, TX",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Regional Locations | Atlanta, GA & Houston, TX | The APEC Group",
+    description:
+      "Dual operational hubs in Tucker, GA and Houston, TX providing turnkey gas station construction, environmental compliance, and commercial fuel storage tanks.",
+    images: ["https://www.theapecgroup.com/images/apec-og-image.png"],
   },
 };
 
 export default function LocationsHubPage() {
   return (
     <main className="flex flex-col bg-white text-[#111] overflow-hidden">
+      <OrganizationSchema />
+      <BreadcrumbSchema
+        id="locations-breadcrumb-schema"
+        items={[
+          { name: "Home", url: "/" },
+          { name: "Locations", url: "/locations" },
+        ]}
+      />
       {/* Hero */}
       <section className="relative w-full overflow-hidden bg-[#0a0a0a] text-white pt-40 pb-20 lg:pt-48 lg:pb-28">
         <div
@@ -48,7 +73,7 @@ export default function LocationsHubPage() {
           >
             Regional Operational <span className="text-[#c62931]">Hubs.</span>
           </h1>
-          <p className="text-white/70 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
+          <p className="text-white/75 text-base sm:text-lg max-w-2xl mx-auto leading-relaxed">
             The APEC Group anchors its commercial petroleum contracting from two fully equipped regional headquarters in Georgia and Texas, providing prompt technician mobilization, municipal regulatory expertise, and dedicated project management.
           </p>
         </div>
@@ -65,7 +90,7 @@ export default function LocationsHubPage() {
                 <div className="flex items-center justify-between mb-6">
                   <div className="flex items-center gap-3">
                     <span className="flex items-center justify-center w-12 h-12 rounded-2xl bg-[#c62931]/10 text-[#c62931] border border-[#c62931]/20">
-                      <Building2 className="w-6 h-6" />
+                      <Building2 className="w-6 h-6" aria-hidden="true" />
                     </span>
                     <div>
                       <span className="text-[10px] font-bold tracking-widest uppercase text-[#c62931]">
@@ -79,26 +104,26 @@ export default function LocationsHubPage() {
                       </h2>
                     </div>
                   </div>
-                  <span className="text-xs font-bold px-3 py-1 rounded-full bg-[#f7f5f2] border border-[#111]/8 text-[#111]/60">
+                  <span className="text-xs font-bold px-3 py-1 rounded-full bg-[#f7f5f2] border border-[#111]/8 text-[#111]/70">
                     Est. 1989
                   </span>
                 </div>
 
-                <p className="text-sm text-[#111]/60 leading-relaxed mb-6">
+                <p className="text-sm text-[#111]/70 leading-relaxed mb-6">
                   Our corporate headquarters in Tucker, GA oversees turnkey gas station construction, Georgia EPD Rules 391-3-15 compliance, Wayne forecourt automation, and commercial tank installations across Metro Atlanta, North Georgia, and statewide.
                 </p>
 
-                <div className="space-y-3 py-6 border-t border-b border-[#111]/6 text-xs text-[#111]/70 mb-8">
+                <div className="space-y-3 py-6 border-t border-b border-[#111]/6 text-xs text-[#111]/75 mb-8">
                   <div className="flex items-start gap-2.5">
-                    <MapPin className="w-4 h-4 text-[#c62931] shrink-0 mt-0.5" />
+                    <MapPin className="w-4 h-4 text-[#c62931] shrink-0 mt-0.5" aria-hidden="true" />
                     <span>4732-E North Royal Atlanta Drive, Tucker, GA 30084</span>
                   </div>
                   <div className="flex items-center gap-2.5">
-                    <Phone className="w-4 h-4 text-[#c62931] shrink-0" />
+                    <Phone className="w-4 h-4 text-[#c62931] shrink-0" aria-hidden="true" />
                     <span className="font-semibold text-[#111]">(404) 472-9200 / (855) 444-2732</span>
                   </div>
                   <div className="flex items-center gap-2.5">
-                    <ShieldCheck className="w-4 h-4 text-[#c62931] shrink-0" />
+                    <ShieldCheck className="w-4 h-4 text-[#c62931] shrink-0" aria-hidden="true" />
                     <span>Georgia EPD Certified • GTECA, GACS, ARA &amp; GOA Member</span>
                   </div>
                 </div>
@@ -110,7 +135,7 @@ export default function LocationsHubPage() {
                   className="w-full inline-flex items-center justify-center gap-2 py-4 rounded-xl bg-[#0a0a0a] group-hover:bg-[#c62931] text-white font-bold text-xs tracking-wider uppercase transition-colors"
                 >
                   <span>Explore Atlanta Hub &amp; Services</span>
-                  <ArrowUpRight className="w-4 h-4" />
+                  <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
                 </Link>
               </div>
             </div>
@@ -122,7 +147,7 @@ export default function LocationsHubPage() {
                 <div className="flex items-center justify-between mb-6">
                   <div className="flex items-center gap-3">
                     <span className="flex items-center justify-center w-12 h-12 rounded-2xl bg-[#c62931]/10 text-[#c62931] border border-[#c62931]/20">
-                      <Building2 className="w-6 h-6" />
+                      <Building2 className="w-6 h-6" aria-hidden="true" />
                     </span>
                     <div>
                       <span className="text-[10px] font-bold tracking-widest uppercase text-[#c62931]">
@@ -136,26 +161,26 @@ export default function LocationsHubPage() {
                       </h2>
                     </div>
                   </div>
-                  <span className="text-xs font-bold px-3 py-1 rounded-full bg-[#f7f5f2] border border-[#111]/8 text-[#111]/60">
+                  <span className="text-xs font-bold px-3 py-1 rounded-full bg-[#f7f5f2] border border-[#111]/8 text-[#111]/70">
                     GHRA Partner
                   </span>
                 </div>
 
-                <p className="text-sm text-[#111]/60 leading-relaxed mb-6">
+                <p className="text-sm text-[#111]/70 leading-relaxed mb-6">
                   Our Houston branch provides full-spectrum petroleum contracting, TCEQ Title 30 TAC Chapter 334 environmental testing, Wayne dispenser maintenance, and commercial fuel storage tanks across Harris County, Southeast Texas, and the Gulf Coast.
                 </p>
 
-                <div className="space-y-3 py-6 border-t border-b border-[#111]/6 text-xs text-[#111]/70 mb-8">
+                <div className="space-y-3 py-6 border-t border-b border-[#111]/6 text-xs text-[#111]/75 mb-8">
                   <div className="flex items-start gap-2.5">
-                    <MapPin className="w-4 h-4 text-[#c62931] shrink-0 mt-0.5" />
+                    <MapPin className="w-4 h-4 text-[#c62931] shrink-0 mt-0.5" aria-hidden="true" />
                     <span>505 Garden Oaks Blvd, Houston, TX 77018</span>
                   </div>
                   <div className="flex items-center gap-2.5">
-                    <Phone className="w-4 h-4 text-[#c62931] shrink-0" />
+                    <Phone className="w-4 h-4 text-[#c62931] shrink-0" aria-hidden="true" />
                     <span className="font-semibold text-[#111]">(855) 444-2732</span>
                   </div>
                   <div className="flex items-center gap-2.5">
-                    <ShieldCheck className="w-4 h-4 text-[#c62931] shrink-0" />
+                    <ShieldCheck className="w-4 h-4 text-[#c62931] shrink-0" aria-hidden="true" />
                     <span>TCEQ Chapter 334 Certified • GHRA &amp; TFFA Preferred Vendor</span>
                   </div>
                 </div>
@@ -167,7 +192,7 @@ export default function LocationsHubPage() {
                   className="w-full inline-flex items-center justify-center gap-2 py-4 rounded-xl bg-[#0a0a0a] group-hover:bg-[#c62931] text-white font-bold text-xs tracking-wider uppercase transition-colors"
                 >
                   <span>Explore Houston Hub &amp; Services</span>
-                  <ArrowUpRight className="w-4 h-4" />
+                  <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
                 </Link>
               </div>
             </div>

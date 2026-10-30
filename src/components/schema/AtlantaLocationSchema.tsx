@@ -109,27 +109,59 @@ export default function AtlantaLocationSchema() {
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What petroleum contractor services does APEC provide in Atlanta, GA?",
+            "name": "What petroleum contractor services does APEC provide in Atlanta and Georgia?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The APEC Group provides turnkey gas station construction, Georgia EPD Rules 391-3-15 compliance inspections, underground (UST) and aboveground (AST) storage tank installations, Wayne and OPW dispenser maintenance, canopy re-imaging, and forecourt electrical installations throughout Metro Atlanta and North Georgia."
+              "text": "The APEC Group provides single-source commercial petroleum contracting throughout Georgia, including turnkey gas station construction, underground storage tank (UST) and aboveground (AST) installation, Georgia EPD Rules 391-3-15 compliance inspections, Wayne dispenser setup, canopy imaging, and 24/7 emergency dispatch from our Tucker, GA headquarters."
             }
           },
           {
             "@type": "Question",
-            "name": "Does APEC handle Georgia EPD underground storage tank compliance testing?",
+            "name": "How does APEC ensure compliance with Georgia EPD UST regulations?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. APEC's licensed technicians perform certified line tightness testing, automatic tank gauge (ATG) calibration, spill bucket and containment sump hydrostatic testing, and Stage I vapor recovery inspections in strict accordance with Georgia EPD Rules 391-3-15 and PEI RP1200."
+              "text": "APEC's certified technicians conduct annual line tightness and leak detector testing, triennial spill bucket and containment sump hydrostatic testing (PEI RP1200), automatic tank gauge (ATG) calibrations, and Stage I vapor recovery testing in full conformance with Georgia EPD Rules 391-3-15 and EPA 40 CFR Part 280 standards."
             }
           },
           {
             "@type": "Question",
-            "name": "Where can fuel retailers in Georgia procure UL 2085 and UL 142 fuel tanks?",
+            "name": "Where are APEC's commercial fuel storage tanks manufactured?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Through APEC's turnkey partnership with sister company Metal Products USA, Georgia fuel operators receive direct fabrication and field installation of UL 2085 Fireguard® protected ASTs, Flameshield® double-wall tanks, and UL 1316 fiberglass USTs engineered to EPA specifications."
+              "text": "Commercial atmospheric steel tanks — including UL 2085 Fireguard® thermally insulated ASTs, UL 142 Flameshield® double-wall tanks, and custom split-compartment models — are fabricated in partnership with sister manufacturing company Metal Products USA and installed to strict engineering specifications by The APEC Group."
             }
+          },
+          {
+            "@type": "Question",
+            "name": "What areas of Georgia does the Tucker headquarters service?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "From our Tucker corporate office, APEC crews mobilize across Metro Atlanta (Fulton, DeKalb, Gwinnett, Cobb, Clayton, Cherokee counties) as well as North Georgia, Macon, Augusta, Columbus, and Savannah with dedicated heavy civil equipment and certified technicians."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://www.theapecgroup.com/locations/atlanta-ga#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.theapecgroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Locations",
+            "item": "https://www.theapecgroup.com/locations"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Atlanta, GA",
+            "item": "https://www.theapecgroup.com/locations/atlanta-ga"
           }
         ]
       }

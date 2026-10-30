@@ -2,7 +2,7 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { ShieldCheck, ArrowUpRight, Wrench, Layers } from "lucide-react";
+import { ShieldCheck, ArrowUpRight, Wrench } from "lucide-react";
 import Link from "next/link";
 
 interface TankSpec {
@@ -78,7 +78,7 @@ const fadeUp = (delay = 0) => ({
 export default function TankSpecs() {
   return (
     <section className="relative w-full overflow-hidden bg-white py-24 sm:py-28 border-t border-[#111]/8">
-      <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+      <div className="relative z-10 max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <motion.div {...fadeUp(0)} className="mb-14">
           <div className="flex items-center gap-2 mb-4">
@@ -97,7 +97,10 @@ export default function TankSpecs() {
                 <span className="text-[#c62931]">Specification Matrix.</span>
               </h2>
               <p className="text-[#111]/60 text-base max-w-2xl leading-relaxed">
-                Direct technical specifications for underground (UST) and aboveground (AST) storage systems installed by The APEC Group across Georgia and Texas, fabricated in partnership with Metal Products USA.
+                Direct technical specifications for underground (UST) and
+                aboveground (AST) storage systems installed by The APEC Group
+                across Georgia and Texas, fabricated in partnership with Metal
+                Products USA.
               </p>
             </div>
             <div className="flex items-center gap-3">
@@ -127,7 +130,7 @@ export default function TankSpecs() {
           className="rounded-2xl border border-[#111]/10 bg-[#f7f5f2]/40 overflow-hidden shadow-xs"
         >
           <div className="overflow-x-auto">
-            <table className="w-full text-left border-collapse min-w-[900px]">
+            <table className="w-full text-left border-collapse min-w-225">
               <thead>
                 <tr className="border-b border-[#111]/10 bg-[#0a0a0a] text-white text-xs uppercase tracking-wider font-bold">
                   <th className="py-4 px-6">Tank Type / Model</th>
@@ -135,7 +138,9 @@ export default function TankSpecs() {
                   <th className="py-4 px-6">UL / STI Standard</th>
                   <th className="py-4 px-6">Wall Construction</th>
                   <th className="py-4 px-6">Commercial Application</th>
-                  <th className="py-4 px-6 text-right">Procurement / Install</th>
+                  <th className="py-4 px-6 text-right">
+                    Procurement / Install
+                  </th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-[#111]/[0.07] text-sm">
@@ -147,7 +152,10 @@ export default function TankSpecs() {
                     <td className="py-5 px-6 font-bold text-[#111]">
                       <div className="flex items-center gap-2">
                         <span className="w-1.5 h-1.5 rounded-full bg-[#c62931] shrink-0" />
-                        <span style={{ fontFamily: "'Georgia', serif" }} className="text-base font-black">
+                        <span
+                          style={{ fontFamily: "'Georgia', serif" }}
+                          className="text-base font-black"
+                        >
                           {tank.model}
                         </span>
                       </div>
@@ -197,12 +205,19 @@ export default function TankSpecs() {
             <div className="flex items-center gap-2">
               <ShieldCheck className="w-4 h-4 text-[#c62931] shrink-0" />
               <span>
-                All commercial tanks installed by The APEC Group satisfy federal <strong>EPA 40 CFR Part 280</strong>, <strong>Georgia EPD</strong>, and <strong>Texas TCEQ Title 30 TAC 334</strong> engineering standards.
+                All commercial tanks installed by The APEC Group satisfy federal{" "}
+                <strong>EPA 40 CFR Part 280</strong>,{" "}
+                <strong>Georgia EPD</strong>, and{" "}
+                <strong>Texas TCEQ Title 30 TAC 334</strong> engineering
+                standards.
               </span>
             </div>
             <div className="flex items-center gap-2 font-semibold text-[#111]">
               <Wrench className="w-3.5 h-3.5 text-[#c62931]" />
-              <span>Custom capacities &amp; multi-compartment splits available upon engineering consultation.</span>
+              <span>
+                Custom capacities &amp; multi-compartment splits available upon
+                engineering consultation.
+              </span>
             </div>
           </div>
         </motion.div>

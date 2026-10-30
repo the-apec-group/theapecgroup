@@ -151,7 +151,7 @@ function StatCard({ stat, index }: { stat: StatItem; index: number }) {
       <div className="text-2xl font-black text-white tracking-tight drop-shadow-lg relative z-10">
         {stat.value}
       </div>
-      <div className="text-[10px] font-bold tracking-widest uppercase text-white/50 mt-0.5 relative z-10">
+      <div className="text-[10px] font-bold tracking-widest uppercase text-white/60 mt-0.5 relative z-10">
         {stat.label}
       </div>
     </motion.div>
@@ -160,7 +160,6 @@ function StatCard({ stat, index }: { stat: StatItem; index: number }) {
 
 /* ─── HERO ────────────────────────────────────────────────────────────────── */
 const Hero1: React.FC = () => {
-  const [isDesktop, setIsDesktop] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
 
   // Parallax mouse tracking
@@ -183,13 +182,6 @@ const Hero1: React.FC = () => {
   );
 
   useEffect(() => {
-    const handleResize = () => setIsDesktop(window.innerWidth >= 768);
-    handleResize();
-    window.addEventListener("resize", handleResize);
-    return () => window.removeEventListener("resize", handleResize);
-  }, []);
-
-  useEffect(() => {
     const el = containerRef.current;
     if (!el) return;
     el.addEventListener("mousemove", handleMouseMove as EventListener);
@@ -203,23 +195,21 @@ const Hero1: React.FC = () => {
         ref={containerRef}
         className="relative w-full h-screen overflow-hidden hidden md:block"
       >
-        {/* ── Background image with parallax ── */}
-        {isDesktop && (
-          <motion.div
-            className="absolute inset-[-3%] z-10"
-            style={{ x, y, scale: 1.06 }}
-          >
-            <Image
-              src="/images/hero-ai.png"
-              alt="AI Technology Hero"
-              fill
-              priority
-              sizes="100vw"
-              quality={90}
-              className="object-cover object-[85%_15%]"
-            />
-          </motion.div>
-        )}
+        {/* ── Background image with parallax (SSR-rendered for fast LCP discovery) ── */}
+        <motion.div
+          className="absolute inset-[-3%] z-10"
+          style={{ x, y, scale: 1.06 }}
+        >
+          <Image
+            src="/images/hero-ai.png"
+            alt="Modern commercial gas station canopy and petroleum fueling forecourt engineered by The APEC Group"
+            fill
+            priority
+            sizes="(min-width: 768px) 100vw, 1px"
+            quality={90}
+            className="object-cover object-[85%_15%]"
+          />
+        </motion.div>
 
         {/* ── Cinematic gradient layers ── */}
         <div
@@ -278,7 +268,7 @@ const Hero1: React.FC = () => {
             </span>
           </motion.div>
 
-          {/* Headline */}
+          {/* Headline (Strict single H1 for the page) */}
           <motion.h1
             initial={{ opacity: 0, y: 32 }}
             animate={{ opacity: 1, y: 0 }}
@@ -455,13 +445,13 @@ const Hero1: React.FC = () => {
               animate={{ boxShadow: ["0 0 0 0 rgba(198,41,49,0.5)", "0 0 0 6px rgba(198,41,49,0)", "0 0 0 0 rgba(198,41,49,0)"] }}
               transition={{ duration: 2, repeat: Infinity, ease: "easeOut" }}
             />
-            <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-white/40">
+            <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-white/60">
               Since 1989 · APEC Group
             </span>
           </motion.div>
 
-          {/* Headline */}
-          <motion.h1
+          {/* Headline (H2 in mobile view to preserve strict single H1 in DOM) */}
+          <motion.h2
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -480,7 +470,7 @@ const Hero1: React.FC = () => {
             </span>
             <br />
             for Petroleum Equipment.
-          </motion.h1>
+          </motion.h2>
 
           {/* Body */}
           <motion.p
@@ -488,7 +478,7 @@ const Hero1: React.FC = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-            className="text-white/50 text-sm leading-relaxed mb-8"
+            className="text-white/70 text-sm leading-relaxed mb-8"
           >
             Protecting your business, customers, and future since 1989 — construction,
             compliance, financing, and electrical, all under one trusted
@@ -523,7 +513,7 @@ const Hero1: React.FC = () => {
             </Link>
             <Link
               href="/services"
-              className="inline-flex items-center justify-center gap-2 border border-white/10 text-white/60 hover:text-white hover:border-white/25 text-sm font-semibold tracking-wide px-7 py-4 rounded-full transition-all duration-300"
+              className="inline-flex items-center justify-center gap-2 border border-white/15 text-white/75 hover:text-white hover:border-white/35 text-sm font-semibold tracking-wide px-7 py-4 rounded-full transition-all duration-300"
             >
               Explore Services
               <ArrowUpRight className="w-3.5 h-3.5" />
@@ -536,7 +526,7 @@ const Hero1: React.FC = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7, delay: 0.4, ease: [0.22, 1, 0.36, 1] }}
-            className="grid grid-cols-3 gap-3 border-t border-white/6 pt-8"
+            className="grid grid-cols-3 gap-3 border-t border-white/10 pt-8"
           >
             {stats.map((stat) => (
               <div
@@ -552,7 +542,7 @@ const Hero1: React.FC = () => {
                 <div className="text-2xl font-black text-white tracking-tight">
                   {stat.value}
                 </div>
-                <div className="text-[9px] font-bold tracking-widest uppercase text-white/30 mt-0.5">
+                <div className="text-[9px] font-bold tracking-widest uppercase text-white/60 mt-0.5">
                   {stat.label}
                 </div>
               </div>

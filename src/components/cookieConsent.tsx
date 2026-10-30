@@ -51,23 +51,29 @@ export default function CookieConsent() {
       )}
 
       {showBanner && (
-        <div className="fixed bottom-0 left-0 right-0 z-9999 bg-[#0a0a0a] text-white p-4 sm:p-6 shadow-[0_-10px_40px_rgba(0,0,0,0.5)] border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-6">
-          <div className="text-sm text-white/70 max-w-4xl leading-relaxed">
-            We use cookies and third-party tracking technologies (such as Google Analytics and Vercel Analytics) to improve your browsing experience and analyze site traffic. By clicking &quot;Accept&quot;, you consent to our use of cookies as described in our{" "}
+        <div
+          role="region"
+          aria-label="Cookie consent"
+          className="fixed bottom-0 left-0 right-0 z-9999 bg-[#0a0a0a] text-white p-4 sm:p-6 shadow-[0_-10px_40px_rgba(0,0,0,0.5)] border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-6"
+        >
+          <div className="text-sm text-white/80 max-w-4xl leading-relaxed">
+            We use cookies and third-party tracking technologies (such as Google Analytics and Vercel Analytics) to improve your browsing experience and analyze site traffic. By clicking &quot;Accept Cookies&quot;, you consent to our use of cookies as described in our{" "}
             <Link href="/privacy-policy" className="text-white font-medium underline hover:text-[#c62931] transition-colors">
               Privacy Policy
             </Link>.
           </div>
           <div className="flex items-center gap-3 shrink-0 w-full sm:w-auto">
             <button
+              type="button"
               onClick={declineCookies}
-              className="flex-1 sm:flex-none px-5 py-2.5 text-sm font-medium text-white/70 hover:text-white border border-white/20 hover:border-white/40 rounded-lg transition-all"
+              className="flex-1 sm:flex-none px-5 py-2.5 text-sm font-medium text-white/80 hover:text-white border border-white/25 hover:border-white/50 rounded-lg transition-all focus-visible:ring-2 focus-visible:ring-white"
             >
               Decline
             </button>
             <button
+              type="button"
               onClick={acceptCookies}
-              className="flex-1 sm:flex-none px-5 py-2.5 text-sm font-medium text-white bg-[#c62931] hover:bg-[#a8232a] rounded-lg transition-all shadow-[0_4px_14px_0_rgba(198,41,49,0.39)]"
+              className="flex-1 sm:flex-none px-5 py-2.5 text-sm font-medium text-white bg-[#c62931] hover:bg-[#a8232a] rounded-lg transition-all shadow-[0_4px_14px_0_rgba(198,41,49,0.39)] focus-visible:ring-2 focus-visible:ring-white"
             >
               Accept Cookies
             </button>
