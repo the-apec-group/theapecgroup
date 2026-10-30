@@ -21,13 +21,25 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "One Stop Shop Petroleum Equipment | The APEC Group",
-    description: "Atlanta's trusted one stop shop for petroleum equipment since 1989 — fuel tanks, pumps, compliance, and gas station construction. Also serving Houston, TX.",
+    description:
+      "Atlanta's trusted one stop shop for petroleum equipment since 1989 — fuel tanks, pumps, compliance, and gas station construction. Also serving Houston, TX.",
+    url: "https://www.theapecgroup.com/",
     type: "website",
+    images: [
+      {
+        url: "https://www.theapecgroup.com/images/apec-og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "The APEC Group — One Stop Shop Petroleum Equipment",
+      },
+    ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "One Stop Shop Petroleum Equipment | Atlanta, GA",
-    description: "The APEC Group is Atlanta's one stop shop for petroleum equipment — fuel tanks, pumps, compliance, and gas station construction. Also serving Houston, TX.",
+    description:
+      "The APEC Group is Atlanta's one stop shop for petroleum equipment — fuel tanks, pumps, compliance, and gas station construction. Also serving Houston, TX.",
+    images: ["https://www.theapecgroup.com/images/apec-og-image.png"],
   },
 };
 

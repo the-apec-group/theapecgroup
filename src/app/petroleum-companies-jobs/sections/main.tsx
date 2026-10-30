@@ -42,7 +42,7 @@ const MainCareers: React.FC = () => (
         <motion.div {...fadeUp(0)} className="mb-14">
           <div className="flex items-center gap-2 mb-5">
             <span className="w-2 h-2 rounded-full bg-[#c62931]" />
-            <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/60">
+            <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/80">
               Get Started
             </span>
           </div>
@@ -67,7 +67,7 @@ const MainCareers: React.FC = () => (
 
               {/* Step number */}
               <span
-                className="text-6xl font-black text-[#111]/6 leading-none mb-4 select-none"
+                className="text-6xl font-black text-[#111]/10 leading-none mb-4 select-none"
                 style={{ fontFamily: "'Georgia', serif" }}
               >
                 0{i + 1}
@@ -79,16 +79,16 @@ const MainCareers: React.FC = () => (
               >
                 {step.title}
               </h3>
-              <p className="text-sm text-[#111]/50 leading-relaxed flex-1">
+              <p className="text-sm text-[#111]/65 leading-relaxed flex-1">
                 {step.description}
               </p>
 
               <div className="mt-5 h-px bg-[#111]/[0.07]" />
-              <div className="mt-4 flex items-center gap-2 text-[#111]/20 group-hover:text-[#c62931] transition-colors duration-300">
+              <div className="mt-4 flex items-center gap-2 text-[#111]/50 group-hover:text-[#c62931] transition-colors duration-300">
                 <span className="text-xs font-bold tracking-widest uppercase">
                   Step {i + 1}
                 </span>
-                <ArrowUpRight className="w-3.5 h-3.5" />
+                <ArrowUpRight className="w-3.5 h-3.5" aria-hidden="true" />
               </div>
             </motion.div>
           ))}
@@ -110,7 +110,7 @@ const MainCareers: React.FC = () => (
         <motion.div {...fadeUp(0)} className="mb-14">
           <div className="flex items-center gap-2 mb-5">
             <span className="w-2 h-2 rounded-full bg-[#c62931]" />
-            <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/60">
+            <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/80">
               Open Positions
             </span>
           </div>
@@ -121,7 +121,7 @@ const MainCareers: React.FC = () => (
             >
               Now <span className="text-[#c62931]">Hiring.</span>
             </h2>
-            <p className="text-[#111]/40 text-base max-w-md leading-relaxed lg:text-right">
+            <p className="text-[#111]/60 text-base max-w-md leading-relaxed lg:text-right">
               We&apos;re actively hiring for roles in operations, compliance,
               and delivery — with immediate openings.
             </p>
@@ -130,7 +130,8 @@ const MainCareers: React.FC = () => (
         </motion.div>
 
         {/* Job card */}
-        <motion.div
+        <motion.a
+          href="#CareersContactForm"
           {...fadeUp(0.1)}
           className="group relative flex flex-col sm:flex-row sm:items-center justify-between gap-6 border border-[#111]/8 hover:border-[#c62931]/60 bg-white rounded-2xl px-8 py-7 transition-all duration-500 hover:shadow-2xl overflow-hidden"
         >
@@ -144,32 +145,32 @@ const MainCareers: React.FC = () => (
             >
               Service Technician
             </h3>
-            <p className="text-sm text-[#111]/50 leading-relaxed max-w-2xl">
+            <p className="text-sm text-[#111]/65 leading-relaxed max-w-2xl">
               Looking for an experienced technician with expertise in POS
               systems and fuel dispensers. Past certifications and at least two
               years of experience required. Must be willing to work long hours
               and be on-call on weekends.
             </p>
             <div className="flex flex-wrap items-center gap-4 mt-4">
-              <span className="flex items-center gap-1.5 text-xs font-semibold text-[#111]/50">
-                <MapPin className="w-3.5 h-3.5 text-[#c62931]" /> Atlanta, GA
+              <span className="flex items-center gap-1.5 text-xs font-semibold text-[#111]/65">
+                <MapPin className="w-3.5 h-3.5 text-[#c62931]" aria-hidden="true" /> Atlanta, GA
               </span>
               <span className="w-1 h-1 rounded-full bg-[#111]/20" />
-              <span className="flex items-center gap-1.5 text-xs font-semibold text-[#111]/50">
-                <Briefcase className="w-3.5 h-3.5 text-[#c62931]" /> Full-Time
+              <span className="flex items-center gap-1.5 text-xs font-semibold text-[#111]/65">
+                <Briefcase className="w-3.5 h-3.5 text-[#c62931]" aria-hidden="true" /> Full-Time
               </span>
             </div>
           </div>
 
-          <div className="shrink-0 flex items-center gap-2 text-[#111]/25 group-hover:text-[#c62931] transition-colors duration-300">
+          <div className="shrink-0 flex items-center gap-2 text-[#111]/60 group-hover:text-[#c62931] transition-colors duration-300">
             <span className="text-xs font-bold tracking-widest uppercase">
               Apply Now
             </span>
             <span className="flex items-center justify-center w-7 h-7 rounded-full border border-current group-hover:bg-[#c62931] group-hover:border-[#c62931] transition-all duration-300">
-              <ArrowUpRight className="w-3.5 h-3.5 group-hover:text-white transition-colors duration-300" />
+              <ArrowUpRight className="w-3.5 h-3.5 group-hover:text-white transition-colors duration-300" aria-hidden="true" />
             </span>
           </div>
-        </motion.div>
+        </motion.a>
       </div>
 
       <div className="absolute bottom-0 left-0 right-0 h-px bg-linear-to-r from-transparent via-[#111]/10 to-transparent" />
@@ -191,7 +192,7 @@ const MainCareers: React.FC = () => (
         <motion.div {...fadeUp(0)} className="text-center mb-12">
           <div className="flex items-center justify-center gap-2 mb-5">
             <span className="w-2 h-2 rounded-full bg-[#c62931]" />
-            <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/60">
+            <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/80">
               Join the Team
             </span>
           </div>
@@ -206,7 +207,7 @@ const MainCareers: React.FC = () => (
         <motion.div
           {...fadeUp(0.1)}
           className="border border-[#111]/8 bg-white rounded-3xl p-8 md:p-12 shadow-xl"
-          id="FinancingContactForm"
+          id="CareersContactForm"
         >
           <CareersForm />
         </motion.div>

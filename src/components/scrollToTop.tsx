@@ -15,7 +15,7 @@ const ScrollToTopButton = () => {
       }
     };
 
-    window.addEventListener('scroll', handleScroll);
+    window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
@@ -30,10 +30,12 @@ const ScrollToTopButton = () => {
   return (
     isVisible && (
       <button
+        type="button"
         onClick={scrollToTop}
-        className='fixed bottom-3 right-3 bg-[#c62931] text-white text-2xl rounded-full p-3 shadow-lg hover:bg-red-600 focus:outline-hidden transition-all duration-200 z-40'
+        aria-label="Scroll to top"
+        className="fixed bottom-3 right-3 bg-[#c62931] text-white text-2xl rounded-full w-12 h-12 flex items-center justify-center shadow-lg hover:bg-red-600 focus:outline-hidden focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0a0a0a] transition-all duration-200 z-40"
       >
-        ↑
+        <span aria-hidden="true">↑</span>
       </button>
     )
   );

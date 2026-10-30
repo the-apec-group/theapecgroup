@@ -3,7 +3,7 @@ import Link from 'next/link';
 
 const Main = () => {
   return (
-    <div className='px-4 sm:px-12 md:px-20 max-w-7xl mx-auto mb-20'>
+    <article className='px-4 sm:px-12 md:px-20 max-w-7xl mx-auto mb-20'>
       <div className='mt-28 sm:mt-32 lg:mt-24 xl:mt-28 2xl:mt-32 items-end flex underline'>
         <Link
           href="/blogs"
@@ -14,7 +14,7 @@ const Main = () => {
       </div>
       <Image
         src="/blogImages/blogThumbnails/blog7.webp"
-        alt="Blog Image"
+        alt="Smart IoT sensors, automated tank gauges, and modern petroleum dispensing equipment"
         width={1024}
         height={500}
         className='w-full object-center rounded-lg mb-6 2xl:h-172 mt-4'
@@ -41,9 +41,9 @@ const Main = () => {
         {/* END -INTRO */}
 
         {/* GROUP 1 */}
-        <p className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-12'>
+        <h2 className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-12'>
           Smart Sensors and IoT Integration
-        </p>
+        </h2>
         <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-3'>
           The advent of smart sensors and Internet of Things (IoT) technology has revolutionized how petroleum equipment operates and is monitored. Modern sensors are now capable of providing real-time data on equipment performance, environmental conditions, and safety metrics. Companies like Schlumberger and Halliburton are leading the charge with advanced sensor technologies that can predict equipment failures before they occur, reducing downtime and maintenance costs.
         </p>
@@ -53,21 +53,21 @@ const Main = () => {
         {/* END - GROUP 1 */}
 
         {/* GROUP 2 */}
-        <p className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-12'>
+        <h2 className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-12'>
           Automation and Robotics
-        </p>
+        </h2>
         <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-3'>
           Automation and robotics are playing an increasingly significant role in the petroleum industry. From drilling operations to pipeline inspections, robots and automated systems are enhancing precision and efficiency. For example, robotic drilling systems are capable of performing complex tasks with minimal human intervention, leading to faster and more accurate drilling processes.
         </p>
         <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-3'>
-          Companies like <span className='text-[#c62931]'>The APEC Group</span> is at the forefront of developing autonomous systems that can operate in hazardous environments, reducing the risk to human workers. Automated equipment also contributes to more consistent and reliable operations, minimizing human error and maximizing productivity.
+          Companies like <span className='text-[#c62931]'>The APEC Group</span> are at the forefront of deploying automated tank gauging and continuous leak detection systems that operate in hazardous environments, reducing the risk to human workers. Automated equipment also contributes to more consistent and reliable operations, minimizing human error and maximizing productivity.
         </p>
         {/* END - GROUP 2 */}
 
         {/* GROUP 3 */}
-        <p className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-12'>
+        <h2 className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-12'>
           Advanced Drilling Technologies
-        </p>
+        </h2>
         <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-3'>
           Innovations in drilling technologies are transforming how we extract resources from the earth. Directional drilling, for instance, allows for the precise targeting of oil and gas reserves, minimizing the environmental impact of drilling operations. Horizontal drilling, another advancement, enables the extraction of resources from previously unreachable areas, increasing the efficiency of resource recovery.
         </p>
@@ -77,9 +77,9 @@ const Main = () => {
         {/* END - GROUP 3 */}
 
         {/* GROUP 4 */}
-        <p className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-12'>
+        <h2 className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-12'>
           Sustainable and Eco-Friendly Solutions
-        </p>
+        </h2>
         <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-3'>
           As environmental concerns become more pressing, the petroleum industry is investing in sustainable and eco-friendly solutions. Innovations such as carbon capture and storage (CCS) technologies are being developed to mitigate the environmental impact of fossil fuel extraction and consumption.
         </p>
@@ -89,9 +89,9 @@ const Main = () => {
         {/* END - GROUP 4 */}
 
         {/* GROUP 5 */}
-        <p className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-12'>
+        <h2 className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-12'>
           Enhanced Safety Features
-        </p>
+        </h2>
         <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-3'>
           Safety remains a top priority in the petroleum industry, and innovations are continually being developed to address safety concerns. Advanced safety equipment, including explosion-proof materials and automated shut-off systems, are designed to prevent accidents and protect workers.
         </p>
@@ -101,21 +101,21 @@ const Main = () => {
         {/* END - GROUP 5 */}
 
         {/* GROUP 6 */}
-        <p className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-12'>
+        <h2 className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-12'>
           Data Analytics and Artificial Intelligence (AI)
-        </p>
+        </h2>
         <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-3'>
           The use of data analytics and artificial intelligence (AI) is revolutionizing how petroleum companies analyze and utilize operational data. AI algorithms can process vast amounts of data to identify patterns, optimize operations, and make informed decisions.
         </p>
-        <p className='ext-gray-800 lg:text-lg whitespace-pre-line mt-3'>
+        <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-3'>
           Top companies are leveraging AI to enhance exploration and production processes. Predictive analytics, powered by AI, allows companies to anticipate equipment failures, optimize resource allocation, and improve overall operational efficiency. This data-driven approach is transforming decision-making and driving innovation in the industry.
         </p>
         {/* END - GROUP 6 */}
 
         {/* CONCLUSION */}
-        <p className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-12'>
+        <h2 className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-12'>
           Conclusion
-        </p>
+        </h2>
         <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-3'>
           The petroleum industry is experiencing a wave of innovation driven by advancements in technology and a growing focus on sustainability. From smart sensors and automation to eco-friendly solutions and AI-driven analytics, leading companies are reshaping the future of petroleum products. As these technologies continue to evolve, they promise to enhance efficiency, safety, and environmental stewardship in the industry.
         </p>
@@ -124,7 +124,7 @@ const Main = () => {
         </p>
         {/* END - CONCLUSION */}
       </div>
-    </div>
+    </article>
   );
 };
 

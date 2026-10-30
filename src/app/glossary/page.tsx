@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import GlossarySchema from "@/components/schema/GlossarySchema";
+import BreadcrumbSchema from "@/components/schema/BreadcrumbSchema";
 import GlossaryClient from "./GlossaryClient";
 import CTA from "@/components/cta";
 
@@ -20,6 +21,9 @@ export const metadata: Metadata = {
     images: [
       {
         url: "https://www.theapecgroup.com/images/apec-og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "The APEC Group — Petroleum Equipment & Compliance Glossary",
       },
     ],
   },
@@ -28,6 +32,7 @@ export const metadata: Metadata = {
     title: "Petroleum Equipment & Compliance Glossary | The APEC Group",
     description:
       "Direct technical definitions for commercial fuel storage, dispensing infrastructure, and EPA/TCEQ/Georgia EPD regulatory codes.",
+    images: ["https://www.theapecgroup.com/images/apec-og-image.png"],
   },
 };
 
@@ -35,6 +40,12 @@ export default function GlossaryPage() {
   return (
     <>
       <GlossarySchema />
+      <BreadcrumbSchema
+        items={[
+          { name: "Home", url: "https://www.theapecgroup.com/" },
+          { name: "Glossary", url: "https://www.theapecgroup.com/glossary" },
+        ]}
+      />
       <main className="w-full bg-[#f7f5f2] min-h-screen">
         {/* Hero Section */}
         <section className="relative bg-[#0a0a0a] text-white pt-36 pb-20 overflow-hidden">
@@ -74,7 +85,7 @@ export default function GlossaryPage() {
               </h1>
 
               {/* Lead Paragraph / Subtext */}
-              <p className="text-white/60 text-base sm:text-lg leading-relaxed max-w-2xl">
+              <p className="text-white/75 text-base sm:text-lg leading-relaxed max-w-2xl">
                 The definitive technical index of fuel storage terminology (UST vs. AST, UL 142 vs. UL 2085, Fireguard® vs. Flameshield®), automatic tank gauge monitoring, and environmental compliance frameworks across EPA, Georgia EPD, and Texas TCEQ.
               </p>
             </div>

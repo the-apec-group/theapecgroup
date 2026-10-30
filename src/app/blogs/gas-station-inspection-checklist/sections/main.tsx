@@ -3,7 +3,7 @@ import Link from 'next/link';
 
 const Main = () => {
   return (
-    <div className='px-4 sm:px-12 md:px-20 max-w-7xl mx-auto mb-20'>
+    <article className='px-4 sm:px-12 md:px-20 max-w-7xl mx-auto mb-20'>
       <div className='mt-28 sm:mt-32 lg:mt-24 xl:mt-28 2xl:mt-32 items-end flex underline'>
         <Link
           href="/blogs"
@@ -14,7 +14,7 @@ const Main = () => {
       </div>
       <Image
         src="/blogImages/blogThumbnails/blog8.webp"
-        alt="Blog Image"
+        alt="Certified technician performing a comprehensive gas station safety and compliance inspection"
         width={1024}
         height={500}
         className='w-full object-center rounded-lg mb-6 2xl:h-172 mt-4'
@@ -42,116 +42,114 @@ const Main = () => {
           </p>
 
           <p className='text-gray-800 lg:text-lg whitespace-pre-line'>
-            The professional technician must inspect gas station regulations and safety compliances.
-            <span className='text-[#c62931]'>The gas station</span> inspection checklists ensure that the fuels
-            are handled safely and wastes are disposed of properly. Additionally, Regular inspection is necessary for
-            <span className='text-[#c62931]'>environmental compliance</span>.This guide will explore the inspection checklist
-            and why it is necessary for gas stations.
+            A licensed technician must inspect gas station regulations and safety compliance systems.{" "}
+            <span className='text-[#c62931]'>The gas station</span> inspection checklist ensures that fuels
+            are handled safely and hazardous wastes are disposed of properly. Additionally, regular inspection is necessary for{" "}
+            <Link href="/services/environmental-compliance-solutions" className='text-[#c62931] hover:underline'>environmental compliance</Link>. This guide explores the core inspection checklist items
+            and why they are essential for every retail fueling facility.
           </p>
         </div>
         {/* END - INTRO */}
 
         {/* GROUP 1 */}
-        <p className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-12'>
-          What is included in the gas station inspection checklist?
-        </p>
+        <h2 className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-12'>
+          What Is Included in the Gas Station Inspection Checklist?
+        </h2>
         <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-3'>
           The fuel station checklist allows inspectors to thoroughly inspect the following essential elements to
-          ensure safety compliance and regulations. The checklist may vary depending on the policies of a specific
-          area, but the objective is the same.
+          ensure safety compliance and regulatory conformance across EPA, Georgia EPD, and Texas TCEQ standards.
         </p>
 
-        <p className='text-4xl lg:text-5xl font-semibold whitespace-pre-line mt-12'>
-          Fuel dispensers & Underground Tanks
-        </p>
+        <h3 className='text-3xl lg:text-4xl font-semibold whitespace-pre-line mt-10'>
+          1. Fuel Dispensers &amp; Underground Storage Tanks (USTs)
+        </h3>
         <Image
           src="/blogImages/Blog_8_Img_1.webp"
-          alt="Fuel pump system illustration"
+          alt="Inspection of fuel dispensers, hoses, breakaways, and underground storage tank sumps"
           width={1024}
           height={500}
           className='rounded-lg shadow-sm w-full h-auto my-3'
         />
         <p className='text-gray-800 lg:text-lg whitespace-pre-line'>
-          The primary item on the checklist is thoroughly examining the leakage or damage in the oil storage tanks
-          and dispensers. The area near the tanks is clear and safe, with no smoking or flames. Adding a smoking-restricting
-          signboard reduces the risk associated with the fuel. The fuel dispenser display works well, and all its parts,
-          like nozzles and hoses, function properly.
+          The primary item on the checklist is thoroughly examining fuel storage tanks, spill buckets, containment sumps,
+          and dispensers for any signs of leakage or wear. Verify that the forecourt area near tank fill ports is clear and safe,
+          with no smoking or open flames. Confirm that the fuel dispenser displays, shear valves, breakaways, nozzles, and hoses
+          function properly without weeping or cracking.
         </p>
 
-        <p className='text-4xl lg:text-5xl font-semibold whitespace-pre-line mt-12'>
-          Fire Safety Equipment
-        </p>
+        <h3 className='text-3xl lg:text-4xl font-semibold whitespace-pre-line mt-10'>
+          2. Fire Safety &amp; Emergency Shutdown Equipment
+        </h3>
 
         <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-3'>
-          Inspect the fire safety measures to ensure compliance with standard regulations or policies. Ensure all the
-          fire extinguishers and other emergency equipment are working well or charged and of good quality. Ensure
-          the first aid kit and fire <span className='text-[#c62931]'>safety equipment</span> are ready for rapid action.
+          Inspect fire suppression and emergency shutdown (ESD) measures to ensure compliance with NFPA 30A and local fire marshal codes.
+          Ensure all Class B/C fire extinguishers and emergency stop buttons are accessible, charged, and within their annual inspection tags,
+          and verify that first aid kits and fire <span className='text-[#c62931]'>safety equipment</span> are ready for rapid action.
         </p>
 
-        <p className='text-4xl lg:text-5xl font-semibold whitespace-pre-line mt-12'>
-          Employees
-        </p>
+        <h3 className='text-3xl lg:text-4xl font-semibold whitespace-pre-line mt-10'>
+          3. Employee Operator Training (Class A, B, and C)
+        </h3>
         <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-3'>
-          Inspect the fire safety measures to ensure compliance with standard regulations or policies. Ensure all the
-          fire extinguishers and other emergency equipment are working well or charged and of good quality. Ensure the
-          first aid kit and fire <span className='text-[#c62931]'>safety equipment</span> are ready for rapid action.
+          Verify that all station personnel have completed mandatory EPA Underground Storage Tank Class A, Class B, and Class C operator training.
+          Employees must know how to respond immediately to overfill alarms, dispenser shear valve trips, fuel spills, and emergency shut-off procedures,
+          with operator certificates maintained on-site for state environmental inspectors.
         </p>
 
-        <p className='text-4xl lg:text-5xl font-semibold whitespace-pre-line mt-12'>
-          Warning Signage
-        </p>
+        <h3 className='text-3xl lg:text-4xl font-semibold whitespace-pre-line mt-10'>
+          4. Warning Signage &amp; Forecourt Placards
+        </h3>
         <Image
           src="/blogImages/Blog_8_Img_2.webp"
-          alt="Fuel pump system illustration"
+          alt="Mandatory hazard warning signage posted at a retail gas station fuel island"
           width={1024}
           height={500}
           className='rounded-lg shadow-sm w-full h-auto my-3'
         />
         <p className='text-gray-800 lg:text-lg whitespace-pre-line'>
-          They ensure that all the warning sign boards are located near the fuel dispensers and tanks to warn people about the hazards. Warning signs include no smoking, no mobile phone, a stop engine, and no naked flame.
+          Ensure that all required hazard warning signboards are clearly visible near fuel dispensers and tank fill areas.
+          Mandatory signage includes &ldquo;No Smoking,&rdquo; &ldquo;Stop Engine While Fueling,&rdquo; &ldquo;Do Not Fill Unapproved Containers,&rdquo; and static electricity discharge warnings.
         </p>
 
-        <p className='text-4xl lg:text-5xl font-semibold whitespace-pre-line mt-12'>
-          Spill kits
-        </p>
+        <h3 className='text-3xl lg:text-4xl font-semibold whitespace-pre-line mt-10'>
+          5. Spill Kits &amp; Containment Buckets
+        </h3>
         <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-3'>
-          Examine the availability of spill-prevention measures in gas stations. Spill kits must contain <span className='text-[#c62931]'>PPE</span>, oil, fuel cleaning supplies, and sorbents. Spill buckets are also placed to prevent spills.
+          Examine the availability and condition of spill-prevention equipment across the forecourt. Spill kits must contain personal protective equipment (<span className='text-[#c62931]'>PPE</span>), hydrocarbon-absorbent pads, socks, and disposal bags. Verify that UST spill buckets are clean, dry, and free of debris or standing water.
         </p>
 
-        <p className='text-4xl lg:text-5xl font-semibold whitespace-pre-line mt-12'>
-          Electrical systems
-        </p>
+        <h3 className='text-3xl lg:text-4xl font-semibold whitespace-pre-line mt-10'>
+          6. Electrical Systems &amp; Hazardous Location Wiring
+        </h3>
         <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-3'>
-          The electrical system must be integrated into gas stations, power dispensers, flashes of lightning, and other systems. Ensure that the connection of electrical systems is grounding and bonding properly to protect against the hazard of static electricity fires at gas stations.
+          Inspect Class 1 Division 1 electrical conduits, junction boxes, and potting seals powering dispensers, submersible turbine pumps (STPs), and canopy lighting. Ensure that all electrical systems are properly grounded and bonded to prevent static electricity ignition hazards.
         </p>
 
-        <p className='text-4xl lg:text-5xl font-semibold whitespace-pre-line mt-12'>
-          Lightning Standard
-        </p>
+        <h3 className='text-3xl lg:text-4xl font-semibold whitespace-pre-line mt-10'>
+          7. Canopy &amp; Forecourt Lighting Standards
+        </h3>
         <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-3'>
-          Check that the gas station’s lighting system follows the rules and regulations. Proper lighting is necessary for restrooms, hallways, service areas, and parking areas.
+          Check that the gas station’s canopy LED fixtures, perimeter pole lights, and building illumination operate at full output. Proper illumination across fueling islands, walkways, restrooms, and parking areas is essential for customer safety and nighttime security.
         </p>
 
-        <p className='text-4xl lg:text-5xl font-semibold whitespace-pre-line mt-12'>
-          Convenience Store
-        </p>
+        <h3 className='text-3xl lg:text-4xl font-semibold whitespace-pre-line mt-10'>
+          8. Convenience Store &amp; Back-Office Compliance
+        </h3>
         <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-3'>
-          A convenience store is also part of a gas station, so its safety is a gas station safety. Ensure the convenience store’s lighting, electric system, etc, are properly safe. The products used in this store are of good quality. The shelves and other systems are working well.
+          Inspect the convenience store interior, Automatic Tank Gauge (ATG) console paper and alarm logs, electrical panels, and emergency exit pathways to ensure unobstructed egress and up-to-date monthly walk-through inspection records.
         </p>
         {/* END - GROUP 1 */}
 
         {/* CONCLUSION */}
-        <p className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-12'>
+        <h2 className='text-4xl lg:text-5xl font-semibold text-[#c62931] whitespace-pre-line mt-12'>
           Conclusion
-        </p>
+        </h2>
         <p className='text-gray-800 lg:text-lg whitespace-pre-line mt-3'>
-          These are gas station safety measures that effectively reduce fire-associated risks. The checklist ensures that all inspections are according to the regulations and performed with a keen eye. It assures that inspectors are performing their duties well. Only a professional inspector or technician can conduct thorough inspections for safety assurance.
+          Routine gas station inspections protect your customers, staff, and underground assets from environmental and fire hazards. Partnering with a licensed petroleum contractor like The APEC Group ensures your facility passes every annual and triennial regulatory inspection with confidence.
         </p>
         {/* END - CONCLUSION */}
-
-        {/* END - TOP 10 BIGGEST OIL AND GAS EQUIPMENT AND SERVICES */}
       </div>
-    </div>
+    </article>
   );
 };
 

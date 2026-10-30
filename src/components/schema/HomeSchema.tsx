@@ -57,6 +57,18 @@ export default function HomeSchema() {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "WebSite",
+        "@id": "https://www.theapecgroup.com/#website",
+        "url": "https://www.theapecgroup.com/",
+        "name": "The APEC Group",
+        "alternateName": "Atlanta Petroleum Equipment Company Inc.",
+        "description": "One-stop-shop for all petroleum needs — fuels, tanks, pumps, compliance, and emergency services across Georgia, Texas, and the Southeast.",
+        "publisher": {
+          "@id": "https://www.theapecgroup.com/#localbusiness-tucker"
+        },
+        "inLanguage": "en-US"
+      },
+      {
         "@type": ["LocalBusiness", "GeneralContractor", "ProfessionalService"],
         "@id": "https://www.theapecgroup.com/#localbusiness-tucker",
         "name": "The APEC Group - Atlanta Headquarters",

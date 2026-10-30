@@ -1,11 +1,52 @@
+import type { Metadata } from "next";
+import BreadcrumbSchema from "@/components/schema/BreadcrumbSchema";
+
+export const metadata: Metadata = {
+  title: "Accessibility Statement | The APEC Group",
+  description:
+    "Read The APEC Group's Accessibility Statement and commitment to WCAG 2.1/2.2 Level AA digital accessibility standards.",
+  robots: "index, follow",
+  alternates: {
+    canonical: "https://www.theapecgroup.com/accessibility",
+  },
+  openGraph: {
+    title: "Accessibility Statement | The APEC Group",
+    description:
+      "Read The APEC Group's Accessibility Statement and commitment to WCAG 2.1/2.2 Level AA digital accessibility standards.",
+    url: "https://www.theapecgroup.com/accessibility",
+    type: "website",
+    images: [
+      {
+        url: "/images/apec-og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "The APEC Group Accessibility Statement",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Accessibility Statement | The APEC Group",
+    description:
+      "Read The APEC Group's Accessibility Statement and commitment to WCAG 2.1/2.2 Level AA digital accessibility standards.",
+    images: ["/images/apec-og-image.png"],
+  },
+};
 
 export default function AccessibilityStatement() {
   return (
     <div className="flex flex-col">
+      <BreadcrumbSchema
+        id="accessibility-breadcrumb-schema"
+        items={[
+          { name: "Home", url: "/" },
+          { name: "Accessibility Statement", url: "/accessibility" },
+        ]}
+      />
       <main className="max-w-4xl mx-auto px-6 py-24 md:py-32">
         <div className="prose prose-lg max-w-none text-[#111]">
           <h1 className="text-4xl font-bold mb-4 text-[#c62931]">Accessibility Statement</h1>
-          <p className="text-gray-500 mb-12">Last Updated: {new Date().toLocaleDateString()}</p>
+          <p className="text-gray-500 mb-12">Last Updated: October 30, 2026</p>
 
           <h2 className="text-2xl font-bold mt-8 mb-4">Our Commitment</h2>
           <p className="mb-6 leading-relaxed text-gray-700">
@@ -14,7 +55,7 @@ export default function AccessibilityStatement() {
 
           <h2 className="text-2xl font-bold mt-8 mb-4">Conformance Status</h2>
           <p className="mb-6 leading-relaxed text-gray-700">
-            The Web Content Accessibility Guidelines (WCAG) defines requirements for designers and developers to improve accessibility for people with disabilities. It defines three levels of conformance: Level A, Level AA, and Level AAA. The APEC Group website aims to be conformant with WCAG 2.1 level AA.
+            The Web Content Accessibility Guidelines (WCAG) defines requirements for designers and developers to improve accessibility for people with disabilities. It defines three levels of conformance: Level A, Level AA, and Level AAA. The APEC Group website aims to be conformant with WCAG 2.1/2.2 Level AA.
           </p>
 
           <h2 className="text-2xl font-bold mt-8 mb-4">Feedback</h2>

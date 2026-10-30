@@ -10,11 +10,8 @@ import {
   CheckCircle2,
   Clock,
   ArrowUpRight,
-  Wrench,
   Building2,
   ExternalLink,
-  Flame,
-  FileText,
 } from "lucide-react";
 import AtlantaLocationSchema from "@/components/schema/AtlantaLocationSchema";
 import Accordion from "@/components/accordion";
@@ -37,12 +34,21 @@ export const metadata: Metadata = {
       "Licensed Georgia petroleum contractor. Turnkey fueling station builds, Georgia EPD UST compliance testing, UL 2085/142 fuel tanks, and 24/7 emergency forecourt repairs.",
     type: "website",
     url: "https://www.theapecgroup.com/locations/atlanta-ga",
+    images: [
+      {
+        url: "https://www.theapecgroup.com/images/apec-og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "The APEC Group — Atlanta & Tucker, GA Petroleum Contractor",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Atlanta Gas Station Contractor & Equipment | The APEC Group",
     description:
       "Corporate headquarters in Tucker, GA. Turnkey petroleum contracting, Georgia EPD testing, and commercial tank installations.",
+    images: ["https://www.theapecgroup.com/images/apec-og-image.png"],
   },
 };
 
@@ -143,15 +149,17 @@ export default function AtlantaLocationPage() {
 
         <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
           {/* Breadcrumb & Eyebrow */}
-          <div className="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase tracking-wider text-white/40 mb-6">
+          <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-xs font-semibold uppercase tracking-wider text-white/60 mb-6">
             <Link href="/" className="hover:text-white transition-colors">
               Home
             </Link>
             <span>/</span>
-            <span>Locations</span>
+            <Link href="/locations" className="hover:text-white transition-colors">
+              Locations
+            </Link>
             <span>/</span>
             <span className="text-[#c62931]">Atlanta, GA</span>
-          </div>
+          </nav>
 
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/6 border border-white/10 text-xs font-bold text-white/80 uppercase tracking-widest mb-6">
             <span className="w-2 h-2 rounded-full bg-[#c62931] animate-pulse" />
@@ -167,7 +175,7 @@ export default function AtlantaLocationPage() {
                 Atlanta Gas Station Construction &amp;{" "}
                 <span className="text-[#c62931]">Petroleum Equipment.</span>
               </h1>
-              <p className="text-white/70 text-base sm:text-lg max-w-2xl leading-relaxed mb-8">
+              <p className="text-white/75 text-base sm:text-lg max-w-2xl leading-relaxed mb-8">
                 Based in Tucker, GA, The APEC Group has served Georgia’s fuel retailers, commercial fleets, and convenience operators since 1989. We deliver turnkey forecourt construction, Georgia EPD Rules 391-3-15 compliance, fuel storage tanks fabricated in partnership with sister company Metal Products USA, and 24/7 emergency dispatch.
               </p>
 
@@ -196,14 +204,14 @@ export default function AtlantaLocationPage() {
                   <Building2 className="w-5 h-5" />
                 </div>
                 <div>
-                  <h3 className="text-sm font-bold uppercase tracking-wider text-white">
+                  <h2 className="text-sm font-bold uppercase tracking-wider text-white">
                     Tucker Corporate Office
-                  </h3>
-                  <p className="text-xs text-white/50">Primary Hub • Georgia Operations</p>
+                  </h2>
+                  <p className="text-xs text-white/60">Primary Hub • Georgia Operations</p>
                 </div>
               </div>
 
-              <div className="space-y-4 text-xs text-white/70">
+              <div className="space-y-4 text-xs text-white/75">
                 <div className="flex items-start gap-3">
                   <MapPin className="w-4 h-4 text-[#c62931] shrink-0 mt-0.5" />
                   <div>
@@ -216,7 +224,7 @@ export default function AtlantaLocationPage() {
                   <Phone className="w-4 h-4 text-[#c62931] shrink-0 mt-0.5" />
                   <div>
                     <p className="font-semibold text-white">(404) 472-9200 / (855) 444-2732</p>
-                    <p className="text-white/40">Direct Corporate &amp; Dispatch Line</p>
+                    <p className="text-white/60">Direct Corporate &amp; Dispatch Line</p>
                   </div>
                 </div>
 
@@ -256,25 +264,25 @@ export default function AtlantaLocationPage() {
               <div className="text-2xl sm:text-3xl font-black text-white" style={{ fontFamily: "'Georgia', serif" }}>
                 35+ Years
               </div>
-              <p className="text-xs text-white/50 mt-1 uppercase tracking-wider">Serving Georgia (1989)</p>
+              <p className="text-xs text-white/65 mt-1 uppercase tracking-wider">Serving Georgia (1989)</p>
             </div>
             <div className="p-4 rounded-xl bg-white/2 border border-white/5">
               <div className="text-2xl sm:text-3xl font-black text-[#c62931]" style={{ fontFamily: "'Georgia', serif" }}>
                 500+ Sites
               </div>
-              <p className="text-xs text-white/50 mt-1 uppercase tracking-wider">Forecourts Built &amp; Upgraded</p>
+              <p className="text-xs text-white/65 mt-1 uppercase tracking-wider">Forecourts Built &amp; Upgraded</p>
             </div>
             <div className="p-4 rounded-xl bg-white/2 border border-white/5">
               <div className="text-2xl sm:text-3xl font-black text-white" style={{ fontFamily: "'Georgia', serif" }}>
                 GA EPD &amp; GTECA
               </div>
-              <p className="text-xs text-white/50 mt-1 uppercase tracking-wider">Certified Compliance Experts</p>
+              <p className="text-xs text-white/65 mt-1 uppercase tracking-wider">Certified Compliance Experts</p>
             </div>
             <div className="p-4 rounded-xl bg-white/2 border border-white/5">
               <div className="text-2xl sm:text-3xl font-black text-[#c62931]" style={{ fontFamily: "'Georgia', serif" }}>
                 24/7 Response
               </div>
-              <p className="text-xs text-white/50 mt-1 uppercase tracking-wider">Regional Tech Mobilization</p>
+              <p className="text-xs text-white/65 mt-1 uppercase tracking-wider">Regional Tech Mobilization</p>
             </div>
           </div>
         </div>
@@ -299,10 +307,10 @@ export default function AtlantaLocationPage() {
                 Georgia EPD Rules 391-3-15 &amp;{" "}
                 <span className="text-[#c62931]">GTECA Standards.</span>
               </h2>
-              <p className="text-[#111]/70 text-base leading-relaxed mb-6">
+              <p className="text-[#111]/75 text-base leading-relaxed mb-6">
                 Underground fuel storage systems in Georgia are governed by the <strong>Georgia Environmental Protection Division (EPD)</strong> under <strong>Rules for Environmental Protection (Chapter 391-3-15)</strong> and federal EPA 40 CFR Part 280 standards.
               </p>
-              <p className="text-[#111]/70 text-base leading-relaxed mb-8">
+              <p className="text-[#111]/75 text-base leading-relaxed mb-8">
                 The APEC Group is an active member of the <strong>Georgia Tank &amp; Environmental Contractors Association (GTECA)</strong>. We provide end-to-end regulatory oversight, taking operators from initial municipal permitting through annual testing, continuous leak detection, and official state record retention.
               </p>
 
@@ -340,7 +348,7 @@ export default function AtlantaLocationPage() {
                 >
                   Commercial Fuel Storage Tanks Fabricated by Metal Products USA
                 </h3>
-                <p className="text-sm text-[#111]/70 leading-relaxed mb-6">
+                <p className="text-sm text-[#111]/75 leading-relaxed mb-6">
                   Custom fuel storage tanks installed by The APEC Group are manufactured in partnership with sister company <strong>Metal Products USA</strong>. We supply and install UL 2085 Fireguard® thermally insulated ASTs, UL 142 Flameshield® double-wall tanks, and UL 1316 fiberglass USTs engineered to withstand corrosive environments while satisfying all Georgia EPD and EPA specifications.
                 </p>
 
@@ -348,7 +356,7 @@ export default function AtlantaLocationPage() {
                   <div className="text-xs font-bold text-[#111] uppercase tracking-wider mb-1">
                     Integrated Supply &amp; Install Chain
                   </div>
-                  <p className="text-xs text-[#111]/60 leading-relaxed">
+                  <p className="text-xs text-[#111]/70 leading-relaxed">
                     Custom fuel storage tanks manufactured by Metal Products USA and installed to EPA / Georgia EPD standards by The APEC Group.
                   </p>
                 </div>
@@ -365,7 +373,7 @@ export default function AtlantaLocationPage() {
                     href="https://www.metalproductsusa.com/"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 text-xs font-semibold text-[#111]/60 hover:text-[#111]"
+                    className="inline-flex items-center gap-2 text-xs font-semibold text-[#111]/70 hover:text-[#111]"
                   >
                     <span>Visit Metal Products USA</span>
                     <ExternalLink className="w-3 h-3" />
@@ -394,7 +402,7 @@ export default function AtlantaLocationPage() {
             >
               Turnkey Petroleum Services in <span className="text-[#c62931]">Georgia.</span>
             </h2>
-            <p className="text-[#111]/50 text-base max-w-md leading-relaxed lg:text-right">
+            <p className="text-[#111]/65 text-base max-w-md leading-relaxed lg:text-right">
               Every phase of commercial fueling infrastructure managed by our certified Atlanta-based teams.
             </p>
           </div>
@@ -444,10 +452,10 @@ export default function AtlantaLocationPage() {
               >
                 <div>
                   <div className="flex items-center justify-between mb-4">
-                    <span className="text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full bg-white border border-[#111]/10 text-[#111]/60">
+                    <span className="text-[10px] font-bold tracking-widest uppercase px-3 py-1 rounded-full bg-white border border-[#111]/10 text-[#111]/70">
                       {service.tag}
                     </span>
-                    <ArrowUpRight className="w-4 h-4 text-[#111]/30 group-hover:text-[#c62931] transition-colors" />
+                    <ArrowUpRight className="w-4 h-4 text-[#111]/40 group-hover:text-[#c62931] transition-colors" />
                   </div>
                   <h3
                     className="text-xl font-bold text-[#111] group-hover:text-[#c62931] mb-2 transition-colors"
@@ -455,7 +463,7 @@ export default function AtlantaLocationPage() {
                   >
                     {service.title}
                   </h3>
-                  <p className="text-sm text-[#111]/60 leading-relaxed mb-6">{service.desc}</p>
+                  <p className="text-sm text-[#111]/70 leading-relaxed mb-6">{service.desc}</p>
                 </div>
                 <Link
                   href={service.link}
@@ -484,12 +492,12 @@ export default function AtlantaLocationPage() {
               >
                 Serving Metro Atlanta &amp; Statewide Georgia.
               </h2>
-              <p className="text-sm text-[#111]/70 leading-relaxed mb-6">
+              <p className="text-sm text-[#111]/75 leading-relaxed mb-6">
                 Our Tucker equipment dispatch hub provides prompt mobilization for planned forecourt construction and same-day emergency repairs across all major Georgia transit corridors (I-85, I-75, I-20, and I-285).
               </p>
               <div className="p-4 rounded-xl bg-white border border-[#111]/10 flex items-center gap-3">
                 <MapPin className="w-5 h-5 text-[#c62931] shrink-0" />
-                <div className="text-xs text-[#111]/70">
+                <div className="text-xs text-[#111]/75">
                   <strong className="text-[#111]">Corporate HQ:</strong> 4732-E North Royal Atlanta Dr, Tucker, GA 30084
                 </div>
               </div>
@@ -513,7 +521,7 @@ export default function AtlantaLocationPage() {
       {/* Trade Associations */}
       <section className="py-16 bg-white border-b border-[#111]/8">
         <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-xs font-bold uppercase tracking-[0.25em] text-[#111]/40 mb-8">
+          <p className="text-xs font-bold uppercase tracking-[0.25em] text-[#111]/60 mb-8">
             Georgia Industry Credentials &amp; Trade Associations
           </p>
           <div className="flex flex-wrap items-center justify-center gap-8 lg:gap-14 opacity-80">
@@ -528,7 +536,7 @@ export default function AtlantaLocationPage() {
                     className="max-h-10 w-auto object-contain transition-transform group-hover:scale-105"
                   />
                 </div>
-                <span className="text-[11px] font-bold text-[#111]/70">{assoc.abbr}</span>
+                <span className="text-[11px] font-bold text-[#111]/75">{assoc.abbr}</span>
               </div>
             ))}
           </div>
@@ -555,10 +563,10 @@ export default function AtlantaLocationPage() {
             <span className="text-xs font-bold text-[#c62931] uppercase tracking-wider">
               Expanding Outside Georgia?
             </span>
-            <h3 className="text-lg font-bold text-white mt-1">
+            <h2 className="text-lg font-bold text-white mt-1">
               Visit our Texas Regional Hub in Houston, TX
-            </h3>
-            <p className="text-xs text-white/50">
+            </h2>
+            <p className="text-xs text-white/65">
               Turnkey petroleum contracting, TCEQ Title 30 TAC 334 testing, and GHRA cooperative support.
             </p>
           </div>

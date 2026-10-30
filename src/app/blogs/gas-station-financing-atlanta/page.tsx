@@ -12,36 +12,42 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Top Gas Station Financing Options in Atlanta",
-    description: "A look at the best gas station financing companies in Atlanta, GA — and how to fund your fueling site project.",
+    description:
+      "A look at the best gas station financing companies in Atlanta, GA — and how to fund your fueling site project.",
     type: "article",
+    url: "https://www.theapecgroup.com/blogs/gas-station-financing-atlanta",
     images: [
       {
-        url: "https://www.theapecgroup.com/images/apec-og-image.png",
+        url: "https://www.theapecgroup.com/blogImages/blogThumbnails/blog5.webp",
+        width: 1024,
+        height: 500,
+        alt: "Best Gas Station Financing Companies in Atlanta, GA",
       },
     ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Best Gas Station Financing in Atlanta, GA",
     description: "Comparing top financing options for gas station construction and upgrades in Atlanta.",
+    images: ["https://www.theapecgroup.com/blogImages/blogThumbnails/blog5.webp"],
   },
 };
 
 const BlogArticlePage: React.FC = () => {
   return (
-    <div className='flex flex-col'>
+    <main className="flex flex-col">
       <BlogPostingSchema
         title={metadata.title as string}
         description={metadata.description as string}
         url={metadata.alternates?.canonical as string}
-        imageUrl="https://www.theapecgroup.com/images/apec-og-image.png"
+        imageUrl="https://www.theapecgroup.com/blogImages/blogThumbnails/blog5.webp"
         datePublished="2024-05-01T08:00:00Z"
       />
       <Main />
       <div className="w-full">
         <div className="h-4 bg-linear-to-r from-gray-800 to-red-600 -mb-1" />
       </div>
-    </div>
+    </main>
   );
 };
 

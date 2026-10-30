@@ -21,7 +21,7 @@ const directContacts = [
     icon: Phone,
     label: "Direct Phone",
     value: "855-444-2732",
-    subtext: "Mon–Fri 9am–5pm · 24/7 Emergency Dispatch",
+    subtext: "Mon–Fri 8am–5pm · 24/7 Emergency Dispatch",
     href: "tel:8554442732",
   },
   {
@@ -34,7 +34,7 @@ const directContacts = [
   {
     icon: Clock,
     label: "Office Hours",
-    value: "Monday – Friday, 9:00 AM – 5:00 PM EST",
+    value: "Monday – Friday, 8:00 AM – 5:00 PM EST",
     subtext: "Atlanta, GA (HQ) & Houston, TX Regional Branch",
     href: null,
   },
@@ -75,7 +75,7 @@ const MainContact: React.FC = () => (
             Speak Directly With <span className="text-[#c62931]">Our Experts.</span>
           </h2>
 
-          <p className="text-[#111]/60 text-sm sm:text-base leading-relaxed mb-8">
+          <p className="text-[#111]/65 text-sm sm:text-base leading-relaxed mb-8">
             No call centers or runarounds. Connect with experienced petroleum equipment specialists ready to help with equipment sales, construction, financing, or compliance.
           </p>
 
@@ -85,21 +85,21 @@ const MainContact: React.FC = () => (
               const content = (
                 <div className="flex items-start gap-3.5 p-4 rounded-2xl bg-white border border-[#111]/8 hover:border-[#c62931]/40 shadow-xs hover:shadow-md transition-all duration-300 group">
                   <span className="flex items-center justify-center w-10 h-10 rounded-xl bg-[#c62931]/10 text-[#c62931] shrink-0 mt-0.5 group-hover:bg-[#c62931] group-hover:text-white transition-colors duration-300">
-                    <Icon className="w-4 h-4" />
+                    <Icon className="w-4 h-4" aria-hidden="true" />
                   </span>
                   <div className="flex flex-col flex-1 min-w-0">
-                    <span className="text-[10px] uppercase font-bold tracking-widest text-[#111]/40 mb-0.5">
+                    <span className="text-[10px] uppercase font-bold tracking-widest text-[#111]/60 mb-0.5">
                       {label}
                     </span>
                     <span className="text-sm sm:text-base font-bold text-[#111] group-hover:text-[#c62931] transition-colors duration-200 truncate">
                       {value}
                     </span>
-                    <span className="text-xs text-[#111]/50 mt-0.5">
+                    <span className="text-xs text-[#111]/65 mt-0.5">
                       {subtext}
                     </span>
                   </div>
                   {href && (
-                    <ArrowUpRight className="w-4 h-4 text-[#111]/20 group-hover:text-[#c62931] shrink-0 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                    <ArrowUpRight className="w-4 h-4 text-[#111]/40 group-hover:text-[#c62931] shrink-0 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
                   )}
                 </div>
               );
@@ -116,8 +116,8 @@ const MainContact: React.FC = () => (
 
           {/* What We Can Help With Badges */}
           <div className="pt-6 border-t border-[#111]/8">
-            <p className="text-xs font-bold uppercase tracking-widest text-[#111]/40 mb-3 flex items-center gap-1.5">
-              <ShieldCheck className="w-3.5 h-3.5 text-[#c62931]" />
+            <p className="text-xs font-bold uppercase tracking-widest text-[#111]/60 mb-3 flex items-center gap-1.5">
+              <ShieldCheck className="w-3.5 h-3.5 text-[#c62931]" aria-hidden="true" />
               What We Specialize In
             </p>
             <div className="space-y-2.5">
@@ -143,7 +143,7 @@ const MainContact: React.FC = () => (
             >
               Request a <span className="text-[#c62931]">Free Consultation.</span>
             </h2>
-            <p className="text-xs sm:text-sm text-[#111]/50 mb-6">
+            <p className="text-xs sm:text-sm text-[#111]/65 mb-6">
               Fill out the form below and an APEC project manager will contact you within one business day.
             </p>
             <ContactForm />

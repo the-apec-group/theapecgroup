@@ -99,18 +99,18 @@ export default function HoustonLocationSchema() {
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What services does APEC provide for fuel retailers in Houston, TX?",
+            "name": "What petroleum contractor services does APEC provide in Houston and Texas?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The APEC Group provides comprehensive petroleum services in Houston, TX, including turnkey gas station construction, TCEQ Title 30 TAC Chapter 334 compliance inspections, AST and UST installations, Wayne dispenser setup, canopy imaging, and 24/7 emergency repair throughout Harris County and Southeast Texas."
+              "text": "The APEC Group provides full-service petroleum contracting across Greater Houston and Southeast Texas, including turnkey gas station construction, TCEQ Title 30 TAC Chapter 334 compliance testing, underground (UST) and aboveground (AST) storage tank installations, Wayne dispenser setup, canopy imaging, and 24/7 emergency field repair."
             }
           },
           {
             "@type": "Question",
-            "name": "Does APEC perform TCEQ compliance testing and certification in Texas?",
+            "name": "Does APEC handle TCEQ Title 30 TAC Chapter 334 compliance inspections?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. APEC's licensed technicians perform certified line tightness testing, leak detector verification, containment sump and spill bucket hydrostatic testing, and Stage I/II vapor recovery testing compliant with TCEQ regulations."
+              "text": "Yes. Our licensed Texas technicians conduct annual line tightness and leak detector testing, triennial spill bucket and containment sump hydrostatic testing, automatic tank gauge (ATG) calibrations, and Stage I/II vapor recovery testing in full accordance with Texas Commission on Environmental Quality (TCEQ) regulations."
             }
           },
           {
@@ -118,8 +118,40 @@ export default function HoustonLocationSchema() {
             "name": "Is APEC affiliated with Greater Houston Retailers Cooperative Association (GHRA)?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. The APEC Group is an active member and preferred petroleum contractor for GHRA members across Greater Houston, providing discounted equipment procurement, financing packages, and rapid local field service."
+              "text": "Yes. The APEC Group is an active member and preferred petroleum equipment vendor for GHRA members throughout Houston and Southeast Texas, providing co-op members with competitive pricing, specialized forecourt equipment packages, and priority dispatch."
             }
+          },
+          {
+            "@type": "Question",
+            "name": "Where can Texas fuel operators procure commercial fuel storage tanks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Commercial storage tanks installed by APEC — including UL 2085 Fireguard® thermally insulated ASTs, UL 142 Flameshield® double-wall tanks, and UL 1316 fiberglass USTs — are custom-fabricated in partnership with sister company Metal Products USA and installed to strict EPA 40 CFR 280 and TCEQ engineering guidelines."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://www.theapecgroup.com/locations/houston-tx#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://www.theapecgroup.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Locations",
+            "item": "https://www.theapecgroup.com/locations"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Houston, TX",
+            "item": "https://www.theapecgroup.com/locations/houston-tx"
           }
         ]
       }

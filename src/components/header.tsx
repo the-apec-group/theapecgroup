@@ -69,10 +69,21 @@ const Header: React.FC = () => {
 
   useEffect(() => {
     setIsOpen(false);
+    setShowDropdown(false);
+    setShowLocationsDropdown(false);
   }, [pathname]);
 
   const isActive = (path: string) =>
     path === "/" ? pathname === "/" : pathname.startsWith(path);
+
+  const handleDropdownKeyDown = (
+    e: React.KeyboardEvent,
+    closeFn: () => void,
+  ) => {
+    if (e.key === "Escape") {
+      closeFn();
+    }
+  };
 
   return (
     <header
@@ -94,7 +105,7 @@ const Header: React.FC = () => {
             <div className="absolute -inset-3 rounded-xl blur-md transition-all duration-300" />
             <Image
               src="/logos/APEC.webp"
-              alt="APEC Group"
+              alt="The APEC Group Home"
               width={227}
               height={208}
               priority
@@ -104,7 +115,10 @@ const Header: React.FC = () => {
           </Link>
 
           {/* Desktop Nav — absolutely centered */}
-          <nav className="hidden xl:flex items-center gap-7 absolute left-1/2 -translate-x-1/2 uppercase text-[13px]">
+          <nav
+            aria-label="Primary navigation"
+            className="hidden xl:flex items-center gap-7 absolute left-1/2 -translate-x-1/2 uppercase text-[13px]"
+          >
             {NAV_LINKS.map(({ label, path }) =>
               label === "Services" ? (
                 <div
@@ -113,9 +127,20 @@ const Header: React.FC = () => {
                   className="relative"
                   onMouseEnter={() => setShowDropdown(true)}
                   onMouseLeave={() => setShowDropdown(false)}
+                  onFocus={() => setShowDropdown(true)}
+                  onBlur={(e) => {
+                    if (!e.currentTarget.contains(e.relatedTarget as Node)) {
+                      setShowDropdown(false);
+                    }
+                  }}
+                  onKeyDown={(e) =>
+                    handleDropdownKeyDown(e, () => setShowDropdown(false))
+                  }
                 >
                   <Link
                     href={path}
+                    aria-expanded={showDropdown}
+                    aria-haspopup="true"
                     className={`flex items-center gap-1 font-bold transition-colors duration-200 drop-shadow-[0_1px_3px_rgba(0,0,0,0.8)] ${
                       isActive(path)
                         ? "text-white/80"
@@ -124,6 +149,7 @@ const Header: React.FC = () => {
                   >
                     {label}
                     <ChevronDown
+                      aria-hidden="true"
                       className={`w-4 h-4 transition-transform duration-200 ${showDropdown ? "rotate-180 text-[#c62931]" : ""}`}
                     />
                   </Link>
@@ -135,8 +161,8 @@ const Header: React.FC = () => {
                   <div
                     className={`absolute top-full left-0 pt-3 transition-all duration-200 ${
                       showDropdown
-                        ? "opacity-100 translate-y-0 pointer-events-auto"
-                        : "opacity-0 -translate-y-1 pointer-events-none"
+                        ? "opacity-100 visible translate-y-0 pointer-events-auto"
+                        : "opacity-0 invisible -translate-y-1 pointer-events-none"
                     }`}
                   >
                     <div className="w-72 border border-white/8 bg-[#0a0a0a] rounded-2xl py-2 overflow-hidden shadow-2xl">
@@ -164,9 +190,22 @@ const Header: React.FC = () => {
                   className="relative"
                   onMouseEnter={() => setShowLocationsDropdown(true)}
                   onMouseLeave={() => setShowLocationsDropdown(false)}
+                  onFocus={() => setShowLocationsDropdown(true)}
+                  onBlur={(e) => {
+                    if (!e.currentTarget.contains(e.relatedTarget as Node)) {
+                      setShowLocationsDropdown(false);
+                    }
+                  }}
+                  onKeyDown={(e) =>
+                    handleDropdownKeyDown(e, () =>
+                      setShowLocationsDropdown(false),
+                    )
+                  }
                 >
                   <Link
                     href={path}
+                    aria-expanded={showLocationsDropdown}
+                    aria-haspopup="true"
                     className={`flex items-center gap-1 font-bold transition-colors duration-200 drop-shadow-[0_1px_3px_rgba(0,0,0,0.8)] ${
                       isActive(path)
                         ? "text-white/80"
@@ -175,6 +214,7 @@ const Header: React.FC = () => {
                   >
                     {label}
                     <ChevronDown
+                      aria-hidden="true"
                       className={`w-4 h-4 transition-transform duration-200 ${showLocationsDropdown ? "rotate-180 text-[#c62931]" : ""}`}
                     />
                   </Link>
@@ -186,8 +226,8 @@ const Header: React.FC = () => {
                   <div
                     className={`absolute top-full left-0 pt-3 transition-all duration-200 ${
                       showLocationsDropdown
-                        ? "opacity-100 translate-y-0 pointer-events-auto"
-                        : "opacity-0 -translate-y-1 pointer-events-none"
+                        ? "opacity-100 visible translate-y-0 pointer-events-auto"
+                        : "opacity-0 invisible -translate-y-1 pointer-events-none"
                     }`}
                   >
                     <div className="w-64 border border-white/8 bg-[#0a0a0a] rounded-2xl py-2 overflow-hidden shadow-2xl">
@@ -209,6 +249,7 @@ const Header: React.FC = () => {
                 <Link
                   key={path}
                   href={path}
+                  aria-current={isActive(path) ? "page" : undefined}
                   className={`relative font-medium transition-colors duration-200 drop-shadow-[0_1px_3px_rgba(0,0,0,0.8)] ${
                     isActive(path)
                       ? "text-white"
@@ -230,7 +271,7 @@ const Header: React.FC = () => {
               href="tel:8554442732"
               className="flex items-center gap-2 text-white/90 hover:text-white text-sm font-medium transition-colors duration-200 drop-shadow-[0_1px_3px_rgba(0,0,0,0.8)]"
             >
-              <Phone className="w-3.5 h-3.5" />
+              <Phone className="w-3.5 h-3.5" aria-hidden="true" />
               855-444-2732
             </a>
             <Link
@@ -247,9 +288,9 @@ const Header: React.FC = () => {
             <a
               href="tel:8554442732"
               aria-label="Call 855-444-2732"
-              className="flex items-center justify-center w-10 h-10 rounded-xl border border-white/20 text-white hover:border-white/40 hover:text-[#c62931] transition-all duration-200"
+              className="flex items-center justify-center w-11 h-11 rounded-xl border border-white/20 text-white hover:border-white/40 hover:text-[#c62931] transition-all duration-200"
             >
-              <Phone className="w-4 h-4" />
+              <Phone className="w-4 h-4" aria-hidden="true" />
             </a>
             <Link
               href="/contact-us#MainContactForm"
@@ -259,14 +300,17 @@ const Header: React.FC = () => {
               <span className="hidden scrn-400:inline">Free </span>Consultation
             </Link>
             <button
+              type="button"
               onClick={() => setIsOpen((p) => !p)}
-              className="flex items-center justify-center w-10 h-10 rounded-xl border border-white/20 text-white hover:border-white/40 transition-all duration-200"
+              aria-expanded={isOpen}
+              aria-controls="mobile-navigation-menu"
+              className="flex items-center justify-center w-11 h-11 rounded-xl border border-white/20 text-white hover:border-white/40 transition-all duration-200"
               aria-label={isOpen ? "Close menu" : "Open menu"}
             >
               {isOpen ? (
-                <X className="w-5 h-5" />
+                <X className="w-5 h-5" aria-hidden="true" />
               ) : (
-                <Menu className="w-5 h-5" />
+                <Menu className="w-5 h-5" aria-hidden="true" />
               )}
             </button>
           </div>
@@ -274,9 +318,13 @@ const Header: React.FC = () => {
       </div>
 
       {/* Mobile menu */}
-      <div
+      <nav
+        id="mobile-navigation-menu"
+        aria-label="Mobile navigation"
         className={`xl:hidden transition-all duration-300 overflow-hidden ${
-          isOpen ? "max-h-[750px] opacity-100" : "max-h-0 opacity-0"
+          isOpen
+            ? "max-h-[750px] opacity-100 visible"
+            : "max-h-0 opacity-0 invisible"
         }`}
       >
         <div className="border-t border-white/6 bg-[#0a0a0a]/98 backdrop-blur-md px-4 py-4">
@@ -335,7 +383,7 @@ const Header: React.FC = () => {
             </div>
           </div>
         </div>
-      </div>
+      </nav>
     </header>
   );
 };

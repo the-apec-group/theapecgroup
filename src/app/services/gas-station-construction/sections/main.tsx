@@ -31,11 +31,11 @@ const MainConstruction: React.FC = () => (
     }
     whySubtext="35+ years of proven leadership, safety, and client trust."
     checklistItems={[
-      "Long-term careers in fuel infrastructure and petroleum construction",
-      "Hands-on work: gas station builds, tank installations, system upgrades",
-      "Team-first culture with a serious focus on safety",
-      "Projects throughout Georgia",
-      "35+ years of proven leadership and client trust",
+      "Turnkey design-build execution from civil site grading to final pump commissioning",
+      "Certified UL 1316 fiberglass UST and UL 2085 Fireguard® AST installations",
+      "Strict compliance with EPA 40 CFR 280, Georgia EPD, and Texas TCEQ standards",
+      "Licensed commercial general contracting across Georgia, Texas, and the Southeast",
+      "35+ years of proven safety, engineering precision, and on-budget delivery",
     ]}
     servicesHeading={
       <>

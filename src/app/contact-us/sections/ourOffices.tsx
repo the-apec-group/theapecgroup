@@ -37,7 +37,7 @@ const contacts = [
   {
     icon: Clock,
     label: "Office Hours",
-    value: "Monday–Friday, 9AM–5PM",
+    value: "Monday–Friday, 8AM–5PM",
     href: null,
   },
 ];
@@ -65,7 +65,7 @@ const OurOffices: React.FC = () => (
       <motion.div {...fadeUp(0)} className="mb-14">
         <div className="flex items-center gap-2 mb-5">
           <span className="w-2 h-2 rounded-full bg-[#c62931]" />
-          <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/60">
+          <span className="text-[11px] font-bold tracking-[0.25em] uppercase text-[#c62931]/80">
             Locations
           </span>
         </div>
@@ -76,7 +76,7 @@ const OurOffices: React.FC = () => (
           >
             Our <span className="text-[#c62931]">Offices.</span>
           </h2>
-          <p className="text-[#111]/40 text-base max-w-md leading-relaxed lg:text-right">
+          <p className="text-[#111]/60 text-base max-w-md leading-relaxed lg:text-right">
             Serving clients from our headquarters in Georgia and branch office
             in Texas — ensuring fast response and dedicated local support.
           </p>
@@ -100,9 +100,9 @@ const OurOffices: React.FC = () => (
 
             <div className="flex items-center gap-3 mb-5">
               <span className="flex items-center justify-center w-10 h-10 rounded-xl border border-[#111]/8 group-hover:border-[#c62931]/40 bg-[#f7f5f2] group-hover:bg-[#c62931]/5 transition-all duration-300">
-                <MapPin className="w-4 h-4 text-[#111]/40 group-hover:text-[#c62931] transition-colors duration-300" />
+                <MapPin className="w-4 h-4 text-[#111]/60 group-hover:text-[#c62931] transition-colors duration-300" aria-hidden="true" />
               </span>
-              <span className="text-[10px] font-bold tracking-[0.2em] uppercase text-[#111]/30">
+              <span className="text-[10px] font-bold tracking-[0.2em] uppercase text-[#111]/60">
                 {label}
               </span>
             </div>
@@ -113,15 +113,15 @@ const OurOffices: React.FC = () => (
             >
               {address}
             </p>
-            <p className="text-sm text-[#111]/50">{city}</p>
+            <p className="text-sm text-[#111]/65">{city}</p>
 
             <div className="mt-6 h-px bg-[#111]/[0.07]" />
-            <div className="mt-4 flex items-center justify-between text-[#111]/25 group-hover:text-[#c62931] transition-colors duration-300">
+            <div className="mt-4 flex items-center justify-between text-[#111]/60 group-hover:text-[#c62931] transition-colors duration-300">
               <span className="text-xs font-bold tracking-widest uppercase">
                 View on Maps
               </span>
               <span className="flex items-center justify-center w-7 h-7 rounded-full border border-current group-hover:bg-[#c62931] group-hover:border-[#c62931] transition-all duration-300">
-                <ArrowUpRight className="w-3.5 h-3.5 group-hover:text-white transition-colors duration-300" />
+                <ArrowUpRight className="w-3.5 h-3.5 group-hover:text-white transition-colors duration-300" aria-hidden="true" />
               </span>
             </div>
           </motion.a>
@@ -134,13 +134,13 @@ const OurOffices: React.FC = () => (
           const inner = (
             <>
               <span className="flex items-center justify-center w-10 h-10 rounded-xl border border-[#111]/8 group-hover:border-[#c62931]/40 bg-[#f7f5f2] group-hover:bg-[#c62931]/5 transition-all duration-300">
-                <Icon className="w-4 h-4 text-[#111]/40 group-hover:text-[#c62931] transition-colors duration-300" />
+                <Icon className="w-4 h-4 text-[#111]/60 group-hover:text-[#c62931] transition-colors duration-300" aria-hidden="true" />
               </span>
               <div className="flex flex-col mt-4">
-                <span className="text-[10px] uppercase tracking-widest text-[#111]/30 mb-1">
+                <span className="text-[10px] uppercase tracking-widest text-[#111]/60 mb-1">
                   {label}
                 </span>
-                <span className="text-sm font-semibold text-[#111]/70 group-hover:text-[#111] transition-colors duration-300">
+                <span className="text-sm font-semibold text-[#111]/75 group-hover:text-[#111] transition-colors duration-300">
                   {value}
                 </span>
               </div>

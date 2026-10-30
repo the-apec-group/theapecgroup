@@ -16,31 +16,38 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Contact The APEC Group | Atlanta, GA & Houston, TX",
-    description: "Get a free consultation with Atlanta's one stop shop for petroleum equipment. Call 855-444-2732 or request a quote online.",
+    description:
+      "Get a free consultation with Atlanta's one stop shop for petroleum equipment. Call 855-444-2732 or request a quote online.",
+    url: "https://www.theapecgroup.com/contact-us",
     type: "website",
     images: [
       {
         url: "https://www.theapecgroup.com/images/apec-og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Contact The APEC Group",
       },
     ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Contact APEC | Atlanta, GA",
-    description: "Reach APEC's Atlanta, GA headquarters or our Houston, TX office for a free petroleum equipment consultation.",
+    description:
+      "Reach APEC's Atlanta, GA headquarters or our Houston, TX office for a free petroleum equipment consultation.",
+    images: ["https://www.theapecgroup.com/images/apec-og-image.png"],
   },
 };
 
 const Contact: React.FC = () => {
   return (
-    <div className="flex flex-col">
+    <main className="flex flex-col">
       <ContactPageSchema />
       <Hero />
       <MainContact />
       <OurOffices />
       <GoogleMaps />
       <HowWeWork />
-    </div>
+    </main>
   );
 };
 

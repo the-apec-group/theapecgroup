@@ -1,5 +1,6 @@
 "use client";
 import React from "react";
+import Link from "next/link";
 import ServicePage from "@/components/servicesMain";
 
 const MainCompliance: React.FC = () => (
@@ -19,19 +20,19 @@ const MainCompliance: React.FC = () => (
         <span className="font-semibold text-white/80">The APEC Group</span>, we
         provide custom environmental compliance solutions that protect your
         business from fines, shutdowns, and environmental harm. Operating under{" "}
-        <a
+        <Link
           href="/locations/atlanta-ga"
           className="text-[#c62931] hover:underline font-semibold"
         >
           Georgia EPD Rules 391-3-15
-        </a>{" "}
+        </Link>{" "}
         in Atlanta and{" "}
-        <a
+        <Link
           href="/locations/houston-tx"
           className="text-[#c62931] hover:underline font-semibold"
         >
           TCEQ Title 30 TAC Chapter 334
-        </a>{" "}
+        </Link>{" "}
         in Houston, we help fuel retailers and operators meet or exceed all
         local, state, and federal requirements.
       </>

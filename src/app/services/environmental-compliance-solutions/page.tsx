@@ -5,6 +5,7 @@ import AccordionCompliance from "./sections/accordion";
 import ServicesBoxLinks from "@/components/servicesLinks";
 import CTA from "@/components/cta";
 import EnvironmentalComplianceSchema from "@/components/schema/EnvironmentalComplianceSchema";
+import BreadcrumbSchema from "@/components/schema/BreadcrumbSchema";
 
 export const metadata: Metadata = {
   title: "Environmental Compliance Solutions | Atlanta, GA",
@@ -17,31 +18,49 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Environmental Compliance Solutions | Atlanta, GA",
-    description: "35+ years keeping petroleum businesses compliant with local, state, and federal requirements — from Atlanta's trusted partner.",
+    description:
+      "35+ years keeping petroleum businesses compliant with local, state, and federal requirements — from Atlanta's trusted partner.",
+    url: "https://www.theapecgroup.com/services/environmental-compliance-solutions",
     type: "website",
     images: [
       {
         url: "https://www.theapecgroup.com/images/apec-og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Environmental Compliance Solutions | The APEC Group",
       },
     ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Environmental Compliance Solutions | Atlanta, GA",
-    description: "Testing, training, and compliance solutions that protect fuel retailers from fines and shutdowns.",
+    description:
+      "Testing, training, and compliance solutions that protect fuel retailers from fines and shutdowns.",
+    images: ["https://www.theapecgroup.com/images/apec-og-image.png"],
   },
 };
 
 const ServicesCompliance: React.FC = () => {
   return (
-    <div className="flex flex-col">
+    <main className="flex flex-col">
       <EnvironmentalComplianceSchema />
+      <BreadcrumbSchema
+        id="compliance-breadcrumb-schema"
+        items={[
+          { name: "Home", url: "/" },
+          { name: "Services", url: "/services" },
+          {
+            name: "Environmental Compliance Solutions",
+            url: "/services/environmental-compliance-solutions",
+          },
+        ]}
+      />
       <Hero />
       <MainCompliance />
       <AccordionCompliance />
       <CTA />
       <ServicesBoxLinks />
-    </div>
+    </main>
   );
 };
 

@@ -26,7 +26,13 @@ const items: AccordionItem[] = [
     id: "four",
     title: "Where do you operate?",
     content:
-      "Our core operations are in Georgia and surrounding Southeastern states.",
+      "Our core operations are in Georgia, Texas, and surrounding Southeastern states.",
+  },
+  {
+    id: "five",
+    title: "What types of petroleum jobs are available?",
+    content:
+      "From field techs to project managers, drivers, and compliance specialists — if it fuels the industry, we hire for it.",
   },
 ];
 
@@ -34,7 +40,7 @@ const AccordionCareers: React.FC = () => (
   <Accordion
     items={items}
     allowMultiple={true}
-    defaultOpenIds={["one","two"]}
+    defaultOpenIds={["one", "two"]}
     eyebrow="FAQ"
     heading={
       <>

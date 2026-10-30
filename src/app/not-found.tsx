@@ -1,4 +1,14 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
+
+export const metadata: Metadata = {
+  title: 'Page Not Found',
+  description: 'The page you are looking for does not exist or has been moved.',
+  robots: {
+    index: false,
+    follow: false,
+  },
+};
 
 export default function NotFound() {
   return (
@@ -17,13 +27,13 @@ export default function NotFound() {
         />
 
         <div className="relative z-10 flex flex-col items-center">
-          <p className="text-[11px] font-bold tracking-[0.3em] uppercase text-white/30 mb-4">
+          <p className="text-[11px] font-bold tracking-[0.3em] uppercase text-white/60 mb-4">
             Page Not Found
           </p>
           <h1 className="text-8xl md:text-9xl font-black text-[#c62931] leading-none">
             404
           </h1>
-          <p className="text-lg md:text-xl text-white/50 mt-6 max-w-md leading-relaxed">
+          <p className="text-lg md:text-xl text-white/70 mt-6 max-w-md leading-relaxed">
             The page you&apos;re looking for doesn&apos;t exist or has been moved.
           </p>
           <Link
