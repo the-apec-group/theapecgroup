@@ -29,7 +29,6 @@ const teamMembers: TeamMember[] = [
   { name: "Dami Ajasa", title: "Operations Manager", initials: "DA" },
   { name: "Jorge Salazar", title: "COO Imaging & Canopies", initials: "JS" },
   { name: "Walid Bayoumi", title: "Sales Executive", initials: "WB" },
-  { name: "Rani Sonpari", title: "Customer Care", initials: "RS" },
   { name: "Billy Boulware", title: "Asst. Service Manager", initials: "BB" },
   { name: "Peggy Hulka", title: "POS Manager", initials: "PH" },
   { name: "Michael Henning", title: "Parts Specialist", initials: "MH" },
