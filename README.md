@@ -104,3 +104,14 @@ The site is deployed automatically to **Vercel** on every push to the `main` bra
 This is a private, proprietary project. All rights reserved &copy; The APEC Group.
 
 <!-- Vercel Trigger 20260831063339 -->
+---
+
+## Enterprise Handover & Emergency Continuity
+
+> **Bus Factor = 1 Continuity Appendix** — Preserved original documentation above; added quick operational recovery details below for **Enterprise** (`/docs`).
+
+- **GitHub Org / Repo:** https://github.com/the-apec-group/theapecgroup (Branch: `main`)
+- **Hosting / Rollback:** Deployed on Vercel (`graphics02s-projects`). To roll back a bad release immediately, use **Enterprise → Overview → Vercel Deployment Radar → Rollback** or **Vercel → Deployments → Instant Rollback**.
+- **Admin Logins:** Check **Enterprise → Admin Vault** (`/vault`) for any admin portal, database, or third-party credentials (requires the offline Vault Master Passphrase).
+- **Uptime & Security:** Monitored automatically via **Enterprise → Traffic & Security** (`/security`) and **Incidents** (`/incidents`).
+- **Additional Env Var Keys Detected in Code (Values stored in Vercel / `.env.local`):** `NEXT_PUBLIC_SITE_URL`, `NEXT_RUNTIME`
