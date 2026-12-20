@@ -19,10 +19,11 @@ import CTA from "@/components/cta";
 import ServicesBoxLinks from "@/components/servicesLinks";
 
 export const metadata: Metadata = {
-  title:
-    "Gas Station Construction & Petroleum Equipment | Atlanta & Tucker, GA | The APEC Group",
+  title: {
+    absolute: "Gas Station Construction Atlanta, GA | The APEC Group",
+  },
   description:
-    "Atlanta's licensed petroleum contractor headquartered in Tucker, GA. Turnkey gas station construction, Georgia EPD Rules 391-3-15 compliance, commercial fuel tanks fabricated by Metal Products USA, and 24/7 forecourt service.",
+    "Licensed petroleum contractor in Tucker & Atlanta, GA. Turnkey gas station builds, GA EPD compliance, UL fuel tanks, and 24/7 forecourt service.",
   robots: "index, follow",
   alternates: {
     canonical: "https://www.theapecgroup.com/locations/atlanta-ga",

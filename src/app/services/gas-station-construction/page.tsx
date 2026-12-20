@@ -9,9 +9,11 @@ import ConstructionSchema from "@/components/schema/ConstructionSchema";
 import ConstructionFAQSchema from "@/components/schema/ConstructionFAQSchema";
 
 export const metadata: Metadata = {
-  title: "Gas Station Construction | One Stop Shop Petroleum Equipment | Atlanta, GA",
+  title: {
+    absolute: "Gas Station Construction Atlanta & Houston | The APEC Group",
+  },
   description:
-    "Full-service gas station construction from Atlanta's one stop shop for petroleum equipment. Design, build, and compliance — all under one roof.",
+    "Turnkey gas station construction from The APEC Group—site design, UL fuel tanks, canopies, dispensers, and environmental compliance under one roof.",
   robots: "index, follow",
   alternates: {
     canonical: "https://www.theapecgroup.com/services/gas-station-construction",

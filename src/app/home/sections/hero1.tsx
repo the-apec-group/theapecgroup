@@ -201,7 +201,7 @@ const Hero1: React.FC = () => {
           style={{ x, y, scale: 1.06 }}
         >
           <Image
-            src="/images/hero-ai.png"
+            src="/images/hero-ai.webp"
             alt="Modern commercial gas station canopy and petroleum fueling forecourt engineered by The APEC Group"
             fill
             priority

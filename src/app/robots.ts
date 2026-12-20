@@ -6,8 +6,6 @@ export default function robots(): MetadataRoute.Robots {
     '/admin/',
     '/login',
     '/register',
-    '/sentry-example-page',
-    '/api/sentry-example-api',
   ]
 
   return {

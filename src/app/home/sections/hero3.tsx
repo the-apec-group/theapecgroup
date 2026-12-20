@@ -1,7 +1,6 @@
 "use client";
 
 import React from "react";
-import Image from "next/image";
 import { motion } from "framer-motion";
 import { fadeUp } from "@/lib/animations";
 
@@ -31,7 +30,7 @@ const Hero3: React.FC = () => (
 
     <div className="relative z-10 max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32">
       <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
-        {/* Left — GIF */}
+        {/* Left — Animated Logo */}
         <motion.div
           initial={{ opacity: 0, x: -40 }}
           whileInView={{ opacity: 1, x: 0 }}
@@ -39,12 +38,13 @@ const Hero3: React.FC = () => (
           transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
           className="shrink-0 flex items-center justify-center w-56 h-56 md:w-72 md:h-72 lg:w-80 lg:h-80 xl:w-96 xl:h-96 rounded-3xl border border-[#111]/8 bg-white shadow-xl overflow-hidden"
         >
-          <Image
-            src="/logos/One-Stop-Shop.gif"
-            alt="One-Stop-Shop Animated Logo"
-            unoptimized
-            width={800}
-            height={800}
+          <video
+            src="/logos/One-Stop-Shop.mp4"
+            autoPlay
+            loop
+            muted
+            playsInline
+            aria-label="One-Stop-Shop Animated Logo"
             className="w-4/5 h-4/5 object-contain"
           />
         </motion.div>

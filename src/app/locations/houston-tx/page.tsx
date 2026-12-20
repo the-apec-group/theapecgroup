@@ -19,10 +19,11 @@ import CTA from "@/components/cta";
 import ServicesBoxLinks from "@/components/servicesLinks";
 
 export const metadata: Metadata = {
-  title:
-    "Gas Station Construction & TCEQ Compliance | Houston, TX | The APEC Group",
+  title: {
+    absolute: "Gas Station Construction Houston, TX | The APEC Group",
+  },
   description:
-    "Turnkey petroleum contractor in Houston, TX. TCEQ Title 30 TAC Chapter 334 compliance testing, commercial fuel tanks fabricated by Metal Products USA, Wayne dispenser installation, and preferred GHRA partner.",
+    "Turnkey petroleum contractor in Houston, TX. TCEQ Chapter 334 compliance testing, UL-listed fuel tanks, Wayne dispensers, and GHRA partner support.",
   robots: "index, follow",
   alternates: {
     canonical: "https://www.theapecgroup.com/locations/houston-tx",
