@@ -38,6 +38,11 @@ export default function CareersForm() {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const lastSubmitRef = useRef<number>(0);
+  const mountedAtRef = useRef<number>(0);
+
+  useEffect(() => {
+    mountedAtRef.current = Date.now();
+  }, []);
 
   useEffect(() => {
     if (submitted) {
@@ -97,12 +102,6 @@ export default function CareersForm() {
       formElement.elements.namedItem("_gotcha") as HTMLInputElement
     )?.value;
 
-    // Silent honeypot rejection for automated bots
-    if (gotchaValue) {
-      setSubmitted(true);
-      return;
-    }
-
     setLoading(true);
 
     try {
@@ -112,9 +111,12 @@ export default function CareersForm() {
       data.append("phone", formData.phone.trim());
       data.append("department", formData.department.trim());
       data.append("message", formData.message.trim());
+      data.append("_gotcha", gotchaValue ?? "");
+      data.append("_jsToken", "apec-human-v1");
+      data.append("_elapsedMs", String(Date.now() - (mountedAtRef.current || Date.now())));
       if (file) data.append("resume", file);
 
-      const response = await fetch("https://formspree.io/f/movljlyj", {
+      const response = await fetch("/api/careers", {
         method: "POST",
         body: data,
         headers: {

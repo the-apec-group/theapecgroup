@@ -33,6 +33,11 @@ export default function ContactForm({
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
   const lastSubmitRef = useRef<number>(0);
+  const mountedAtRef = useRef<number>(0);
+
+  if (mountedAtRef.current === 0 && typeof window !== "undefined") {
+    mountedAtRef.current = Date.now();
+  }
 
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
@@ -55,22 +60,20 @@ export default function ContactForm({
       formElement.elements.namedItem("_gotcha") as HTMLInputElement
     )?.value;
 
-    // Silent honeypot rejection for automated bots
-    if (gotchaValue) {
-      setSubmitted(true);
-      return;
-    }
-
     setLoading(true);
     const payload = {
       name: formData.name.trim(),
       email: formData.email.trim(),
       phone: formData.phone.trim(),
       message: formData.message.trim(),
+      formspreeUrl,
+      _gotcha: gotchaValue ?? "",
+      _jsToken: "apec-human-v1",
+      _elapsedMs: Date.now() - (mountedAtRef.current || Date.now()),
     };
 
     try {
-      const response = await fetch(formspreeUrl, {
+      const response = await fetch("/api/contact", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
