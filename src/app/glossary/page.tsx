@@ -5,9 +5,11 @@ import GlossaryClient from "./GlossaryClient";
 import CTA from "@/components/cta";
 
 export const metadata: Metadata = {
-  title: "Petroleum Equipment & Compliance Glossary | The APEC Group",
+  title: {
+    absolute: "Petroleum & Compliance Glossary | The APEC Group",
+  },
   description:
-    "Authoritative technical terminology index for commercial petroleum equipment, fuel storage tanks (UST vs. AST, UL 142 vs. UL 2085, Fireguard® vs. Flameshield®), and environmental compliance regulations (EPA, Georgia EPD, TCEQ Chapter 334).",
+    "Technical glossary for petroleum equipment, UL 142 & UL 2085 fuel tanks, UST/AST systems, and EPA, GA EPD, and TCEQ Chapter 334 compliance.",
   robots: "index, follow",
   alternates: {
     canonical: "https://www.theapecgroup.com/glossary",

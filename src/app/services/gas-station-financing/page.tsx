@@ -8,9 +8,11 @@ import FinancingSchema from "@/components/schema/FinancingSchema";
 import BreadcrumbSchema from "@/components/schema/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "Gas Station Financing | One Stop Shop Petroleum Equipment | Atlanta, GA",
+  title: {
+    absolute: "Gas Station Financing Solutions | The APEC Group",
+  },
   description:
-    "Flexible financing for gas station construction and equipment upgrades from Atlanta's one stop shop for petroleum equipment. Also serving Houston, TX.",
+    "Flexible financing for gas station construction, fuel dispensers, canopies, and tank upgrades across Atlanta, Houston, and the Southeast.",
   robots: "index, follow",
   alternates: {
     canonical: "https://www.theapecgroup.com/services/gas-station-financing",
